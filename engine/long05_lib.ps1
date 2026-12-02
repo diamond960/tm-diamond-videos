@@ -1,8 +1,20 @@
 # long05 (make money with AI): public web pages in Edge on the capture PC (no sign-ins). Dot-source after wincap.ps1.
-function Open-Web([string]$Url, [int]$Wait = 14) {
+function Close-Edge {
+  # close Edge cleanly so the next start shows no "Restore pages - Microsoft Edge closed unexpectedly" bubble
+  Get-Process msedge -ErrorAction SilentlyContinue | ForEach-Object { try { [void]$_.CloseMainWindow() } catch { } }
+  Start-Sleep -Seconds 3
   Get-Process msedge -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
   Start-Sleep -Seconds 1
-  Start-Process 'msedge.exe' -ArgumentList '--no-first-run','--no-default-browser-check','--start-maximized',$Url
+  $pf = Join-Path $env:LOCALAPPDATA 'Microsoft\Edge\User Data\Default\Preferences'
+  if (Test-Path $pf) {
+    $t = [IO.File]::ReadAllText($pf)
+    $t = $t -replace '"exit_type":"Crashed"', '"exit_type":"Normal"' -replace '"exited_cleanly":false', '"exited_cleanly":true'
+    [IO.File]::WriteAllText($pf, $t)
+  }
+}
+function Open-Web([string]$Url, [int]$Wait = 14) {
+  Close-Edge
+  Start-Process 'msedge.exe' -ArgumentList '--no-first-run','--no-default-browser-check','--hide-crash-restore-bubble','--start-maximized',$Url
   Start-Sleep -Seconds $Wait
   Dismiss-Popups
 }
