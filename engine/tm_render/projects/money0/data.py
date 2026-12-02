@@ -23,8 +23,8 @@ seg("hook", [
    S("cb", "1", W("money", 0.0, k=0)), S("cb", "2", W("skills", 0.0)), S("cb", "3", W("laptop", 0.0)),
    S("cb", "4", W("making", 0.0)), S("cb", "5", W("week", 0.0))]),
  ("i", "I'll show you one real method, step by step, using free AI. And stay for step six, because one short message decides if anyone pays you.", [], 0.5),
-], hw="ph", hc={"x": 800, "y": 500, "z": 0.8175, "z2": 0.86}, hbg=0.78, hk=HK,
-   chips=["What you need", "One service", "3 samples", "Show it", "Find 10", "The message", "Get paid", "Bonus"])
+], hw="ph", hc={"x": 800, "y": 500, "z": 0.8175, "z2": 0.86}, hbg=0.5, hk=HK,
+   chips=["What you need", "One service", "3 samples", "Show it", "Find 10", "The message", "Get paid", "7-day plan", "Bonus"])
 seg("f1", [
  ("t", "Step one: what you need. And it costs zero naira and zero dollars.", [
    CL("ph", B(-0.4)), OP("tx", B(-0.35)), S("tx", "need", B(-0.35))], 0.3),
@@ -134,6 +134,18 @@ seg("f7", [
    S("sc", "2", W("sends", -0.1), snd=P), S("sc", "3", W("scam", 0.1), snd=P)], 0.4),
 ], n=7, b1="STEP 7", name="Get paid safely")
 seg("f8", [
+ ("t", "Here's your seven day plan, so you know exactly what to do.", [
+   S("tx", "plan", B(-0.35))], 0.3),
+ ("x", "Day one: make your three samples.", [
+   S("dp", "1", W("day", -0.1), snd=P)], 0.3),
+ ("x", "Day two: post them, and add your one line about what you do.", [
+   S("dp", "2", W("day", -0.1), snd=P)], 0.3),
+ ("x", "Day three to day seven: message ten new businesses every day, and follow up after two days.", [
+   S("dp", "3", W("day", -0.1), snd=P)], 0.3),
+ ("x", "That's about fifty businesses in one week. If even a few say yes, you've started.", [
+   S("dpc", "1", W("fifty", -0.2), snd="ding")], 0.4),
+], n=8, b1="7-DAY PLAN", name="Your 7-day plan")
+seg("f9", [
  ("t", "Bonus: three ways to get more clients.", [
    S("tx", "bonus", B(-0.35))], 0.3),
  ("x", "One: when a client is happy, ask for a short review, and post it.", [
@@ -142,7 +154,7 @@ seg("f8", [
    S("bn", "2", W("two", -0.1), snd=P)], 0.3),
  ("x", "Three: show before and after. Put their old post next to your new one.", [
    S("bn", "3", W("three", -0.1), snd=P)], 0.4),
-], n=8, b1="BONUS", name="More clients")
+], n=9, b1="BONUS", name="More clients")
 seg("cta", [
  ("o", "So that's Part 1: your phone, free AI, one service, three samples, and ten messages a day.", [
    S("tx", "recap", B(-0.3)), S("rc", "1", W("phone", -0.1), snd=P), S("rc", "2", W("free", -0.1), snd=P), S("rc", "3", W("one", -0.1), snd=P),

@@ -5,15 +5,15 @@ const VPW = 1308, VPH = 816, VPFULL = { x: 800, y: 500, z: 0.8175 };
 const WINS = { tx: "w_tx", ph: "w_ph", gp: "w_gp" };
 const WINPAGES = { tx: [null], ph: [null], gp: [null] };
 const LIGHTWIN = new Set([]);
-const FRAME = { tx: { x: 800, y: 500, z: 0.8175 }, ph: { x: 800, y: 500, z: 0.8175 }, gp: { x: 800, y: 500, z: 0.92 } };
+const FRAME = { tx: { x: 800, y: 500, z: 0.8175 }, ph: { x: 800, y: 500, z: 0.8175 }, gp: { x: 800, y: 500, z: 0.8175 } };
 const WXI = ["Settings"];
 const SELRX = /^zz_$/, ROWX = /^zz_$/;
 const MAXZ = 1.25;
 const pageShow = p => [p];
 const TITLE = "MAKE MONEY WITH $0 · PART 1";
 const NEXT = { hook: "#1 What you need", f1: "#2 Pick one service", f2: "#3 Make 3 samples", f3: "#4 Show your work", f4: "#5 Find 10 businesses",
-  f5: "#6 The message", f6: "#7 Get paid safely", f7: "Bonus: more clients", f8: "Part 2: free ChatGPT", cta: "Part 2: free ChatGPT" };
-const E = (c, s = 1) => `<span class="emo" style="font-size:${s}em">${c}</span>`;
+  f5: "#6 The message", f6: "#7 Get paid safely", f7: "Your 7-day plan", f8: "Bonus: more clients", f9: "Part 2: free ChatGPT", cta: "Part 2: free ChatGPT" };
+const E = (c) => `<span class="emo">${c}</span>`;   // sizes come from ui.css
 // ---------- text slides (full panel) ----------
 const LI = (id, ic, a, b) => `<div class="li" id="${id}"><div class="lic">${ic}</div><div><b>${a}</b>${b ? `<i>${b}</i>` : ""}</div></div>`;
 const TC = (id, ic, a, b) => `<div class="tc" id="${id}"><div class="tci">${ic}</div><b>${a}</b><i>${b}</i></div>`;
@@ -31,6 +31,7 @@ function txWin() {
   pg("paid", `<div class="kick">STEP 7</div><div class="big">GET PAID <span class="y">SAFELY</span></div><div class="lis">${LI("pd1", E("✍️"), "Agree the price in writing", "Even a simple chat message")}${LI("pd2", "½", "Half before you start", "")}${LI("pd3", E("✅"), "Half when you deliver", "")}${LI("pd4", E("\u{1F3E6}"), "Bank transfer or your usual payment app", "")}${LI("pd5", E("\u{1F3F7}️"), "First clients: a price that's easy to say yes to", "Raise it after you get reviews")}</div>`) +
   pg("scam", `<div class="kick red">WARNING</div><div class="big">AVOID THESE <span class="r">SCAMS</span></div><div class="ftc" id="sc1"><div class="fq">“Honest employers, including the federal government, will <u>never ask you to pay to get a job</u>.”</div><div class="fs">— U.S. Federal Trade Commission, consumer.ftc.gov</div></div>` +
    `<div class="scr" id="sc2">${E("\u{1F6AB}")} Sends you money, then asks you to send part of it back <b>= SCAM</b></div><div class="scr" id="sc3">${E("\u{1F6AB}")} “Pay a fee to start” <b>= SCAM</b></div>`) +
+  pg("plan", `<div class="kick">YOUR PLAN</div><div class="big">YOUR <span class="y">7-DAY</span> PLAN</div><div class="dps">${[["dp1", "DAY 1", "Make your 3 samples"], ["dp2", "DAY 2", "Post them + your one line"], ["dp3", "DAY 3\u20137", "10 new businesses a day + follow up"]].map(([id, d, t]) => `<div class="dp" id="${id}"><b>${d}</b><span>${t}</span></div>`).join("")}</div><div class="cost" id="dp4">ABOUT <b class="y2">50 BUSINESSES</b> IN ONE WEEK</div>`) +
   pg("bonus", `<div class="kick">BONUS</div><div class="big">GET <span class="y">MORE CLIENTS</span></div><div class="tcrow">${TC("bn1", E("⭐"), "Ask for a review", "Then post it")}${TC("bn2", E("\u{1F91D}"), "Ask for referrals", "“Who else needs this?”")}${TC("bn3", E("↔️"), "Before & after", "Old post next to your new one")}</div>`) +
   pg("recap", `<div class="kick">PART 1 RECAP</div><div class="big">YOUR <span class="y">₦0 / $0</span> PLAN</div><div class="rcp">${[["rc1", "\u{1F4F1}", "Phone"], ["rc2", "\u{1F916}", "Free AI"], ["rc3", "1️⃣", "One service"], ["rc4", "3️⃣", "Three samples"], ["rc5", "\u{1F51F}", "10 messages a day"]].map(([id, e, n]) => `<div class="rc" id="${id}">${E(e, 1.5)}<b>${n}</b></div>`).join("")}</div>` +
    `<div class="nxt" id="rc_next"><span>NEXT</span> PART 2: Make money with free ChatGPT</div>`) + `</div>`;
@@ -87,20 +88,20 @@ function buildUI() {
  const pw = document.createElement("div"); pw.id = "presw"; $("stage").insertBefore(pw, $("pres")); pw.appendChild($("pres"));
 }
 const VIS = (id, on) => { $(id).style.visibility = on ? "inherit" : "hidden"; };
-const TXP = ["need", "service", "show", "find", "paid", "scam", "bonus", "recap"];
+const TXP = ["need", "service", "show", "find", "paid", "scam", "plan", "bonus", "recap"];
 const PHP = ["chat", "post", "status", "list", "follow"];
 // reveal sets: key -> [prefix, count]
-const REV = { nd: ["nd", 3], sv: ["sv_f", 3], svb: ["sv_b", 4], sh: ["sh", 3], fd: ["fd", 4], pd: ["pd", 5], sc: ["sc", 3], bn: ["bn", 3], rc: ["rc", 5],
+const REV = { nd: ["nd", 3], sv: ["sv_f", 3], svb: ["sv_b", 4], sh: ["sh", 3], fd: ["fd", 4], pd: ["pd", 5], sc: ["sc", 3], bn: ["bn", 3], rc: ["rc", 5], dp: ["dp", 3],
   mt: ["mt", 3], po: ["po", 3], st: ["st", 3], ls: ["ls", 2], fu: ["fu", 2], cb: ["cb", 5], fb: ["fb", 3], nt: ["nt", 10], ntc: ["ntc", 10] };
 const SET0 = { tx: "need", ph: "chat", nd: "0", sv: "0", svb: "0", sh: "0", fd: "0", pd: "0", sc: "0", bn: "0", rc: "0", mt: "0", po: "0", st: "0", ls: "0", fu: "0",
-  cb: "0", fb: "0", nt: "0", ntc: "0", gpx: "load", ndc: "0", svg: "0", shl: "0", rcn: "0", fseen: "0", stl: "0" };
+  cb: "0", fb: "0", nt: "0", ntc: "0", gpx: "load", ndc: "0", svg: "0", shl: "0", rcn: "0", fseen: "0", stl: "0", dp: "0", dpc: "0" };
 const SETF = {
  tx: v => TXP.forEach(k => VIS("tp_" + k, k === v)),
  ph: v => PHP.forEach(k => { VIS("pp_" + k, k === v); VIS("ps_" + k, k === v); }),
  ndc: v => $("nd_cost").classList.toggle("on", v === "1"), svg: v => $("sv_gap").classList.toggle("on", v === "1"),
  shl: v => { $("sh_line").classList.toggle("on", v === "1"); $("sh_same").classList.toggle("on", v === "2"); },
  rcn: v => $("rc_next").classList.toggle("on", v === "1"), fseen: v => $("fb_seen").classList.toggle("on", v === "1"),
- stl: v => $("st_line").classList.toggle("on", v === "1"),
+ stl: v => $("st_line").classList.toggle("on", v === "1"), dpc: v => $("dp4").classList.toggle("on", v === "1"),
  gpx: () => {}
 };
 Object.entries(REV).forEach(([k, [pre, n]]) => { SETF[k] = v => { for (let i = 1; i <= n; i++) $(pre + i).classList.toggle("on", i <= +v); }; });
@@ -109,6 +110,7 @@ const TYPEDN = 35, ANSN = 9;
 let lastImg = "";
 function CUSTOM(t) {
  $("tb").style.visibility = "hidden";
+ { const hk = S.findIndex(s2 => s2.seg !== "hook"); const inHook = hk > 0 && t < S[hk].start - 0.3; $("ps_chat").style.opacity = inHook ? 0 : 1; }
  // real ChatGPT frames: load -> typing (frames spread between the "type" and "typed" events) -> answer streaming in
  { const e = evAt("gpx", t); let src = "gp/load.jpg";
    if (e && e.v === "type") { const L2 = EV.set.gpx, nx = L2[L2.indexOf(e) + 1], d = nx ? nx.t - e.t : 3; src = `gp/t${String(Math.min(TYPEDN - 1, Math.floor(clamp((t - e.t) / d) * TYPEDN))).padStart(2, "0")}.jpg`; }
