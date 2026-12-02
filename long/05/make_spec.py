@@ -132,9 +132,9 @@ B = {
     43: dict(shot="Y:mon_mass_clean", cam=(640, 360, 600)),
     44: dict(shot="Y:dis_top"),
     45: dict(**on("Y:dis_real", 500), after=[(0.55, "Y:dis_place")]),
-    46: dict(**on("Y:dis_script", 500), after=[(0.65, "Y:dis_caption")]),
+    46: dict(shot="Y:dis_top", cam=(640, 400, 560)),
     47: on("Y:dis_aiuse", 500),
-    48: dict(**on("M:mon_reused", 500, col=RED), after=[(0.6, "M:mon_clips")]),
+    48: dict(**{**on("M:mon_reused", 620, col=RED), "cam": (640, 418, 620)}, after=[(0.6, "M:mon_clips")]),
     # 4 digital products
     49: dict(shot="E:etsy_100"),
     50: dict(shot="E:etsy_100", cam=(600, 420, 560)),
