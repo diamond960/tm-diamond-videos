@@ -12,7 +12,7 @@ const MAXZ = 1.25;
 const pageShow = p => [p];
 const TITLE = "MAKE MONEY WITH $0 · PART 1";
 const NEXT = { hook: "Way 1: Product descriptions", f1: "Way 2: Short clips", f2: "Way 3: Flyers", f3: "Way 4: CVs", f4: "Way 5: Digital products",
-  f5: "3 rules before you start", f6: "Part 3: Nigeria, for free", cta: "Part 3: Nigeria, for free" };
+  f5: "Pick your way", f6: "3 rules before you start", f7: "Part 3: Nigeria, for free", cta: "Part 3: Nigeria, for free" };
 const E = (c) => `<span class="emo">${c}</span>`;   // sizes come from ui.css
 // ---------- text slides (full panel) ----------
 const LI = (id, ic, a, b) => `<div class="li" id="${id}"><div class="lic">${ic}</div><div><b>${a}</b>${b ? `<i>${b}</i>` : ""}</div></div>`;
@@ -27,6 +27,7 @@ function txWin() {
  const pg = (k, h) => `<div class="tpg" id="tp_${k}">${h}</div>`;
  return `<div class="win sl" id="w_tx" style="left:0;top:0;width:1600px;height:1000px">` +
   WAYS.map(([k, kick, big, cards]) => pg(k, `<div class="kick">${kick}</div><div class="big">${big}</div><div class="tcrow">${cards.map(([e, a, b], i) => TC(`${k}c${i + 1}`, E(e), a, b)).join("")}</div>`)).join("") +
+  pg("pick", `<div class="kick">PICK ONE</div><div class="big">WHICH WAY IS <span class="y">YOURS?</span></div><div class="lis">${LI("pk1", E("\u270D\uFE0F"), "You like writing", "\u2192 Product descriptions or CVs")}${LI("pk2", E("\u{1F3AC}"), "You like videos", "\u2192 Short clips")}${LI("pk3", E("\u{1F3A8}"), "You like design", "\u2192 Flyers")}${LI("pk4", E("\u{1F9E0}"), "You know a subject well", "\u2192 A digital product")}</div>`) +
   pg("rules", `<div class="kick red">BEFORE YOU START</div><div class="big">3 <span class="y">RULES</span></div><div class="lis">${LI("ru1", E("\u{1F50D}"), "Always check what AI writes", "It can make mistakes — you are the editor")}${LI("ru2", E("\u{1F91D}"), "Never promise what you can't deliver", "")}${LI("ru3", E("\u{1F6AB}"), "Pay money to get paid? It's a scam", "“Honest employers … will never ask you to pay to get a job.” — U.S. FTC")}</div>`) +
   pg("recap", `<div class="kick">PART 2 RECAP</div><div class="big">5 WAYS WITH <span class="y">FREE AI</span></div><div class="rcp">${[["rc1", "\u{1F6CD}️", "Product descriptions"], ["rc2", "\u{1F3AC}", "Short clips"], ["rc3", "\u{1F3A8}", "Flyers"], ["rc4", "\u{1F4C4}", "CVs"], ["rc5", "\u{1F4D8}", "Digital products"]].map(([id, e, n]) => `<div class="rc" id="${id}">${E(e)}<b>${n}</b></div>`).join("")}</div>` +
    `<div class="nxt" id="rc_next"><span>NEXT</span> PART 3: Make money online in Nigeria, for free</div>`) + `</div>`;
@@ -54,10 +55,10 @@ function buildUI() {
  const pw = document.createElement("div"); pw.id = "presw"; $("stage").insertBefore(pw, $("pres")); pw.appendChild($("pres"));
 }
 const VIS = (id, on) => { $(id).style.visibility = on ? "inherit" : "hidden"; };
-const TXP = ["w1", "w2", "w3", "w4", "w5", "rules", "recap"];
-const REV = { rc: ["rc", 5], ru: ["ru", 3] };
+const TXP = ["w1", "w2", "w3", "w4", "w5", "pick", "rules", "recap"];
+const REV = { rc: ["rc", 5], ru: ["ru", 3], pk: ["pk", 4] };
 ["w1", "w2", "w3", "w4", "w5"].forEach(k => REV[k] = [k + "c", 3]);
-const SET0 = { tx: "w1", rc: "0", ru: "0", w1: "0", w2: "0", w3: "0", w4: "0", w5: "0", rcn: "0", gpx: "desc_empty" };
+const SET0 = { tx: "w1", rc: "0", ru: "0", pk: "0", w1: "0", w2: "0", w3: "0", w4: "0", w5: "0", rcn: "0", gpx: "desc_empty" };
 const GPH = { desc: ["WAY 1", "PRODUCT <span class='y'>DESCRIPTIONS</span>"], hooks: ["WAY 2", "CLIP <span class='y'>HOOKS</span>"], flyer: ["WAY 3", "FLYER <span class='y'>TEXT</span>"],
   cv: ["WAY 4", "CV <span class='y'>REWRITE</span>"], planner: ["WAY 5", "PRODUCT <span class='y'>OUTLINE</span>"] };
 const SETF = {

@@ -30,7 +30,7 @@ seg("hook", [
    S("gpx", "desc_ans", B(0.0))]),
  ("i", "I'll break each one down step by step. And stay for way number five, because it can keep paying you after you make it once.", [], 0.5),
 ], hw="gp", hc={"x": 800, "y": 500, "z": 0.8175, "z2": 0.86}, hbg=0.62, hk=HK,
-   chips=["Descriptions", "Short clips", "Flyers", "CVs", "Digital products", "3 rules"])
+   chips=["Descriptions", "Short clips", "Flyers", "CVs", "Digital products", "Pick yours", "3 rules"])
 seg("f1", [
  ("t", "Way one: write product descriptions for online sellers.", [
    *TO_TX("w1", B(-0.35))], 0.3),
@@ -38,10 +38,11 @@ seg("f1", [
    S("w1", "1", W("instagram", -0.1), snd=P)], 0.3),
  ("x", "Ask free AI for a first draft, like this.", [
    *TO_GP("desc", W("ask", -0.2)), *GP("desc", W("ask", 0.1), W("like", -0.1), W("this", 0.1))], 0.3),
- ("x", "In seconds, you have a description you can work with.", [
+ ("x", "In seconds, it writes: a little sparkle, a lot of style. Handmade with love, one bead at a time.", [
    HL(["gp_frame"], W("seconds", 0.0), 2.0, cam=False)], 0.3),
- ("x", "Then fix it. Add the real size, the real colors and the price, and cut anything that isn't true.", [
-   *TO_TX("w1", W("then", -0.2)), S("w1", "2", W("fix", -0.1), snd=P)], 0.3),
+ ("x", "It's a good start, but it doesn't say the size, the colors or the price.", [], 0.3),
+ ("x", "So fix it. Add the real size, the real colors and the price, and cut anything that isn't true.", [
+   *TO_TX("w1", W("so", -0.2)), S("w1", "2", W("fix", -0.1), snd=P)], 0.3),
  ("x", "Offer a pack of five descriptions. Sellers with lots of products need this every week.", [
    S("w1", "3", W("offer", -0.1), snd=P)], 0.3),
  ("x", "To find sellers, search Instagram for things like shoes, bags or cakes in your city, and message the ones with short captions.", [
@@ -54,6 +55,7 @@ seg("f2", [
    S("w2", "1", W("podcasters", -0.1), snd=P)], 0.3),
  ("x", "Free AI helps you write the first line that makes people stop scrolling. Ask it for hooks, like this.", [
    *TO_GP("hooks", W("free", -0.2)), *GP("hooks", W("helps", 0.0), W("ask", 0.0), W("hooks", 0.0))], 0.3),
+ ("x", "It gives you three hooks, like: want to save more money without giving up the things you love?", [], 0.3),
  ("x", "Then cut the clip in a free editing app like CapCut, add captions, and check every word.", [
    *TO_TX("w2", W("add", -0.2)), S("w2", "2", W("add", 0.0), snd=P)], 0.3),
  ("x", "Edit three clips for free for one creator, and ask if they want a weekly package.", [
@@ -68,6 +70,7 @@ seg("f3", [
    S("w3", "1", W("salons", -0.1), snd=P)], 0.3),
  ("x", "Ask AI to write the text for you.", [
    *TO_GP("flyer", W("ask", -0.2)), *GP("flyer", W("ask", 0.1), W("for", 0.0), W("you", 0.1))], 0.3),
+ ("x", "It writes a headline for you: Glow Salon Christmas special. Spread the Christmas glow.", [], 0.3),
  ("x", "Then open the free version of Canva, pick a flyer template, and paste the text in.", [
    *TO_TX("w3", W("pick", -0.2)), S("w3", "2", W("pick", 0.0), snd=P)], 0.3),
  ("x", "Change the colors to match the business, add their logo and phone number, and send it as a picture they can post.", [
@@ -84,6 +87,7 @@ seg("f4", [
    CARD("SUBSCRIBE", "Part 3: make money online in Nigeria, for free", W("subscribe", -0.2), 3.0)], 0.3),
  ("x", "Now, paste their summary into ChatGPT and ask it to sound more professional.", [
    *TO_GP("cv", W("now", -0.2)), *GP("cv", W("paste", 0.0), W("ask", 0.0), W("sound", 0.0))], 0.3),
+ ("x", "It turns one plain line into this: a motivated and hardworking graduate with a strong desire to build a successful career in sales.", [], 0.3),
  ("x", "Then check every detail with them. Never add a job, a degree or a skill they don't really have.", [
    *TO_TX("w4", W("never", -0.2)), S("w4", "2", W("never", 0.0), snd=P)], 0.3),
  ("x", "Keep it simple: one page, clear headings, and the most important skills at the top.", [
@@ -98,6 +102,7 @@ seg("f5", [
    S("w5", "1", W("download", -0.1), snd=P)], 0.3),
  ("x", "Ask AI for an outline, like this.", [
    *TO_GP("planner", W("ask", -0.2)), *GP("planner", W("ask", 0.1), W("like", -0.1), W("this", 0.1))], 0.3),
+ ("x", "It gives you a title, a short description and a style for your product.", [], 0.3),
  ("x", "Build it in Canva, and save it as a PDF.", [
    *TO_TX("w5", W("canva", 0.0)), S("w5", "2", W("canva", 0.1), snd=P)], 0.3),
  ("x", "Then put it on a store like Selar or Gumroad. Both are free to start, and they take a fee only when you make a sale.", [
@@ -107,6 +112,18 @@ seg("f5", [
  ("x", "Share it on your status and your social media every week, so new people keep seeing it.", [], 0.4),
 ], n=5, b1="WAY 5", name="Digital products")
 seg("f6", [
+ ("t", "Not sure which one to pick? Here's a quick way to choose.", [
+   S("tx", "pick", B(-0.35))], 0.3),
+ ("x", "If you like writing, start with product descriptions or CVs.", [
+   S("pk", "1", W("writing", -0.1), snd=P)], 0.3),
+ ("x", "If you like videos, start with short clips.", [
+   S("pk", "2", W("videos", -0.1), snd=P)], 0.3),
+ ("x", "If you like design, start with flyers.", [
+   S("pk", "3", W("design", -0.1), snd=P)], 0.3),
+ ("x", "And if you know a subject really well, start with a digital product.", [
+   S("pk", "4", W("subject", -0.1), snd=P)], 0.4),
+], n=6, b1="PICK ONE", name="Pick your way")
+seg("f7", [
  ("t", "Before you start, three rules.", [
    S("tx", "rules", B(-0.35))], 0.3),
  ("x", "One: always check what AI writes. It can make mistakes, so you are the editor.", [
@@ -115,7 +132,7 @@ seg("f6", [
    S("ru", "2", W("two", -0.1), snd=P)], 0.3),
  ("x", "Three: if anyone asks you to pay money to get paid, or to pay to start a job, it's a scam.", [
    S("ru", "3", W("three", -0.1), snd=P), HL(["ru3"], W("scam", -0.3), 2.0, cam=False)], 0.4),
-], n=6, b1="3 RULES", name="3 rules")
+], n=7, b1="3 RULES", name="3 rules")
 seg("cta", [
  ("o", "So that's five ways: descriptions, clips, flyers, CVs and digital products. Pick one, and start today.", [
    S("tx", "recap", B(-0.3)), S("rc", "1", W("descriptions", -0.1), snd=P), S("rc", "2", W("clips", -0.1), snd=P), S("rc", "3", W("flyers", -0.1), snd=P),
