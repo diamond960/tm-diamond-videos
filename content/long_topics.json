@@ -1,15 +1,77 @@
 {
  "about": "Long-video topics for TM_Diamond (UCo-u6dnY0JZ6yHOxxhmsSOw). Owner rule 2026-12-02: research what people search on YouTube first, show him the topics with search numbers, and make a long video ONLY from a topic he approved (status approved). Volumes come from vidIQ keyword research (monthly searches; per day = /30, per hour = /720); never invent numbers. 'evidence' = the exact phrase YouTube autocomplete suggests (what people type), checked 2026-12-02.",
  "topics": [
-  {"n": 1, "topic": "Windows 11 Not Updating / Update Stuck - every fix", "evidence": "windows 11 not updating; windows 11 update", "monthly_searches": null, "status": "proposed"},
-  {"n": 2, "topic": "Windows 11 Not Detecting Second Monitor - every fix", "evidence": "windows 11 not detecting second monitor", "monthly_searches": null, "status": "proposed"},
-  {"n": 3, "topic": "Windows 11 Not Booting Up - startup repair step by step", "evidence": "windows 11 not booting up", "monthly_searches": null, "status": "proposed"},
-  {"n": 4, "topic": "Debloat Windows 11 safely (built-in tools only)", "evidence": "windows 11 debloat (2nd suggestion for 'windows 11')", "monthly_searches": null, "status": "proposed"},
-  {"n": 5, "topic": "Optimize Windows 11 for Gaming - more FPS", "evidence": "windows 11 optimization for gaming", "monthly_searches": null, "status": "proposed"},
-  {"n": 6, "topic": "Windows 11 Not Detecting Headphones / No Sound - every fix", "evidence": "windows 11 not detecting headphones when plugged in fix", "monthly_searches": null, "status": "proposed"},
-  {"n": 7, "topic": "How to Use ChatGPT - complete beginner guide", "evidence": "how to use chatgpt; how to use chatgpt for beginners; how to use chatgpt effectively", "monthly_searches": null, "status": "proposed"},
-  {"n": 8, "topic": "How to Use AI Agents - beginner guide", "evidence": "how to use ai agents; how to use chatgpt agent", "monthly_searches": null, "status": "proposed"},
-  {"n": 9, "topic": "How to Make Money With YouTube Shorts (2026) - honest guide", "evidence": "how to make money with youtube shorts", "monthly_searches": null, "status": "proposed"},
-  {"n": 10, "topic": "Real Ways to Make Money With AI in 2026 - honest guide", "evidence": "how to make money with ai; how to make money with ai in 2026", "monthly_searches": null, "status": "proposed"}
+  {
+   "n": 1,
+   "topic": "Windows 11 Not Updating / Update Stuck - every fix",
+   "evidence": "windows 11 not updating; windows 11 update",
+   "monthly_searches": null,
+   "status": "proposed"
+  },
+  {
+   "n": 2,
+   "topic": "Windows 11 Not Detecting Second Monitor - every fix",
+   "evidence": "windows 11 not detecting second monitor",
+   "monthly_searches": null,
+   "status": "proposed"
+  },
+  {
+   "n": 3,
+   "topic": "Windows 11 Not Booting Up - startup repair step by step",
+   "evidence": "windows 11 not booting up",
+   "monthly_searches": null,
+   "status": "proposed"
+  },
+  {
+   "n": 4,
+   "topic": "Debloat Windows 11 safely (built-in tools only)",
+   "evidence": "windows 11 debloat (2nd suggestion for 'windows 11')",
+   "monthly_searches": null,
+   "status": "proposed"
+  },
+  {
+   "n": 5,
+   "topic": "Optimize Windows 11 for Gaming - more FPS",
+   "evidence": "windows 11 optimization for gaming",
+   "monthly_searches": null,
+   "status": "proposed"
+  },
+  {
+   "n": 6,
+   "topic": "Windows 11 Not Detecting Headphones / No Sound - every fix",
+   "evidence": "windows 11 not detecting headphones when plugged in fix",
+   "monthly_searches": null,
+   "status": "proposed"
+  },
+  {
+   "n": 7,
+   "topic": "How to Use ChatGPT - complete beginner guide",
+   "evidence": "how to use chatgpt; how to use chatgpt for beginners; how to use chatgpt effectively",
+   "monthly_searches": null,
+   "status": "proposed"
+  },
+  {
+   "n": 8,
+   "topic": "How to Use AI Agents - beginner guide",
+   "evidence": "how to use ai agents; how to use chatgpt agent",
+   "monthly_searches": null,
+   "status": "proposed"
+  },
+  {
+   "n": 9,
+   "topic": "How to Make Money With YouTube Shorts (2026) - honest guide",
+   "evidence": "how to make money with youtube shorts",
+   "monthly_searches": null,
+   "status": "proposed"
+  },
+  {
+   "n": 10,
+   "topic": "Real Ways to Make Money With AI in 2026 - honest guide",
+   "evidence": "how to make money with ai; how to make money with ai in 2026",
+   "monthly_searches": null,
+   "status": "approved",
+   "approved_at": "2026-12-02",
+   "notes": "Owner picked this one on 2026-12-02. Not a repeat: the 2023 video 'ChatGPT AI Bot: Top 5 Strategies to Earn $100/Day' was ChatGPT-only income claims; this is a 2026 honest guide across AI tools. Title idea: 'How to Make Money With AI in 2026 (Real Ways, No Hype)'. Hook idea: open on a fake 'earn $1,000 a day with AI' ad style claim, call it out, then promise the ways that actually pay and tease the YouTube rule that gets AI channels demonetized. Sections: 1) sell AI-assisted services people already pay for (video editing, captions, thumbnails, translation) - show real freelance marketplace search pages; 2) clipping and editing short videos for creators; 3) an AI-assisted YouTube channel the right way - YouTube's inauthentic (mass-produced/repetitive) content rule and the altered/synthetic content disclosure, from YouTube Help pages; 4) digital products (templates, guides, ebooks); 5) AI help for local businesses (social posts, simple chatbots, replying to customers); 6) AI money scams to avoid. No income numbers unless an official source states them; show only public pages (no sign-ins)."
+  }
  ]
 }
