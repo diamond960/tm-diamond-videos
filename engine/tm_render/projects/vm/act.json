@@ -1,0 +1,9 @@
+[["hook","Want a second computer","open_hi","rest","excited"],["hook","Here's how to create","explain","rest","smile"],["hook","step by step.","five","rest","excited"],
+["f1","Step one:","one","rest","smile"],["f1","A virtual machine is","explain","rest","neutral"],["f1","You can try new","point_screen","rest","smile"],["f1","Press Control,","point_screen","rest","neutral"],["f1","Next to Virtualization,","point_screen","rest","neutral"],["f1","If it says Disabled,","one","rest","serious"],
+["f2","Step two:","two","rest","smile"],["f2","Go to virtualbox.org,","point_screen","rest","neutral"],["f2","Open the file and","explain","rest","neutral"],["f2","If Windows asks to","point_screen","rest","serious"],
+["f3","Step three:","three","rest","smile"],["f3","On ubuntu.com,","point_screen","rest","neutral"],["f3","Think of it as","explain","rest","smile"],
+["f4","Step four:","four","rest","smile"],["f4","Open VirtualBox and click New.","point_screen","rest","neutral"],["f4","Click Next,","explain","rest","neutral"],["f4","Don't keep the default ones.","one","rest","serious"],["f4","Next,","point_screen","rest","neutral"],["f4","Keep both sliders in","explain","rest","serious"],["f4","Then make the disk","point_screen","rest","neutral"],
+["f5","Step five:","five","rest","smile"],["f5","Ubuntu installs by itself","explain","rest","neutral"],["f5","Don't click anything.","one","rest","serious"],["f5","That's it.","thumbs","rest","excited"],
+["cta","Know someone who's scared","point_screen","rest","smile"],["cta","Send them this video.","invite","rest","inviting"],["cta","safe playground.","thumbs","rest","excited"]
+,
+["cta","Save this,","invite",null,"inviting"],["cta","and follow","point_screen","rest","smile"]]
