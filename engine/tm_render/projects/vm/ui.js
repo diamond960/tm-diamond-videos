@@ -4,7 +4,7 @@ const DD = (id, v, w) => `<div class="ddk" id="${id}" style="min-width:${w || 23
 const WINS = { tm: "w_tm", br: "w_br", in: "w_in", vb: "w_vb", wz: "w_wz", vm: "w_vm" };
 const WINPAGES = { tm: [null], br: [null], in: [null], vb: [null], wz: [null], vm: [null] };
 const LIGHTWIN = new Set(["br", "in", "vb", "wz"]);
-const FRAME = { tm: { x: 800, y: 480, z: 0.8 }, br: { x: 800, y: 485, z: 0.72 }, in: { x: 800, y: 470, z: 0.95 }, vb: { x: 800, y: 490, z: 0.75 }, wz: { x: 800, y: 470, z: 0.95 }, vm: { x: 800, y: 480, z: 0.8 } };
+const FRAME = { tm: { x: 800, y: 480, z: 0.88 }, br: { x: 800, y: 485, z: 0.78 }, in: { x: 800, y: 480, z: 1.25 }, vb: { x: 800, y: 490, z: 0.78 }, wz: { x: 800, y: 470, z: 1.2 }, vm: { x: 800, y: 480, z: 0.92 } };
 const WXI = ["Settings"];
 const SELRX = /^zz_$/;
 const ROWX = /^zz_$/;

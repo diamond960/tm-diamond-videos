@@ -65,13 +65,13 @@ seg("f2", [
    CK("dl_open", W("open", -0.1), nocam=True),
    S("dl", "0", W("file", 0.0)),
    OP("in", W("file", 0.0)),
-   CK("in_next", W("next", -0.15)),
+   CK("in_next", W("next", -0.15), nocam=True),
    S("inp", "2", W("next", 0.05)),
-   CK("in_inst", W("install", -0.15)),
+   CK("in_inst", W("install", -0.15), nocam=True),
    S("inp", "3", W("install", 0.05)),
    S("drv", "1", W("asks", -0.1), snd="pop"),
    HL(["o_drv"], W("asks", 0.0), 2.4, cam=False),
-   CK("drv_inst", W("install", -0.15, k=2)),
+   CK("drv_inst", W("install", -0.15, k=2), nocam=True),
    S("drv", "0", W("install", 0.15, k=2)),
    S("inp", "4", W("install", 0.6, k=2), snd="ding")], 0.4),
 ], n=2, b1="STEP 2", name="VirtualBox")
@@ -117,9 +117,10 @@ seg("f4", [
    HL(["wz_r_dsk"], W("disk", -0.1), 2.0),
    CK("wz_next", W("and", -0.2), nocam=True),
    S("wz", "5", W("and", -0.05)),
-   CK("wz_fin", W("finish", -0.1)),
+   CK("wz_fin", W("finish", -0.1), nocam=True),
    CL("wz", W("finish", 0.3)),
-   S("vbm", "1", W("finish", 0.35), snd="ding")], 0.4),
+   S("vbm", "1", W("finish", 0.35), snd="ding"),
+   HL(["vb_item"], W("finish", 0.4), 1.1)], 0.4),
 ], n=4, b1="STEP 4", name="Create")
 seg("f5", [
  ("t", "Step five: click Start.", [
