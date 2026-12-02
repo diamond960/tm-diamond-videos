@@ -31,7 +31,7 @@ function txWin() {
   pg("recap", `<div class="kick">PART 2 RECAP</div><div class="big">5 WAYS WITH <span class="y">FREE AI</span></div><div class="rcp">${[["rc1", "\u{1F6CD}️", "Product descriptions"], ["rc2", "\u{1F3AC}", "Short clips"], ["rc3", "\u{1F3A8}", "Flyers"], ["rc4", "\u{1F4C4}", "CVs"], ["rc5", "\u{1F4D8}", "Digital products"]].map(([id, e, n]) => `<div class="rc" id="${id}">${E(e)}<b>${n}</b></div>`).join("")}</div>` +
    `<div class="nxt" id="rc_next"><span>NEXT</span> PART 3: Make money online in Nigeria, for free</div>`) + `</div>`;
 }
-const GPN = {};   // frame counts per capture set, filled in by gp/manifest.js
+const GPN = {"desc": {"t": 12, "a": 8}, "hooks": {"t": 11, "a": 8}, "flyer": {"t": 15, "a": 8}, "cv": {"t": 17, "a": 8}, "planner": {"t": 14, "a": 8}};   // frame counts per real capture set (long07_01 desc, long07_02 the rest)
 // ---------- the real ChatGPT screen (captured on the Windows capture PC, no login) ----------
 function gpWin() {
  return `<div class="win sl" id="w_gp" style="left:0;top:0;width:1600px;height:1000px"><div class="gpk"><div class="kick" id="gp_kick">WAY 1</div><div class="big2" id="gp_head">ASK <span class="y">FREE AI</span></div></div>` +
