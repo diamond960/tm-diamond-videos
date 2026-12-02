@@ -56,3 +56,32 @@ function Try-Site([string]$Url, [string]$Label, [int]$Zoom = 0, [int]$Pages = 2)
   Page-Shots $Label $Pages
   return $true
 }
+function Hl-Center {
+  # centre of Edge's orange find highlight on the real screen (or $null)
+  $bd = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds
+  $bmp = New-Object System.Drawing.Bitmap $bd.Width, $bd.Height
+  $gr = [System.Drawing.Graphics]::FromImage($bmp)
+  $gr.CopyFromScreen($bd.Location, [System.Drawing.Point]::Empty, $bd.Size)
+  $sx = 0; $sy = 0; $cnt = 0
+  for ($yy = 110; $yy -lt $bd.Height - 60; $yy += 3) {
+    for ($xx = 0; $xx -lt $bd.Width; $xx += 3) {
+      $c = $bmp.GetPixel($xx, $yy)
+      if ($c.R -ge 248 -and $c.G -ge 138 -and $c.G -le 162 -and $c.B -ge 30 -and $c.B -le 66) { $sx += $xx; $sy += $yy; $cnt++ }
+    }
+  }
+  $gr.Dispose(); $bmp.Dispose()
+  if ($cnt -lt 5) { Write-Host 'no highlight found'; return $null }
+  return @([int]($sx / $cnt), [int]($sy / $cnt))
+}
+function Find-Click([string]$Text, [int]$Nth, [string]$Label) {
+  # find the Nth match, then click it (opens a collapsed section on Google Help pages)
+  [System.Windows.Forms.SendKeys]::SendWait('^f'); Start-Sleep -Milliseconds 800
+  [System.Windows.Forms.SendKeys]::SendWait('^a'); Start-Sleep -Milliseconds 200
+  [System.Windows.Forms.SendKeys]::SendWait((Esc-Keys $Text)); Start-Sleep -Milliseconds 600
+  for ($i = 0; $i -lt $Nth; $i++) { [System.Windows.Forms.SendKeys]::SendWait('{ENTER}'); Start-Sleep -Milliseconds 900 }
+  Start-Sleep -Milliseconds 600
+  Shot $Label @{} "find:$Text #$Nth"
+  $pt = Hl-Center
+  [System.Windows.Forms.SendKeys]::SendWait('{ESC}'); Start-Sleep -Milliseconds 700
+  if ($pt) { Click $pt[0] $pt[1]; Start-Sleep -Seconds 2; Shot ($Label + '_open') @{ click = @{ x = $pt[0]; y = $pt[1] } } }
+}
