@@ -21,8 +21,8 @@ Keep your first price low to win your first reviews, then raise it as the review
 Way number two is editing short clips.
 Podcasters, coaches and YouTubers record long videos, but they also need short clips for every app.
 Most of them don't have time to cut those clips themselves.
-Search YouTube for podcast clips, and filter the results to today's uploads.
-Look how many new clips were posted today alone.
+Search YouTube for podcast clips, and filter the results to channels.
+Look how many channels exist just to post clips from other people's shows.
 Somebody has to cut every one of those clips, and that's work many creators are happy to hand to an editor.
 AI tools can find good moments and add captions in minutes.
 Your job is to choose the moment with the strongest hook, and make the captions perfect.
@@ -37,8 +37,8 @@ But here's the rule I promised you.
 This is YouTube's own help page about monetization.
 On July 15, 2025, YouTube renamed its repetitious content policy to inauthentic content.
 It now says clearly that this includes content that is repetitive or mass-produced.
-And look at this example on the same page.
-AI-generated content made with generic or unoriginal templates, giving the impression of mass production.
+And look what YouTube says right here.
+This type of content has always been ineligible for monetization, and creators are rewarded for original and authentic content.
 So a channel that pumps out the same AI slideshow every day can be turned down for money, even with lots of views.
 The fix is to add real value.
 Teach something, explain something, or share your own opinion in every single video.
@@ -46,7 +46,7 @@ There's one more rule you need to know.
 On this page, YouTube says you must disclose AI content that seems realistic, like AI footage of a real place.
 But using AI to help with your script, your title, your thumbnail or your captions does not need a label.
 When you upload, YouTube Studio asks about AI use, so answer it honestly.
-And never reupload other people's videos without real changes, because reused content isn't monetized either.
+And don't just reupload other people's videos, because YouTube also has a reused content policy, and it reviews clips and compilations too.
 Way number four is selling digital products.
 These are things people download, like planners, templates, guides and worksheets.
 You make it once, and you can sell it again and again.
