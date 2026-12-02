@@ -10,7 +10,7 @@ const WXI = ["Settings"];
 const SELRX = /^zz_$/, ROWX = /^zz_$/;
 const MAXZ = 1.25;
 const pageShow = p => [p];
-const TITLE = "MAKE MONEY WITH $0 · PART 1";
+const TITLE = "MAKE MONEY WITH $0 · PART 2";
 const NEXT = { hook: "Way 1: Product descriptions", f1: "Way 2: Short clips", f2: "Way 3: Flyers", f3: "Way 4: CVs", f4: "Way 5: Digital products",
   f5: "Pick your way", f6: "3 rules before you start", f7: "Part 3: Nigeria, for free", cta: "Part 3: Nigeria, for free" };
 const E = (c) => `<span class="emo">${c}</span>`;   // sizes come from ui.css
