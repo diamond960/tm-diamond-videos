@@ -599,6 +599,22 @@
    "date": "2026-12-28",
    "video_id": "Wqcts-wAwkU",
    "url": "https://youtu.be/Wqcts-wAwkU"
+  },
+  {
+   "n": 28,
+   "title": "How to Create Your First Virtual Machine (Free, 5 Steps) #shorts",
+   "description": "First virtual machine in 5 steps: check Virtualization is Enabled in Task Manager (BIOS if not), install VirtualBox from virtualbox.org, download the Ubuntu Desktop ISO, click New (name, ISO, own username/password, 4096 MB, 2 CPUs, 25 GB+ disk), then Start and sign in.",
+   "tags": [
+    "virtual machine",
+    "how to create a virtual machine",
+    "virtualbox",
+    "ubuntu virtualbox"
+   ],
+   "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/852633ed-9aa2-4463-853f-d13b92ef3ed4.mp4",
+   "status": "scheduled",
+   "date": "2026-12-29",
+   "video_id": "pcCUGMaO8Nc",
+   "url": "https://youtu.be/pcCUGMaO8Nc"
   }
  ]
 }
