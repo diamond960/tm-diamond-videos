@@ -86,12 +86,12 @@ seg("f7", [
    HL(["rc_1"], W("why", -0.15), 1.8),
    HL(["rc_2"], W("stop", -0.15), 2.6)], 0.3),
  ("x", "Finally, save it as a PDF and send it to your manager or security team.", [
-   {"k": "click", "el": "rb_file", "at": W("save", -0.15), "nocam": 1},
-   {"k": "open", "win": "sv", "at": W("save", 0.15)},
+   {"k": "click", "el": "rb_file", "at": W("finally", 0.0), "nocam": 1},
+   {"k": "open", "win": "sv", "at": W("save", -0.1)},
    {"k": "drop", "el": "sv_type", "opts": ["Word Document (*.docx)", "PDF (*.pdf)", "Plain Text (*.txt)", "Web Page (*.htm)"], "v": "PDF (*.pdf)", "at": W("as", 0.0), "pickAt": W("pdf", 0.15)},
-   {"k": "click", "el": "sv_save", "at": W("send", -0.05)},
-   {"k": "close", "win": "sv", "at": W("send", 0.3)},
-   S("saved", "on", W("send", 0.35), snd="ding")], 0.4),
+   {"k": "click", "el": "sv_save", "at": W("send", 0.05)},
+   {"k": "close", "win": "sv", "at": W("send", 0.45)},
+   S("saved", "on", W("send", 0.5), snd="ding")], 0.4),
 ], n=7, b1="STEP 7", name="Lessons")
 seg("cta", [
  ("o", "Know someone who wants a job in cybersecurity? Send them this video. Their future boss will thank you.", [], 0.35),
