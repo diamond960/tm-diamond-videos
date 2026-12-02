@@ -41,7 +41,7 @@ function gpWin() {
 // ---------- side panel + presenter wrapper ----------
 function side() {
  return `<div id="side"><div class="sdh"><span class="sdl">TM</span><div><b>TM DIAMOND</b><i>${TITLE}</i></div></div>` +
-  `<div class="sdbox"><i>WAY</i><div class="sdn"><b id="sd_n">–</b><span id="sd_of">/ 5</span></div><div class="sdt" id="sd_t">Make money with $0</div></div>` +
+  `<div class="sdbox"><i>WAY</i><div class="sdn"><b id="sd_n"></b><span id="sd_of">/ 5</span></div><div class="sdt" id="sd_t">Make money with $0</div></div>` +
   `<div class="sdbox sdup"><i>UP NEXT</i><div class="sdu" id="sd_u">#1 What you need</div></div></div>`;
 }
 const SHARE = { t1: "Send this to a friend", t2: "who thinks AI will take their job", badge: "\u{1F916} AI WORKS FOR ME", bw: "work" };
@@ -71,6 +71,9 @@ function evAt(k, t) { const L2 = EV.set[k] || []; let c = null; for (const e of 
 let lastImg = "";
 function CUSTOM(t) {
  $("tb").style.visibility = "hidden";
+ { const hk = S.findIndex(s2 => s2.seg !== "hook"), inHook = hk > 0 && t < S[hk].start - 0.3, q = inHook ? 1 : clamp(1 - (t - S[hk].start + 0.3) / 0.4);
+   $("gp_frame").style.transform = q > 0 ? `translate(${300 * q}px,${70 * q}px) scale(${1 - 0.38 * q})` : "none"; $("gp_frame").style.transformOrigin = "100% 50%";
+   document.querySelector(".gpk").style.opacity = 1 - q; }
  // real ChatGPT frames per way: <set>_empty -> <set>_type (typing frames spread to the next event) -> <set>_typed -> <set>_ans (answer streams in)
  { const e = evAt("gpx", t); let src = "gp/desc_empty.jpg";
    if (e) { const [k, ph] = e.v.split("_"), N = GPN[k];

@@ -29,7 +29,7 @@ seg("hook", [
  ("i", "Five real ways to make money with free AI, and you don't need money or experience to start.", [
    S("gpx", "desc_ans", B(0.0))]),
  ("i", "I'll break each one down step by step. And stay for way number five, because it can keep paying you after you make it once.", [], 0.5),
-], hw="gp", hc={"x": 800, "y": 500, "z": 0.8175, "z2": 0.86}, hbg=0.62, hk=HK,
+], hw="gp", hc={"x": 800, "y": 500, "z": 0.8175, "z2": 0.86}, hbg=0.55, hk=HK,
    chips=["Descriptions", "Short clips", "Flyers", "CVs", "Digital products", "Pick yours", "3 rules"])
 seg("f1", [
  ("t", "Way one: write product descriptions for online sellers.", [
