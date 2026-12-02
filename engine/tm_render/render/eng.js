@@ -77,7 +77,7 @@ function curTarget(p) { if (p.el) { const r = posAt(p.el); const rowish = ROWRX.
 CURP.forEach(p => { const q = curTarget(p); p.x = q.x; p.y = q.y; });
 function curAt(t) { if (!CURP.length || t <= CURP[0].t - 0.6) return null; let prev = { x: CURP[0].x + 120, y: CURP[0].y + 140, t: CURP[0].t - 0.7 }; for (const p of CURP) { if (t < p.t) { const d = Math.min(0.5, Math.max(0.12, p.t - prev.t - 0.02)), s = p.t - d; if (t <= s) return { x: prev.x, y: prev.y }; const e = eio((t - s) / d); return { x: lerp(prev.x, p.x, e), y: lerp(prev.y, p.y, e) }; } prev = p; } return { x: prev.x, y: prev.y }; }
 // ---------- camera ----------
-const VW = 1028, VH = 950, FULL = { x: 800, y: 500, z: 0.645 };
+const VW = typeof VPW !== "undefined" ? VPW : 1028, VH = typeof VPH !== "undefined" ? VPH : 950, FULL = typeof VPFULL !== "undefined" ? VPFULL : { x: 800, y: 500, z: 0.645 };   // landscape projects set VPW/VPH/VPFULL in ui.js
 function topWin(t) { let best = null, bt = -1e9; Object.keys(WINS).forEach(w => { const o = openT(w, t); if (o !== null && o > bt) { bt = o; best = w; } }); return best; }
 const frameAt = t => { const w = topWin(t); return w ? (FRAME[w] || FULL) : FULL; };
 function focBox(f) { const els = f.els || [f.el]; let bx = null; els.forEach(id => { const r = posAt(id); bx = bx ? { x: Math.min(bx.x, r.x), y: Math.min(bx.y, r.y), x2: Math.max(bx.x2, r.x + r.w), y2: Math.max(bx.y2, r.y + r.h) } : { x: r.x, y: r.y, x2: r.x + r.w, y2: r.y + r.h }; });

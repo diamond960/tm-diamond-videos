@@ -4,7 +4,7 @@ const path = require('path');
 (async () => {
   const mode = process.argv[2];
   const browser = await chromium.launch({ args: ['--disable-web-security', '--allow-file-access-from-files', '--force-color-profile=srgb'] });
-  const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
+  const page = await browser.newPage({ viewport: { width: +(process.env.FW || 1080), height: +(process.env.FH || 1920) }, deviceScaleFactor: 1 });
   page.on('pageerror', e => console.log('PAGEERR', e.message));
   await page.goto('file://' + path.resolve('index.html'));
   await page.evaluate(async () => { await document.fonts.ready; await Promise.all([...document.images].map(i => i.complete ? 0 : new Promise(r => { i.onload = i.onerror = r; }))); });
