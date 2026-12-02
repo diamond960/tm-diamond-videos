@@ -1,7 +1,8 @@
 """long05: How to Make Money With AI in 2026 (Real Ways, No Hype) - landscape, real web pages (1280x720 captures).
 One beat per spoken sentence (long/05/tight.json). Screens (all real, Edge on the Windows capture PC, no sign-ins):
   F = long05_01 FTC Operation AI Comply press release, P = long05_12 PeoplePerHour video editing,
-  Y = long05_13 YouTube Help (monetization policies + GenAI disclosure), T = long05_14 YouTube search "podcast clips",
+  Y = long05_13 YouTube Help (monetization policies + GenAI disclosure),
+  M = long05_18 YouTube search "podcast clips" (all results, then channels only) + the July 2025 policy notice lines,
   E = long05_15 Etsy / Gumroad planner templates, C = long05_16 ChatGPT (no account) bakery captions.
 Edge's find bar highlights the exact words (orange) - long/05/find_hl.py finds them for the camera and boxes.
 Run: python3 long/05/make_spec.py"""
@@ -17,7 +18,7 @@ R = os.path.dirname(os.path.dirname(D))
 sys.path.insert(0, D)
 from find_hl import find  # noqa: E402
 
-SRC = {"F": "long05_01", "P": "long05_12", "Y": "long05_13", "T": "long05_14", "E": "long05_15", "C": "long05_16"}
+SRC = {"F": "long05_01", "P": "long05_12", "Y": "long05_13", "M": "long05_18", "E": "long05_15", "C": "long05_16"}
 ALL = os.path.join(R, "captures", "long05_all")
 os.makedirs(ALL, exist_ok=True)
 for k, src in SRC.items():
@@ -53,6 +54,7 @@ WORDS = T["words"]
 RED = [255, 70, 70]
 G = None
 FULL = (640, 360, 720)
+PF = (640, 270, 540)   # PeoplePerHour full view without the cookie banner
 norm = lambda w: re.sub(r"[^a-z0-9]", "", w.lower())
 
 
@@ -75,7 +77,7 @@ def on(ref, h=480, box=True, col=G):
     return b
 
 
-MONT = ["P:pph_pg1", "T:ytday_results", "Y:mon_top", "E:etsy_100", "C:answer_12"]
+MONT = ["P:pph_pg1", "M:ytch_results", "Y:mon_top", "E:etsy_100", "C:answer_12"]
 TYPED = all_of("C:typed")
 ANS = [get(f"C:answer_{n}") for n in (1, 2, 3, 4, 5, 6, 8, 10, 12)]
 
@@ -87,34 +89,34 @@ B = {
     3: dict(shot="E:etsy_100"),
     4: on("F:sevenfig", 520, col=RED),
     5: dict(shot=MONT[0], after=[(0.2, MONT[1]), (0.4, MONT[2]), (0.6, MONT[3]), (0.8, MONT[4])]),
-    6: on("Y:mon_example", 520, col=RED),
-    # 1 services
-    7: dict(shot="P:pph_100"),
-    8: dict(shot="P:pph_100", cam=(640, 300, 560)),
-    9: dict(shot="P:pph_pg1"),
-    10: dict(shot="P:pph_pg1", cam=(640, 300, 600)),
-    11: dict(shot="P:pph_100", cam=(560, 330, 520)),
-    12: dict(shot="P:pph_pg1", cam=(560, 260, 520)),
-    13: dict(shot="P:pph_pg2"),
-    14: dict(shot="P:pph_pg2", cam=(640, 300, 600)),
-    15: dict(shot="P:pph_pg1", cam=(480, 280, 500)),
+    6: on("Y:mon_mass", 520, col=RED),
+    # 1 services (PeoplePerHour: camera stays above its cookie banner, y > 605)
+    7: dict(shot="P:pph_100", cam=PF),
+    8: dict(shot="P:pph_100", cam=(560, 280, 480)),
+    9: dict(shot="P:pph_pg1", cam=PF),
+    10: dict(shot="P:pph_pg1", cam=(640, 260, 500)),
+    11: dict(shot="P:pph_100", cam=(540, 300, 480), boxes=[([136, 362, 808, 84], None, 0.3, None)]),
+    12: dict(shot="P:pph_pg1", cam=(640, 250, 500)),
+    13: dict(shot="P:pph_pg1", cam=PF),
+    14: dict(shot="P:pph_100", cam=PF),
+    15: dict(shot="P:pph_pg1", cam=(400, 250, 480)),
     16: dict(shot="C:answer_12"),
     17: dict(shot="C:answer_12", cam=(700, 420, 500)),
-    18: dict(shot="P:pph_pg1"),
-    19: dict(shot="P:pph_pg1", cam=(560, 260, 520)),
+    18: dict(shot="P:pph_pg1", cam=PF),
+    19: dict(shot="P:pph_pg1", cam=(640, 260, 500)),
     # 2 short clips
-    20: dict(shot="T:yt_results"),
-    21: dict(shot="T:yt_results", cam=(560, 300, 520)),
-    22: dict(shot="T:yt_results"),
-    23: dict(shot="T:yt_results", after=[(0.62, "T:ytday_results")]),
-    24: dict(shot="T:ytday_pg1", after=[(0.5, "T:ytday_pg2")]),
-    25: dict(shot="T:ytday_pg3"),
-    26: dict(shot="T:ytday_results", cam=(560, 330, 540)),
-    27: dict(shot="T:yt_results", cam=(560, 300, 520)),
-    28: dict(shot="T:ytday_pg1"),
-    29: dict(shot="T:ytday_pg2"),
-    30: dict(shot="T:ytday_results"),
-    31: dict(shot="T:yt_results"),
+    20: dict(shot="M:yt_results"),
+    21: dict(shot="M:yt_results", cam=(560, 330, 540)),
+    22: dict(shot="M:yt_pg1"),
+    23: dict(shot="M:yt_results", after=[(0.62, "M:ytch_results")]),
+    24: dict(shot="M:ytch_results", after=[(0.5, "M:ytch_pg1")]),
+    25: dict(shot="M:ytch_pg2"),
+    26: dict(shot="M:yt_pg2"),
+    27: dict(shot="M:yt_results", cam=(560, 330, 540)),
+    28: dict(shot="M:ytch_pg1"),
+    29: dict(shot="M:ytch_pg2", cam=(640, 330, 560)),
+    30: dict(shot="M:ytch_results"),
+    31: dict(shot="M:yt_results"),
     32: dict(shot="Y:mon_top"),
     33: dict(shot="Y:mon_top", cam=(640, 330, 560)),
     # 3 YouTube channel, the right way
@@ -123,16 +125,16 @@ B = {
     36: dict(shot="Y:mon_top"),
     37: dict(**on("Y:mon_july", 500), after=[(0.55, "Y:mon_inauth")]),
     38: on("Y:mon_mass", 500),
-    39: dict(shot="Y:mon_example"),
-    40: on("Y:mon_example", 480, col=RED),
-    41: on("Y:mon_slides", 500),
-    42: dict(shot="Y:mon_slides_clean"),
-    43: dict(shot="Y:mon_slides_clean", cam=(640, 360, 600)),
+    39: dict(shot="M:mon_inelig"),
+    40: dict(**on("M:mon_inelig", 480, col=RED), after=[(0.55, "M:mon_orig")]),
+    41: on("Y:mon_mass", 520, col=RED),
+    42: dict(shot="Y:mon_mass_clean"),
+    43: dict(shot="Y:mon_mass_clean", cam=(640, 360, 600)),
     44: dict(shot="Y:dis_top"),
     45: dict(**on("Y:dis_real", 500), after=[(0.55, "Y:dis_place")]),
     46: dict(**on("Y:dis_script", 500), after=[(0.65, "Y:dis_caption")]),
     47: on("Y:dis_aiuse", 500),
-    48: on("Y:mon_reused", 500, col=RED),
+    48: dict(**on("M:mon_reused", 500, col=RED), after=[(0.6, "M:mon_clips")]),
     # 4 digital products
     49: dict(shot="E:etsy_100"),
     50: dict(shot="E:etsy_100", cam=(600, 420, 560)),

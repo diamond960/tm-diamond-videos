@@ -1,5 +1,5 @@
 """long05 YouTube thumbnail: the owner on his red grid (frame of templates/tmd/bottom.mp4), a real screenshot
-from the video, 2-4 huge words. Run: python3 long/05/make_thumb.py SCREENSHOT.png [crop x0,y0,x1,y1]"""
+from the video, 2-4 huge words. Run: python3 long/05/make_thumb.py SCREENSHOT.png [crop x0,y0,x1,y1] [underline x0,y0,x1,y1]"""
 import os
 import subprocess
 import sys
@@ -25,7 +25,10 @@ img.paste(bg.crop((0, 0, 200, H)).resize((W - bg.width + 10, H)), (0, 0)) if bg.
 shot = Image.open(sys.argv[1]).convert("RGB")
 if len(sys.argv) > 2:
     shot = shot.crop(tuple(int(v) for v in sys.argv[2].split(",")))
-pw = 700
+if len(sys.argv) > 3:   # red marker underline, in crop pixels
+    x0, y0, x1, y1 = (int(v) for v in sys.argv[3].split(","))
+    ImageDraw.Draw(shot).line([(x0, y0), (x1, y1)], fill=RED, width=7)
+pw = 720
 ph = int(pw * shot.height / shot.width)
 shot = shot.resize((pw, ph), Image.LANCZOS)
 fr = Image.new("RGB", (pw + 16, ph + 16), WHITE)
