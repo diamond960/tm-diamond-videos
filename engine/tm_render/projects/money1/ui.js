@@ -72,7 +72,7 @@ let lastImg = "";
 function CUSTOM(t) {
  $("tb").style.visibility = "hidden";
  { const hk = S.findIndex(s2 => s2.seg !== "hook"), inHook = hk > 0 && t < S[hk].start - 0.3, q = inHook ? 1 : clamp(1 - (t - S[hk].start + 0.3) / 0.4);
-   $("gp_frame").style.transform = q > 0 ? `translate(${300 * q}px,${70 * q}px) scale(${1 - 0.38 * q})` : "none"; $("gp_frame").style.transformOrigin = "100% 50%";
+   $("gp_frame").style.transform = q > 0 ? `translate(${110 * q}px,${70 * q}px) scale(${1 - 0.38 * q})` : "none"; $("gp_frame").style.transformOrigin = "100% 50%";
    document.querySelector(".gpk").style.opacity = 1 - q; }
  // real ChatGPT frames per way: <set>_empty -> <set>_type (typing frames spread to the next event) -> <set>_typed -> <set>_ans (answer streams in)
  { const e = evAt("gpx", t); let src = "gp/desc_empty.jpg";
