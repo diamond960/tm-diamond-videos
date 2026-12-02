@@ -584,6 +584,21 @@
    "date": "2026-12-27",
    "video_id": "aU-9dFiXphI",
    "url": "https://youtu.be/aU-9dFiXphI"
+  },
+  {
+   "n": 27,
+   "title": "How to Write a Cybersecurity Incident Report (7 Steps) #shorts",
+   "description": "Cybersecurity incident report in 7 steps: header (ID, reporter, date, severity), summary, timeline, affected systems and data (72-hour breach deadlines), evidence (sender, links, IPs, screenshots - keep the logs), actions taken, root cause and lessons learned; save as PDF.",
+   "tags": [
+    "cybersecurity incident report",
+    "incident report",
+    "incident response"
+   ],
+   "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/0a162b5b-93fe-4947-81d7-2d8fb704c436.mp4",
+   "status": "scheduled",
+   "date": "2026-12-28",
+   "video_id": "Wqcts-wAwkU",
+   "url": "https://youtu.be/Wqcts-wAwkU"
   }
  ]
 }
