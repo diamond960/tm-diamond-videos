@@ -1,16 +1,16 @@
 from PIL import Image, ImageDraw
 import os
 # real screens from the Windows capture PC (1280x720): captures/cpu01 (and the cpu02 retake when it is there)
-A = '/home/user/rp/captures/cpu01/'; B2 = '/home/user/rp/captures/cpu02/'; B3 = '/home/user/rp/captures/cpu03/'; B4 = '/home/user/rp/captures/cpu04/'; G = 'render/gp/'
+A = '/home/user/rp/captures/cpu01/'; B2 = '/home/user/rp/captures/cpu02/'; B3 = '/home/user/rp/captures/cpu03/'; B4 = '/home/user/rp/captures/cpu04/'; B5 = '/home/user/rp/captures/cpu05/'; G = 'render/gp/'
 FULL = (32, 0, 1248, 684)
 def pick(*names):
     for n in names:
         if os.path.exists(n): return n
     raise SystemExit('missing ' + str(names))
 import glob
-AM5 = None
-_f = sorted(glob.glob(B4 + '*_toms4_am5_clean.png'))
-if _f: AM5 = (_f[0], (150, 240, 790, 600), [])
+AM5 = (B4 + '004_toms4_am5_clean.png', (384, 280, 864, 550), [])
+_f = sorted(glob.glob(B5 + '*_toms5_am5_clean.png'))
+if _f: AM5 = (_f[0], (150, 250, 790, 610), [])
 J = [  # name, source, crop box (16:9), rings [(x, y, w, h)] in screen pixels
  ('tm_cpu', A + '007_tm_perf.png', (0, 0, 1216, 684), []),
  ('tm_name', A + '008_tm_perf2.png', (560, 30, 1280, 435), [(992, 112, 270, 34)]),
