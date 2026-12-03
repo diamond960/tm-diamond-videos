@@ -166,7 +166,7 @@
   },
   {
    "n": 20,
-   "status": "approved",
+   "status": "making",
    "approved_at": "2026-12-03",
    "length": "8-12 min",
    "topic": "Atlas Capture: Get Paid to Film Your Chores - Real or Fake? Full Setup, Step by Step",
@@ -187,7 +187,9 @@
     "https://origindatapartners.com/physical-ai/is-atlas-capture-legit",
     "https://www.technologyreview.com/2026/04/01/1134863/humanoid-data-training-gig-economy-2026-breakthrough-technology/amp/"
    ],
-   "screens": "Film on the capture PC: atlascapture.io (home, how it works, requirements, FAQ), vision-program page (iPhone list), the App Store page incl. its official app screenshots (scroll the screenshot carousel), Origin article red-flag section, Trustpilot summary. Owner phone recordings in content/owner_recordings/atlas/ if present."
+   "screens": "Film on the capture PC: atlascapture.io (home, how it works, requirements, FAQ), vision-program page (iPhone list), the App Store page incl. its official app screenshots (scroll the screenshot carousel), Origin article red-flag section, Trustpilot summary. Owner phone recordings in content/owner_recordings/atlas/ if present.",
+   "long": "long/09",
+   "started_at": "2026-12-03"
   }
  ]
 }
