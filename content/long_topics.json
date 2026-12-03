@@ -166,7 +166,7 @@
   },
   {
    "n": 20,
-   "status": "making",
+   "status": "made - upload pending",
    "approved_at": "2026-12-03",
    "length": "8-12 min",
    "topic": "Atlas Capture: Get Paid to Film Your Chores - Real or Fake? Full Setup, Step by Step",
@@ -190,6 +190,18 @@
    "screens": "Film on the capture PC: atlascapture.io (home, how it works, requirements, FAQ), vision-program page (iPhone list), the App Store page incl. its official app screenshots (scroll the screenshot carousel), Origin article red-flag section, Trustpilot summary. Owner phone recordings in content/owner_recordings/atlas/ if present.",
    "long": "long/09",
    "started_at": "2026-12-03"
+  },
+  {
+   "n": 21,
+   "status": "proposed",
+   "proposed_at": "2026-12-03",
+   "length": "8-12 min",
+   "topic": "micro1: How to Join, Get Verified and Get Paid - Full Setup, Step by Step",
+   "format": "TEACHER: one-app setup class (promised at the end of long/09 Atlas Capture)",
+   "evidence": "Promised in long/09; MIT Technology Review (Apr 2026): micro1 pays recorders in 50+ countries incl. Nigeria. Related: topic 17 (micro1 AI interview).",
+   "sources": [
+    "https://www.technologyreview.com/2026/04/01/1134863/humanoid-data-training-gig-economy-2026-breakthrough-technology/amp/"
+   ]
   }
  ]
 }
