@@ -51,7 +51,7 @@ const FACT = { tm_cpu: "The CPU = your computer's <span class='y'>brain</span>",
 const SMALL = { set_open: "Opens Settings", tm_open: "Opens Task Manager" };
 function gpWin() {
  return `<div class="win sl" id="w_gp" style="left:0;top:0;width:1600px;height:1000px"><div class="gpk"><div class="kick" id="gp_kick">STEP 1</div><div class="big2" id="gp_head">CPU</div></div>` +
-  `<div class="gpf" id="gp_frame"><img id="gp_img" src="gp/tm_cpu.jpg"></div><div class="keys" id="gp_keys"></div><div class="fact" id="gp_fact"></div></div>`;
+  `<div class="gpf" id="gp_frame"><img id="gp_img" src="gp/intel_top.jpg"></div><div class="keys" id="gp_keys"></div><div class="fact" id="gp_fact"></div></div>`;
 }
 const SHARE = { t1: "Send this to a friend", t2: "about to buy a new laptop", badge: "✅ RIGHT CHIP", bw: "wrong" };
 const SHARE_HTML = () => `<div class="shh"><span class="shic"><svg width="38" height="38" viewBox="0 0 24 24"><path d="M14 5l7 7-7 7v-4.2c-5 0-8.3 1.5-11 5.2 1-5.2 4-10.3 11-11.3z" fill="#111"/></svg></span><b>SHARE IT</b></div>` +
@@ -64,7 +64,7 @@ function buildUI() {
 const VIS = (id, on) => { $(id).style.visibility = on ? "inherit" : "hidden"; };
 const TXP = ["end"];
 const REV = { en: ["en", 5] };
-const SET0 = { tx: "end", en: "0", gpx: "tm_cpu", dec: "0" };
+const SET0 = { tx: "end", en: "0", gpx: "intel_top", dec: "0" };
 const DNOTE = { tier: "<span class='y'>7</span> beats <span class='y'>5</span>", gen: "<span class='y'>2</span>65 = Series 2 · <span class='y'>9</span>800 = 9000 series", suf: "The letters tell you <span class='y'>what it's built for</span>", rule: "", "0": "" };
 const SETF = {
  tx: v => TXP.forEach(k => VIS("tp_" + k, k === v)),
@@ -86,7 +86,7 @@ function CUSTOM(t) {
    document.querySelector(".gpk").style.opacity = 1 - q; $("gp_fact").style.opacity = 1 - q; $("gp_keys").style.opacity = 1 - q;
    const kq = e && KEYS[e.v] ? clamp(age / 0.35) : 1; $("gp_keys").style.transform = `scale(${lerp(0.6, 1, eback(kq))})`;
    const fq = e && !KEYS[e.v] ? clamp(age / 0.3) : 1; $("gp_fact").style.transform = `translateY(${(1 - eio(fq)) * 24}px)`;
-   const src = `gp/${e ? e.v : "tm_cpu"}.jpg`; if (src !== lastImg) { $("gp_img").src = src; lastImg = src; } }
+   const src = `gp/${e ? e.v : "intel_top"}.jpg`; if (src !== lastImg) { $("gp_img").src = src; lastImg = src; } }
  { const e = evAt("dec", t), age = e ? t - e.t : 9, p = eback(clamp(age / 0.35));
    document.querySelectorAll("#w_dc em").forEach(el => { el.style.transform = `translateX(-50%) scale(${lerp(0.4, 1, p)})`; });
    $("dc_rule").style.transform = `scale(${lerp(0.7, 1, p)})`; $("dc_note").style.opacity = clamp(age / 0.3); }

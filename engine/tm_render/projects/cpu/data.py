@@ -17,7 +17,7 @@ HK = [{"y": 34, "h": '<span class="anton wh" style="font-size:118px">INTEL</span
       {"y": 168, "h": '<span class="anton yel" style="font-size:150px">OR AMD?</span>', "t": 0.3},
       {"y": 340, "h": '<span class="serif" style="font-size:58px">stay for step five</span>', "w": "five", "si": 1, "o": -0.1}]
 seg("hook", [
- ("i", "Intel or AMD? Most people pick by the brand, and that's the mistake.", [SHOT("tm_cpu", B(0.0))]),
+ ("i", "Intel or AMD? Most people pick by the brand, and that's the mistake.", [SHOT("intel_top", B(0.0)), SHOT("amd_top", W("amd", -0.1))]),
  ("i", "Here's how to choose in five steps, and stay for step five: which one wins for gaming.", [], 0.4),
 ], hw="gp", hc={"x": 800, "y": 500, "z": 0.95, "z2": 0.99}, hbg=0.45, hk=HK,
    chips=["What", "Check", "Name", "Letters", "Buy"])

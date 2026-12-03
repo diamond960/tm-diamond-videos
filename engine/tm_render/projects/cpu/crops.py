@@ -1,7 +1,7 @@
 from PIL import Image, ImageDraw
 import os
 # real screens from the Windows capture PC (1280x720): captures/cpu01 (and the cpu02 retake when it is there)
-A = '/home/user/rp/captures/cpu01/'; B2 = '/home/user/rp/captures/cpu02/'; G = 'render/gp/'
+A = '/home/user/rp/captures/cpu01/'; B2 = '/home/user/rp/captures/cpu02/'; B3 = '/home/user/rp/captures/cpu03/'; G = 'render/gp/'
 FULL = (32, 0, 1248, 684)
 def pick(*names):
     for n in names:
@@ -26,17 +26,10 @@ J = [  # name, source, crop box (16:9), rings [(x, y, w, h)] in screen pixels
  ('amd_g', A + '032_g8700_f1_clean.png', (440, 240, 1236, 688), []),
  ('amd_x3d', A + '027_x3d_f1_clean.png', (440, 240, 1236, 688), []),
  ('toms_top', A + '035_toms_top.png', FULL, []),
- ('toms_gaming', A + '037_toms_f1_clean.png', (120, 260, 880, 688), []),
- ('toms_value', A + '039_toms_f2_clean.png', (110, 250, 870, 678), []),
+ ('toms_gaming', B2 + '009_toms2_f1_clean.png', (150, 230, 790, 590), []),
+ ('toms_value', B2 + '011_toms2_f2_clean.png', (150, 240, 790, 600), []),
  ('toms_am5', A + '041_toms_f3_clean.png', (420, 280, 1060, 640), []),
 ]
-# the retake (cpu02) replaces these when it exists
-R2 = {'amd_tier': ('amdt_f3_clean', FULL), 'toms_top': ('toms2_top', FULL)}
-if os.path.isdir(B2):
-    import glob
-    for k, (lab, box) in R2.items():
-        f = sorted(glob.glob(B2 + '*_' + lab + '.png'))
-        if f: J = [j for j in J if j[0] != k] + [(k, f[0], box, [])]
 for name, src, box, rings in J:
     im = Image.open(src).convert('RGB')
     d = ImageDraw.Draw(im)
