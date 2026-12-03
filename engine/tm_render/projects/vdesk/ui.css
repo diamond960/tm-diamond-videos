@@ -35,3 +35,7 @@
 .kp{font:900 56px Mont,sans-serif;color:#FFD60A}
 .fact.sm{top:930px;font-size:44px;color:#c9d0dc}
 .row .kcs{display:flex;gap:8px;margin-top:8px}.row .kcs .kc{min-width:60px;height:60px;padding:0 14px;font-size:28px;border-radius:12px;box-shadow:0 5px 0 #7b8496}.row .kcs .kc.kwin{box-shadow:0 5px 0 #0c3d7a}.row .kcs .kp{font-size:30px}
+/* compact recap rows */
+#tp_end .row{padding:10px 20px;gap:20px;border-radius:22px}#tp_end .ric{width:74px;height:74px;border-radius:18px}#tp_end .ric .emo{font-size:44px}
+#tp_end .row b{font-size:38px}#tp_end .row i{font-size:28px}#tp_end .kcs .kc{min-width:48px;height:46px;font-size:22px;padding:0 10px}#tp_end .kcs svg{width:26px;height:26px}#tp_end .kcs .kp{font-size:24px}
+#tp_end .big{font-size:110px}

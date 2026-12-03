@@ -21,7 +21,7 @@ function txWin() {
  return `<div class="win sl" id="w_tx" style="left:0;top:0;width:1600px;height:1000px">` +
   pg("end", `<div class="kick">SAVE THIS</div><div class="big">6 <span class="y">STEPS</span></div><div class="rows" style="gap:12px;margin-top:22px">` +
    ROW("en1", "\u{1F5C2}️", "Open Task View", KS(["WIN", "Tab"])) + ROW("en2", "➕", "New desktop", KS(["WIN", "Ctrl", "D"])) +
-   ROW("en3", "✏️", "Name it", TXT("Click the name, type, Enter")) + ROW("en4", "\u{1F449}", "Move an app", TXT("Drag the window onto a desktop")) +
+   ROW("en3", "✏️", "Name it", TXT("Click the name, type, Enter")) + ROW("en4", "\u{1F449}", "Move an app", TXT("Right-click it \u2192 Move to")) +
    ROW("en5", "\u{1F501}", "Switch", KS(["WIN", "Ctrl", "← →"])) + ROW("en6", "✖️", "Close", KS(["WIN", "Ctrl", "F4"])) + `</div>`) + `</div>`;
 }
 // each real screen: which step it belongs to, the keys to show under it, or one fact line
