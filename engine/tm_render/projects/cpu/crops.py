@@ -1,12 +1,16 @@
 from PIL import Image, ImageDraw
 import os
 # real screens from the Windows capture PC (1280x720): captures/cpu01 (and the cpu02 retake when it is there)
-A = '/home/user/rp/captures/cpu01/'; B2 = '/home/user/rp/captures/cpu02/'; B3 = '/home/user/rp/captures/cpu03/'; G = 'render/gp/'
+A = '/home/user/rp/captures/cpu01/'; B2 = '/home/user/rp/captures/cpu02/'; B3 = '/home/user/rp/captures/cpu03/'; B4 = '/home/user/rp/captures/cpu04/'; G = 'render/gp/'
 FULL = (32, 0, 1248, 684)
 def pick(*names):
     for n in names:
         if os.path.exists(n): return n
     raise SystemExit('missing ' + str(names))
+import glob
+AM5 = None
+_f = sorted(glob.glob(B4 + '*_toms4_am5_clean.png'))
+if _f: AM5 = (_f[0], (150, 240, 790, 600), [])
 J = [  # name, source, crop box (16:9), rings [(x, y, w, h)] in screen pixels
  ('tm_cpu', A + '007_tm_perf.png', (0, 0, 1216, 684), []),
  ('tm_name', A + '008_tm_perf2.png', (560, 30, 1280, 435), [(992, 112, 270, 34)]),
@@ -25,10 +29,10 @@ J = [  # name, source, crop box (16:9), rings [(x, y, w, h)] in screen pixels
  ('amd_tier', A + '020_amd_top.png', (40, 40, 1240, 715), []),
  ('amd_g', A + '032_g8700_f1_clean.png', (440, 240, 1236, 688), []),
  ('amd_x3d', A + '027_x3d_f1_clean.png', (440, 240, 1236, 688), []),
- ('toms_top', A + '035_toms_top.png', FULL, []),
+ ('toms_top', B3 + '002_toms3_title_clean.png', (150, 418, 592, 667), []),
  ('toms_gaming', B2 + '009_toms2_f1_clean.png', (150, 230, 790, 590), []),
  ('toms_value', B2 + '011_toms2_f2_clean.png', (150, 240, 790, 600), []),
- ('toms_am5', A + '041_toms_f3_clean.png', (420, 280, 1060, 640), []),
+ ('toms_am5', *(AM5 if AM5 else (B3 + '006_toms3_am5_clean.png', (384, 300, 784, 525), []))),
 ]
 for name, src, box, rings in J:
     im = Image.open(src).convert('RGB')
