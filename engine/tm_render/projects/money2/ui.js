@@ -84,7 +84,7 @@ function CUSTOM(t) {
    $("gp_frame").style.transformOrigin = "100% 50%";
    // real page: shrunk to the right during the hook; otherwise a slow push-in from the moment it appears
    const e = evAt("gpx", t), age = e ? t - e.t : 0, z = 1 + 0.05 * clamp(age / 6);
-   $("gp_frame").style.transform = q > 0 ? `translate(${130 * q}px,${130 * q}px) scale(${1 - 0.45 * q})` : "none";
+   $("gp_frame").style.transform = q > 0 ? `translate(${120 * q}px,${180 * q}px) scale(${1 - 0.5 * q})` : "none";
    $("gp_img").style.transformOrigin = "50% 30%"; $("gp_img").style.transform = q > 0 ? "none" : `scale(${z})`;
    document.querySelector(".gpk").style.opacity = 1 - q;
    const src = `gp/${e ? e.v : "sj_100"}.jpg`; if (src !== lastImg) { $("gp_img").src = src; lastImg = src; } }
