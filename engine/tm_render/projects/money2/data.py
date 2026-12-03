@@ -23,7 +23,7 @@ HK = [{"y": 110, "h": '<span class="anton wh" style="font-size:120px">9 SURVEY A
       {"y": 510, "h": '<span class="serif" style="font-size:66px">real companies · real money</span>', "w": "nine", "si": 0, "k": 0, "o": 0.0},
       {"y": 630, "h": '<span class="anton wh" style="font-size:86px">STAY FOR </span><span class="anton yel" style="font-size:86px">APP #7</span>', "w": "stay", "si": 1, "o": -0.05}]
 seg("hook", [
- ("i", "Most survey apps never pay you. These nine actually do, and some of them are run by big companies like Google and [YouGov|You Gov].", [
+ ("i", "Most survey apps never pay you. These nine actually do, and some of them are run by big companies like Google and [YouGov.|You Gov.]", [
    SHOT("sj_100", B(0.0))]),
  ("i", "For each one, I'll show you where it works, how it pays, and how much you need before you can cash out. Stay for app number seven, because it pays you by the hour.", [], 0.5),
 ], hw="gp", hc={"x": 800, "y": 500, "z": 0.8175, "z2": 0.86}, hbg=0.55, hk=HK,
@@ -38,7 +38,7 @@ seg("f1", [
    *TO_TX("a1", W("swap", -0.3)), C("a1", 1, W("swap", 0.0)), C("a1", 2, W("gift", 0.0)), C("a1", 3, W("cash", 0.0))], 0.4),
 ], n=1, b1="APP 1", name="Toluna Influencers")
 seg("f2", [
- ("t", "App two: [AttaPoll|Atta Poll].", [*TO_TX("a2", B(-0.35))], 0.3),
+ ("t", "App two: [AttaPoll.|Atta Poll.]", [*TO_TX("a2", B(-0.35))], 0.3),
  ("x", "On the UK App Store, it has about thirty nine thousand ratings, with four and a half stars.", [
    *TO_GP("atta_100", W("on", -0.2))], 0.3),
  ("x", "In the UK, you can cash out from three pounds, to your bank, PayPal, Revolut, or a gift card.", [
@@ -58,8 +58,8 @@ seg("f3", [
  ("x", "It's rated four point seven stars, from about eighty eight thousand ratings on the App Store.", [], 0.4),
 ], n=3, b1="APP 3", name="Poll Pay")
 seg("f4", [
- ("t", "App four: [Freecash|Free Cash].", [*TO_TX("a4", B(-0.35))], 0.3),
- ("x", "On [Freecash|Free Cash], you earn coins for surveys and other small tasks.", [
+ ("t", "App four: [Freecash.|Free Cash.]", [*TO_TX("a4", B(-0.35))], 0.3),
+ ("x", "On [Freecash,|Free Cash,] you earn coins for surveys and other small tasks.", [
    *TO_GP("freecash_100", W("on", -0.2))], 0.3),
  ("x", "PayPal cash out starts from five dollars, and Nigeria is on its list of PayPal countries.", [
    SHOT("fclim_f1", W("paypal", -0.2)), SHOT("fcpp_f1", W("nigeria", -0.3))], 0.3),
@@ -69,7 +69,7 @@ seg("f4", [
    C("a4", 2, W("gift", 0.0))], 0.4),
 ], n=4, b1="APP 4", name="Freecash")
 seg("f5", [
- ("t", "App five: [ySense|Why Sense].", [*TO_TX("a5", B(-0.35))], 0.3),
+ ("t", "App five: [ySense.|Why Sense.]", [*TO_TX("a5", B(-0.35))], 0.3),
  ("x", "[ySense|Why Sense] puts paid surveys, cash offers and quick tasks in one place.", [
    *TO_GP("ysense_100", W("puts", -0.2))], 0.3),
  ("x", "It pays with PayPal, Payoneer, Skrill or gift cards, depending on your country.", [
@@ -78,7 +78,7 @@ seg("f5", [
    C("a5", 1, W("most", 0.0))], 0.4),
 ], n=5, b1="APP 5", name="ySense")
 seg("f6", [
- ("t", "App six: [YouGov|You Gov].", [*TO_TX("a6", B(-0.35))], 0.3),
+ ("t", "App six: [YouGov.|You Gov.]", [*TO_TX("a6", B(-0.35))], 0.3),
  ("x", "[YouGov|You Gov] is the polling company you see in the news, and it pays its panel members in points for every survey.", [
    *TO_GP("yougov_100", W("you", -0.2)), SHOT("yougov_f1", W("points", -0.3))], 0.3),
  ("x", "Longer surveys pay more points. When your points reach a set balance, you swap them for a reward you choose.", [
@@ -123,7 +123,7 @@ seg("f9", [
 ], n=9, b1="APP 9", name="Survey Junkie")
 seg("f10", [
  ("t", "So which ones should you start with?", [S("tx", "pick", B(-0.35))], 0.3),
- ("x", "If you're in Nigeria, Kenya or Ghana, start with Toluna, Poll Pay and [Freecash|Free Cash].", [
+ ("x", "If you're in Nigeria, Kenya or Ghana, start with Toluna, Poll Pay and [Freecash.|Free Cash.]", [
    S("pk", "1", W("nigeria", -0.1), snd=P)], 0.3),
  ("x", "If you're in the US, the UK or Canada, you can use all nine, and Prolific pays by the hour.", [
    S("pk", "2", W("us", -0.1), snd=P)], 0.3),
