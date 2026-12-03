@@ -1,0 +1,71 @@
+﻿ControlType.Window | Settings | 1092,0,188,32
+ControlType.Button | Minimize Settings | 1142,0,46,32
+ControlType.Button | Restore Settings | 1188,0,46,32
+ControlType.Button | Close Settings | 1234,0,46,32
+ControlType.Window | Settings | 0,0,1280,672
+ControlType.Text | Settings | 50,16,1042,16
+ControlType.Edit | Search box, Find a setting | 382,8,516,32
+ControlType.Button | Back | 4,6,40,36
+ControlType.Button | runneradmin Local Account | 5,49,290,75
+ControlType.Image | User profile picture | 16,57,60,60
+ControlType.Text | runneradmin | 88,70,83,19
+ControlType.Text | Local Account | 88,89,83,16
+ControlType.ListItem | System | 16,143,280,36
+ControlType.ListItem | Bluetooth & devices | 16,183,280,36
+ControlType.ListItem | Network & internet | 16,223,280,36
+ControlType.ListItem | Personalization | 16,263,280,36
+ControlType.ListItem | Apps | 16,303,280,36
+ControlType.ListItem | Accounts | 16,343,280,36
+ControlType.ListItem | Time & language | 16,383,280,36
+ControlType.ListItem | Accessibility | 16,423,280,36
+ControlType.ListItem | Privacy & security | 16,463,280,36
+ControlType.ListItem | Windows Update | 16,503,280,36
+ControlType.Button | System | 324,51,134,44
+ControlType.Text | System | 325,54,92,38
+ControlType.Button | About | 459,54,79,38
+ControlType.Text | About | 459,54,79,38
+ControlType.Group | runnervmadfh8 | 326,111,930,69
+ControlType.Text | runnervmadfh8 | 343,128,95,19
+ControlType.Text | Virtual Machine | 343,147,85,16
+ControlType.Button | Rename this PC | 1109,130,130,32
+ControlType.Group | Device specifications | 326,183,930,321
+ControlType.Text | Device specifications | 385,208,128,19
+ControlType.Button | Copy | 1121,202,90,32
+ControlType.Button | Show more settings | 1215,202,32,32
+ControlType.Text | Device name | 385,261,80,19
+ControlType.Text | runnervmadfh8 | 499,261,712,19
+ControlType.Text | Processor | 385,286,60,19
+ControlType.Text | AMD EPYC 9V74 80-Core Processor                 (2.60 GHz) | 499,286,712,19
+ControlType.Text | Installed RAM | 385,311,86,19
+ControlType.Text | 16.0 GB | 499,311,712,19
+ControlType.Text | Device ID | 385,336,59,19
+ControlType.Text | 96BA9381-9C57-4B35-A910-934DC1586712 | 499,336,712,19
+ControlType.Text | Product ID | 385,361,66,19
+ControlType.Text | 00491-50000-00001-AA396 | 499,361,712,19
+ControlType.Text | System type | 385,386,75,19
+ControlType.Text | 64-bit operating system, x64-based processor | 499,386,712,19
+ControlType.Text | Pen and touch | 385,411,89,19
+ControlType.Text | No pen or touch input is available for this display | 499,411,712,19
+ControlType.Group | Related links | 327,446,928,57
+ControlType.Text | Related links | 343,462,81,41
+ControlType.Hyperlink | Domain or workgroup | 444,462,139,21
+ControlType.Text | Domain or workgroup | 445,463,137,19
+ControlType.Hyperlink | System protection | 603,462,114,21
+ControlType.Text | System protection | 604,463,112,19
+ControlType.Hyperlink | Advanced system settings | 737,462,162,21
+ControlType.Text | Advanced system settings | 738,463,160,19
+ControlType.Group | Windows specifications | 326,507,930,165
+ControlType.Text | Windows specifications | 385,532,144,19
+ControlType.Button | Copy | 1121,526,90,32
+ControlType.Button | Show more settings | 1215,526,32,32
+ControlType.Text | Edition | 385,585,43,19
+ControlType.Text | Windows Server 2025 Datacenter | 499,585,712,19
+ControlType.Text | Version | 385,610,46,19
+ControlType.Text | 24H2 | 499,610,712,19
+ControlType.Text | Installed on | 385,635,72,19
+ControlType.Text | ‎11/‎30/‎2026 | 499,635,712,19
+ControlType.Text | OS build | 385,660,54,12
+ControlType.Text | 26100.33828 | 499,660,712,12
+ControlType.TitleBar | Settings | 0,0,1280,23
+ControlType.MenuBar | System Menu Bar | 0,0,22,22
+ControlType.MenuItem | System | 0,0,22,22

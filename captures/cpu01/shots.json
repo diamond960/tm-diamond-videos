@@ -1,0 +1,919 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "desk",
+        "file":  "001_desk.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Settings",
+                   "x":  -8
+               },
+        "i":  2,
+        "rects":  {
+                      "sys":  {
+                                  "y":  143,
+                                  "w":  280,
+                                  "h":  36,
+                                  "name":  "System",
+                                  "x":  16
+                              }
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "set_open",
+        "file":  "002_set_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Settings",
+                   "x":  -8
+               },
+        "i":  3,
+        "rects":  {
+                      "about":  null,
+                      "sys":  {
+                                  "y":  143,
+                                  "w":  280,
+                                  "h":  36,
+                                  "name":  "System",
+                                  "x":  16
+                              }
+                  },
+        "cursor":  [
+                       156,
+                       161
+                   ],
+        "note":  "",
+        "label":  "set_system",
+        "file":  "003_set_system.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Settings",
+                   "x":  -8
+               },
+        "i":  4,
+        "rects":  {
+                      "about":  {
+                                    "y":  562,
+                                    "w":  938,
+                                    "h":  71,
+                                    "name":  "About",
+                                    "x":  321
+                                }
+                  },
+        "cursor":  [
+                       820,
+                       430
+                   ],
+        "note":  "about: {\"y\":562,\"w\":938,\"h\":71,\"name\":\"About\",\"x\":321}",
+        "label":  "set_about_seen",
+        "file":  "004_set_about_seen.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Settings",
+                   "x":  -8
+               },
+        "i":  5,
+        "rects":  {
+                      "pvalue":  {
+                                     "y":  286,
+                                     "w":  712,
+                                     "h":  19,
+                                     "name":  "AMD EPYC 9V74 80-Core Processor                 (2.60 GHz)",
+                                     "x":  499
+                                 },
+                      "plabel":  {
+                                     "y":  286,
+                                     "w":  60,
+                                     "h":  19,
+                                     "name":  "Processor",
+                                     "x":  385
+                                 }
+                  },
+        "cursor":  [
+                       790,
+                       598
+                   ],
+        "note":  "processor: {\"y\":286,\"w\":712,\"h\":19,\"name\":\"AMD EPYC 9V74 80-Core Processor                 (2.60 GHz)\",\"x\":499}",
+        "label":  "set_about",
+        "file":  "005_set_about.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  6,
+        "rects":  {
+                      "perf":  {
+                                   "y":  130,
+                                   "w":  40,
+                                   "h":  36,
+                                   "name":  "Performance",
+                                   "x":  4
+                               }
+                  },
+        "cursor":  [
+                       790,
+                       598
+                   ],
+        "note":  "",
+        "label":  "tm_open",
+        "file":  "006_tm_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  7,
+        "rects":  {
+                      "perf":  {
+                                   "y":  130,
+                                   "w":  40,
+                                   "h":  36,
+                                   "name":  "Performance",
+                                   "x":  4
+                               },
+                      "cpuname":  {
+                                      "y":  106,
+                                      "w":  904,
+                                      "h":  38,
+                                      "name":  "AMD EPYC 9V74 80-Core Processor ",
+                                      "x":  352
+                                  }
+                  },
+        "cursor":  [
+                       24,
+                       148
+                   ],
+        "note":  "cpu: {\"y\":106,\"w\":904,\"h\":38,\"name\":\"AMD EPYC 9V74 80-Core Processor \",\"x\":352}",
+        "label":  "tm_perf",
+        "file":  "007_tm_perf.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  8,
+        "rects":  {
+                      "cpuname":  {
+                                      "y":  106,
+                                      "w":  904,
+                                      "h":  38,
+                                      "name":  "AMD EPYC 9V74 80-Core Processor ",
+                                      "x":  352
+                                  }
+                  },
+        "cursor":  [
+                       24,
+                       148
+                   ],
+        "note":  "",
+        "label":  "tm_perf2",
+        "file":  "008_tm_perf2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel® Processor Names, Numbers and Generation List - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       24,
+                       148
+                   ],
+        "note":  "",
+        "label":  "intel_top",
+        "file":  "009_intel_top.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  10,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       24,
+                       148
+                   ],
+        "note":  "find:performance tier",
+        "label":  "intel_f1",
+        "file":  "010_intel_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel® Processor Names, Numbers and Generation List - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       24,
+                       148
+                   ],
+        "note":  "",
+        "label":  "intel_f1_clean",
+        "file":  "011_intel_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       24,
+                       148
+                   ],
+        "note":  "find:High performance, unlocked",
+        "label":  "intel_f2",
+        "file":  "012_intel_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel® Processor Names, Numbers and Generation List - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  13,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       24,
+                       148
+                   ],
+        "note":  "",
+        "label":  "intel_f2_clean",
+        "file":  "013_intel_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       24,
+                       148
+                   ],
+        "note":  "find:Requires discrete graphics",
+        "label":  "intel_f3",
+        "file":  "014_intel_f3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel® Processor Names, Numbers and Generation List - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  15,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       24,
+                       148
+                   ],
+        "note":  "",
+        "label":  "intel_f3_clean",
+        "file":  "015_intel_f3_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  16,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       24,
+                       148
+                   ],
+        "note":  "find:Highest performance, all SKUs unlocked",
+        "label":  "intel_f4",
+        "file":  "016_intel_f4.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel® Processor Names, Numbers and Generation List - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       24,
+                       148
+                   ],
+        "note":  "",
+        "label":  "intel_f4_clean",
+        "file":  "017_intel_f4_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  18,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       24,
+                       148
+                   ],
+        "note":  "find:Power efficient",
+        "label":  "intel_f5",
+        "file":  "018_intel_f5.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel® Processor Names, Numbers and Generation List - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  19,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       24,
+                       148
+                   ],
+        "note":  "",
+        "label":  "intel_f5_clean",
+        "file":  "019_intel_f5_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "AMD Ryzen™ Processors for Desktops - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  20,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "",
+        "label":  "amd_top",
+        "file":  "020_amd_top.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  21,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "find:Ryzen 9",
+        "label":  "amd_f1",
+        "file":  "021_amd_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "AMD Ryzen™ Processors for Desktops - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  22,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "",
+        "label":  "amd_f1_clean",
+        "file":  "022_amd_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  23,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "find:Ryzen 5",
+        "label":  "amd_f2",
+        "file":  "023_amd_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "AMD Ryzen™ Processors for Desktops - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  24,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "",
+        "label":  "amd_f2_clean",
+        "file":  "024_amd_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "AMD Ryzen™ 7 9800X3D Desktop Processor - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  25,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "",
+        "label":  "x3d_top",
+        "file":  "025_x3d_top.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  26,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "find:3D V-Cache",
+        "label":  "x3d_f1",
+        "file":  "026_x3d_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "AMD Ryzen™ 7 9800X3D Desktop Processor - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  27,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "",
+        "label":  "x3d_f1_clean",
+        "file":  "027_x3d_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  28,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "find:gaming",
+        "label":  "x3d_f2",
+        "file":  "028_x3d_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "AMD Ryzen™ 7 9800X3D Desktop Processor - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  29,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "",
+        "label":  "x3d_f2_clean",
+        "file":  "029_x3d_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "AMD Ryzen™ 7 8700G Desktop Processor - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  30,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "",
+        "label":  "g8700_top",
+        "file":  "030_g8700_top.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  31,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "find:Radeon",
+        "label":  "g8700_f1",
+        "file":  "031_g8700_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "AMD Ryzen™ 7 8700G Desktop Processor - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  32,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "",
+        "label":  "g8700_f1_clean",
+        "file":  "032_g8700_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  33,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "find:Graphics Model",
+        "label":  "g8700_f2",
+        "file":  "033_g8700_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "AMD Ryzen™ 7 8700G Desktop Processor - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  34,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "",
+        "label":  "g8700_f2_clean",
+        "file":  "034_g8700_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  35,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "",
+        "label":  "toms_top",
+        "file":  "035_toms_top.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  36,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "find:X3D chips dominate",
+        "label":  "toms_f1",
+        "file":  "036_toms_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  37,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "",
+        "label":  "toms_f1_clean",
+        "file":  "037_toms_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  38,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "find:slightly ahead on value",
+        "label":  "toms_f2",
+        "file":  "038_toms_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  39,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "",
+        "label":  "toms_f2_clean",
+        "file":  "039_toms_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  40,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "find:through 2027",
+        "label":  "toms_f3",
+        "file":  "040_toms_f3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  41,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "",
+        "label":  "toms_f3_clean",
+        "file":  "041_toms_f3_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  42,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "find:earns our recommendation",
+        "label":  "toms_f4",
+        "file":  "042_toms_f4.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  43,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1011,
+                       595
+                   ],
+        "note":  "",
+        "label":  "toms_f4_clean",
+        "file":  "043_toms_f4_clean.png"
+    }
+]

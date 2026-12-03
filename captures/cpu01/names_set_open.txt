@@ -1,0 +1,62 @@
+﻿ControlType.Window | Settings | 1092,0,188,32
+ControlType.Button | Minimize Settings | 1142,0,46,32
+ControlType.Button | Restore Settings | 1188,0,46,32
+ControlType.Button | Close Settings | 1234,0,46,32
+ControlType.Window | Settings | 0,0,1280,672
+ControlType.Text | Settings | 50,16,1042,16
+ControlType.Edit | Search box, Find a setting | 382,8,516,32
+ControlType.Button | Back | 4,6,40,36
+ControlType.Button | runneradmin Local Account | 5,49,290,75
+ControlType.Image | User profile picture | 16,57,60,60
+ControlType.Text | runneradmin | 88,70,83,19
+ControlType.Text | Local Account | 88,89,83,16
+ControlType.ListItem | System | 16,143,280,36
+ControlType.ListItem | Bluetooth & devices | 16,183,280,36
+ControlType.ListItem | Network & internet | 16,223,280,36
+ControlType.ListItem | Personalization | 16,263,280,36
+ControlType.ListItem | Apps | 16,303,280,36
+ControlType.ListItem | Accounts | 16,343,280,36
+ControlType.ListItem | Time & language | 16,383,280,36
+ControlType.ListItem | Accessibility | 16,423,280,36
+ControlType.ListItem | Privacy & security | 16,463,280,36
+ControlType.ListItem | Windows Update | 16,503,280,36
+ControlType.Button | System | 325,54,92,38
+ControlType.Text | System | 325,54,92,38
+ControlType.Image | Desktop preview | 328,127,112,59
+ControlType.Group | runnervmadfh8 | 460,128,127,64
+ControlType.Text | runnervmadfh8 | 460,128,127,24
+ControlType.Text | Virtual Machine | 460,152,127,19
+ControlType.Hyperlink | Rename | 460,171,51,21
+ControlType.Button | Windows Update Last checked: 3 days ago | 1070,131,186,52
+ControlType.Text | Windows Update | 1114,137,134,20
+ControlType.Text | Last checked: 3 days ago | 1114,159,134,16
+ControlType.ListItem | Display | 321,221,938,71
+ControlType.Group | Display | 324,222,932,69
+ControlType.Text | Display | 383,239,45,19
+ControlType.Text | Monitors, brightness, night light, display profile | 383,258,257,16
+ControlType.ListItem | Sound | 321,293,938,71
+ControlType.Group | Sound | 324,294,932,69
+ControlType.Text | Sound | 383,311,40,19
+ControlType.Text | Volume levels, output, input, sound devices | 383,330,235,16
+ControlType.ListItem | Notifications | 321,365,938,71
+ControlType.Group | Notifications | 324,366,932,69
+ControlType.Text | Notifications | 383,383,79,19
+ControlType.Text | Alerts from apps and system, do not disturb | 383,402,238,16
+ControlType.ListItem | Focus | 321,437,938,71
+ControlType.Group | Focus | 324,438,932,69
+ControlType.Text | Focus | 383,455,36,19
+ControlType.Text | Reduce distractions | 383,474,106,16
+ControlType.ListItem | Power | 321,509,938,71
+ControlType.Group | Power | 324,510,932,69
+ControlType.Text | Power | 383,527,38,19
+ControlType.Text | Screen and sleep, power mode, energy saver | 383,546,242,16
+ControlType.ListItem | Storage | 321,581,938,71
+ControlType.Group | Storage | 324,582,932,69
+ControlType.Text | Storage | 383,599,48,19
+ControlType.Text | Storage space, drives, configuration rules | 383,618,223,16
+ControlType.ListItem | Multitasking | 321,653,938,19
+ControlType.Group | Multitasking | 324,654,932,18
+ControlType.Text | Multitasking | 383,671,77,1
+ControlType.TitleBar | Settings | 0,0,1280,23
+ControlType.MenuBar | System Menu Bar | 0,0,22,22
+ControlType.MenuItem | System | 0,0,22,22

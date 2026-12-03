@@ -1,0 +1,1159 @@
+﻿ControlType.Button | Open Navigation | 4,50,40,36
+ControlType.ListItem | Processes | 4,90,40,36
+ControlType.ListItem | Performance | 4,130,40,36
+ControlType.ListItem | App history | 4,170,40,36
+ControlType.ListItem | Startup apps | 4,210,40,36
+ControlType.ListItem | Users | 4,250,40,36
+ControlType.ListItem | Details | 4,290,40,36
+ControlType.ListItem | Services | 4,330,40,36
+ControlType.ListItem | Settings | 4,630,40,36
+ControlType.Pane | Filter Control Glass Window | 408,-4,432,52
+ControlType.Pane | Glass Window | 840,-4,254,52
+ControlType.Pane | Glass Window | 44,-4,364,52
+ControlType.Text | Task Manager | 56,14,99,16
+ControlType.Group | Search box | 409,6,432,32
+ControlType.Edit | Search box | 409,6,432,32
+ControlType.Text | Processes | 65,60,62,19
+ControlType.Button | Run new task | 879,45,120,48
+ControlType.Button | End task | 1004,45,94,48
+ControlType.Button | Efficiency mode | 1098,45,134,48
+ControlType.Button | More app bar | 1232,45,48,48
+ControlType.Pane | TaskManagerMain | 50,96,1230,576
+ControlType.Header | Column header | 50,96,1230,48
+ControlType.HeaderItem | Name Sorted (ascending). Press Enter to change sorting. | 50,96,234,48
+ControlType.HeaderItem | Status. Press Enter to change sorting. | 284,96,120,48
+ControlType.HeaderItem | CPU 0%. Press Enter to change sorting. | 404,96,73,48
+ControlType.Edit | 0% | 446,96,26,26
+ControlType.HeaderItem | Memory 17%. Press Enter to change sorting. | 477,96,73,48
+ControlType.Edit | 17% | 510,96,35,26
+ControlType.HeaderItem | Disk 0%. Press Enter to change sorting. | 550,96,73,48
+ControlType.Edit | 0% | 592,96,26,26
+ControlType.HeaderItem | Network 0%. Press Enter to change sorting. | 623,96,73,48
+ControlType.Edit | 0% | 665,96,26,26
+ControlType.DataGrid | Processes | 50,145,1230,527
+ControlType.ScrollBar | Vertical | 1263,145,17,527
+ControlType.Button | Line up | 1263,145,17,17
+ControlType.Custom | Position | 1263,162,17,63
+ControlType.Button | Page down | 1263,225,17,430
+ControlType.Button | Line down | 1263,655,17,17
+ControlType.Group | Apps | 50,145,646,66
+ControlType.TreeItem | Task Manager | 50,183,646,28
+ControlType.Text | Name | 102,183,85,28
+ControlType.Text | 0% | 404,183,72,28
+ControlType.Text | 43.1 MB | 477,183,72,28
+ControlType.Text | 0 MB/s | 550,183,72,28
+ControlType.Text | 0 Mbps | 623,183,72,28
+ControlType.TreeItem | Task Manager | 80,183,616,28
+ControlType.Text | Name | 126,183,85,28
+ControlType.Group | Background processes | 50,211,646,1326
+ControlType.TreeItem | Application Frame Host | 50,249,646,28
+ControlType.Text | Name | 102,249,137,28
+ControlType.Text | 0% | 404,249,72,28
+ControlType.Text | 4.6 MB | 477,249,72,28
+ControlType.Text | 0 MB/s | 550,249,72,28
+ControlType.Text | 0 Mbps | 623,249,72,28
+ControlType.TreeItem | AzureArcSysTray | 50,277,646,28
+ControlType.Text | Name | 102,277,99,28
+ControlType.Text | 0% | 404,277,72,28
+ControlType.Text | 2.9 MB | 477,277,72,28
+ControlType.Text | 0 MB/s | 550,277,72,28
+ControlType.Text | 0 Mbps | 623,277,72,28
+ControlType.TreeItem | Console Window and PTY Host (Open Source) | 50,305,646,28
+ControlType.Text | Name | 102,305,177,28
+ControlType.Text | 0% | 404,305,72,28
+ControlType.Text | 2.0 MB | 477,305,72,28
+ControlType.Text | 0 MB/s | 550,305,72,28
+ControlType.Text | 0 Mbps | 623,305,72,28
+ControlType.TreeItem | Credential Guard & VBS Key Isolation | 50,333,646,28
+ControlType.Text | Name | 102,333,179,28
+ControlType.Text | 0% | 404,333,72,28
+ControlType.Text | 0.6 MB | 477,333,72,28
+ControlType.Text | 0 MB/s | 550,333,72,28
+ControlType.Text | 0 Mbps | 623,333,72,28
+ControlType.TreeItem | CTF Loader | 50,361,646,28
+ControlType.Text | Name | 102,361,72,28
+ControlType.Text | 0% | 404,361,72,28
+ControlType.Text | 4.0 MB | 477,361,72,28
+ControlType.Text | 0 MB/s | 550,361,72,28
+ControlType.Text | 0 Mbps | 623,361,72,28
+ControlType.TreeItem | dockerd | 50,389,646,28
+ControlType.Text | Name | 102,389,55,28
+ControlType.Text | 0% | 404,389,72,28
+ControlType.Text | 14.8 MB | 477,389,72,28
+ControlType.Text | 0 MB/s | 550,389,72,28
+ControlType.Text | 0 Mbps | 623,389,72,28
+ControlType.TreeItem | Docker Engine | 80,389,616,28
+ControlType.Text | Name | 126,389,88,28
+ControlType.TreeItem | Host Process for Windows Tasks | 50,417,646,28
+ControlType.Text | Name | 102,417,181,28
+ControlType.Text | 0% | 404,417,72,28
+ControlType.Text | 2.3 MB | 477,417,72,28
+ControlType.Text | 0 MB/s | 550,417,72,28
+ControlType.Text | 0 Mbps | 623,417,72,28
+ControlType.TreeItem | Host Process for Windows Tasks | 50,445,646,28
+ControlType.Text | Name | 102,445,181,28
+ControlType.Text | 0% | 404,445,72,28
+ControlType.Text | 4.6 MB | 477,445,72,28
+ControlType.Text | 0 MB/s | 550,445,72,28
+ControlType.Text | 0 Mbps | 623,445,72,28
+ControlType.TreeItem | Host Process for Windows Tasks | 50,473,646,28
+ControlType.Text | Name | 102,473,181,28
+ControlType.Text | 0% | 404,473,72,28
+ControlType.Text | 1.5 MB | 477,473,72,28
+ControlType.Text | 0 MB/s | 550,473,72,28
+ControlType.Text | 0 Mbps | 623,473,72,28
+ControlType.TreeItem | hosted-compute-agent | 50,501,646,28
+ControlType.Text | Name | 102,501,136,28
+ControlType.Text | 0% | 404,501,72,28
+ControlType.Text | 7.8 MB | 477,501,72,28
+ControlType.Text | 0 MB/s | 550,501,72,28
+ControlType.Text | 0 Mbps | 623,501,72,28
+ControlType.TreeItem | Hyper-V Host Compute Service | 50,529,646,28
+ControlType.Text | Name | 102,529,177,28
+ControlType.Text | 0% | 404,529,72,28
+ControlType.Text | 1.6 MB | 477,529,72,28
+ControlType.Text | 0 MB/s | 550,529,72,28
+ControlType.Text | 0 Mbps | 623,529,72,28
+ControlType.TreeItem | Hyper-V Host Compute Service | 80,529,616,28
+ControlType.Text | Name | 126,529,155,28
+ControlType.TreeItem | Message Queuing Service | 50,557,646,28
+ControlType.Text | Name | 102,557,147,28
+ControlType.Text | 0% | 404,557,72,28
+ControlType.Text | 3.4 MB | 477,557,72,28
+ControlType.Text | 0 MB/s | 550,557,72,28
+ControlType.Text | 0 Mbps | 623,557,72,28
+ControlType.TreeItem | Message Queuing | 80,557,616,28
+ControlType.Text | Name | 126,557,107,28
+ControlType.TreeItem | Microsoft Defender AI Platform | 50,585,646,28
+ControlType.Text | Name | 102,585,177,28
+ControlType.Text | 0% | 404,585,72,28
+ControlType.Text | 1.0 MB | 477,585,72,28
+ControlType.Text | 0 MB/s | 550,585,72,28
+ControlType.Text | 0 Mbps | 623,585,72,28
+ControlType.TreeItem | Microsoft Defender Antimalware Service | 50,613,646,28
+ControlType.Text | Name | 102,613,177,28
+ControlType.Text | 0% | 404,613,72,28
+ControlType.Text | 129.5 MB | 477,613,72,28
+ControlType.Text | 0 MB/s | 550,613,72,28
+ControlType.Text | 0 Mbps | 623,613,72,28
+ControlType.TreeItem | Microsoft Defender Antivirus Service | 80,613,616,28
+ControlType.Text | Name | 126,613,157,28
+ControlType.TreeItem | Microsoft Defender Core Service | 50,641,646,28
+ControlType.Text | Name | 102,641,179,28
+ControlType.Text | 0% | 404,641,72,28
+ControlType.Text | 9.9 MB | 477,641,72,28
+ControlType.Text | 0 MB/s | 550,641,72,28
+ControlType.Text | 0 Mbps | 623,641,72,28
+ControlType.TreeItem | Microsoft Defender Core Service | 80,641,616,28
+ControlType.Text | Name | 126,641,154,28
+ControlType.TreeItem | Microsoft Defender Session Helper | 50,669,646,28
+ControlType.Text | Name | 102,669,177,28
+ControlType.Text | 0% | 404,669,72,28
+ControlType.Text | 0.8 MB | 477,669,72,28
+ControlType.Text | 0 MB/s | 550,669,72,28
+ControlType.Text | 0 Mbps | 623,669,72,28
+ControlType.TreeItem | Microsoft Distributed Transaction Coordinator Service | 50,697,646,28
+ControlType.Text | Name | 102,697,180,28
+ControlType.Text | 0% | 404,697,72,28
+ControlType.Text | 2.6 MB | 477,697,72,28
+ControlType.Text | 0 MB/s | 550,697,72,28
+ControlType.Text | 0 Mbps | 623,697,72,28
+ControlType.TreeItem | Distributed Transaction Coordinator | 80,697,616,28
+ControlType.Text | Name | 126,697,154,28
+ControlType.TreeItem | Microsoft Windows Azure Monitoring Agent | 50,725,646,28
+ControlType.Text | Name | 102,725,178,28
+ControlType.Text | 0% | 404,725,72,28
+ControlType.Text | 37.2 MB | 477,725,72,28
+ControlType.Text | 0 MB/s | 550,725,72,28
+ControlType.Text | 0 Mbps | 623,725,72,28
+ControlType.TreeItem | RdAgent | 80,725,616,28
+ControlType.Text | Name | 126,725,58,28
+ControlType.TreeItem | MoUSO Core Worker Process | 50,753,646,28
+ControlType.Text | Name | 102,753,165,28
+ControlType.Text | 0% | 404,753,72,28
+ControlType.Text | 4.5 MB | 477,753,72,28
+ControlType.Text | 0 MB/s | 550,753,72,28
+ControlType.Text | 0 Mbps | 623,753,72,28
+ControlType.TreeItem | provjobd.exe408831517 | 50,781,646,28
+ControlType.Text | Name | 102,781,134,28
+ControlType.Text | 0% | 404,781,72,28
+ControlType.Text | 14.3 MB | 477,781,72,28
+ControlType.Text | 0 MB/s | 550,781,72,28
+ControlType.Text | 0 Mbps | 623,781,72,28
+ControlType.TreeItem | refs/heads/master security-dsms-client (70078aa3) Microsoft® Azure SecAgent | 50,809,646,28
+ControlType.Text | Name | 102,809,178,28
+ControlType.Text | 0% | 404,809,72,28
+ControlType.Text | 0.8 MB | 477,809,72,28
+ControlType.Text | 0 MB/s | 550,809,72,28
+ControlType.Text | 0 Mbps | 623,809,72,28
+ControlType.TreeItem | Runner.Listener | 50,837,646,28
+ControlType.Text | Name | 102,837,94,28
+ControlType.Text | 0% | 404,837,72,28
+ControlType.Text | 18.0 MB | 477,837,72,28
+ControlType.Text | 0 MB/s | 550,837,72,28
+ControlType.Text | 0 Mbps | 623,837,72,28
+ControlType.TreeItem | Runner.Worker | 50,865,646,28
+ControlType.Text | Name | 102,865,91,28
+ControlType.Text | 0% | 404,865,72,28
+ControlType.Text | 34.3 MB | 477,865,72,28
+ControlType.Text | 0 MB/s | 550,865,72,28
+ControlType.Text | 0 Mbps | 623,865,72,28
+ControlType.TreeItem | Runtime Broker | 50,893,646,28
+ControlType.Text | Name | 102,893,94,28
+ControlType.Text | 0% | 404,893,72,28
+ControlType.Text | 6.2 MB | 477,893,72,28
+ControlType.Text | 0 MB/s | 550,893,72,28
+ControlType.Text | 0 Mbps | 623,893,72,28
+ControlType.TreeItem | Runtime Broker | 80,893,616,28
+ControlType.Text | Name | 126,893,94,28
+ControlType.Text | 0% | 404,893,72,28
+ControlType.Text | 6.2 MB | 477,893,72,28
+ControlType.Text | 0 MB/s | 550,893,72,28
+ControlType.Text | 0 Mbps | 623,893,72,28
+ControlType.TreeItem | Search | 50,921,646,28
+ControlType.Text | Name | 102,921,47,28
+ControlType.Text | 0% | 404,921,72,28
+ControlType.Text | 26.7 MB | 477,921,72,28
+ControlType.Text | 0 MB/s | 550,921,72,28
+ControlType.Text | 0 Mbps | 623,921,72,28
+ControlType.TreeItem | Search | 80,921,616,28
+ControlType.Text | Name | 126,921,47,28
+ControlType.Text | 0% | 404,921,72,28
+ControlType.Text | 26.7 MB | 477,921,72,28
+ControlType.Text | 0 MB/s | 550,921,72,28
+ControlType.Text | 0 Mbps | 623,921,72,28
+ControlType.TreeItem | ServiceFabricLocalClusterManager | 50,949,646,28
+ControlType.Text | Name | 102,949,179,28
+ControlType.Text | 0% | 404,949,72,28
+ControlType.Text | 7.2 MB | 477,949,72,28
+ControlType.Text | 0 MB/s | 550,949,72,28
+ControlType.Text | 0 Mbps | 623,949,72,28
+ControlType.TreeItem | ShellHost | 50,977,646,28
+ControlType.Text | Name | 102,977,62,28
+ControlType.Text | 0% | 404,977,72,28
+ControlType.Text | 4.6 MB | 477,977,72,28
+ControlType.Text | 0 MB/s | 550,977,72,28
+ControlType.Text | 0 Mbps | 623,977,72,28
+ControlType.TreeItem | SMSvcHost.exe | 50,1005,646,28
+ControlType.Text | Name | 102,1005,92,28
+ControlType.Text | 0% | 404,1005,72,28
+ControlType.Text | 3.8 MB | 477,1005,72,28
+ControlType.Text | 0 MB/s | 550,1005,72,28
+ControlType.Text | 0 Mbps | 623,1005,72,28
+ControlType.TreeItem | Net.Msmq Listener Adapter | 80,1005,616,28
+ControlType.Text | Name | 126,1005,157,28
+ControlType.TreeItem | SMSvcHost.exe. 3 instances. | 50,1033,646,28
+ControlType.Text | Name | 102,1033,109,28
+ControlType.Text | 0% | 404,1033,72,28
+ControlType.Text | 8.1 MB | 477,1033,72,28
+ControlType.Text | 0 MB/s | 550,1033,72,28
+ControlType.Text | 0 Mbps | 623,1033,72,28
+ControlType.TreeItem | Net.Pipe Listener Adapter | 80,977,616,28
+ControlType.Text | Name | 126,977,146,28
+ControlType.TreeItem | Net.Tcp Listener Adapter | 80,1005,616,28
+ControlType.Text | Name | 126,1005,142,28
+ControlType.TreeItem | Net.Tcp Port Sharing Service | 80,1033,616,28
+ControlType.Text | Name | 126,1033,155,28
+ControlType.TreeItem | Spooler SubSystem App | 50,1061,646,28
+ControlType.Text | Name | 102,1061,138,28
+ControlType.Text | 0% | 404,1061,72,28
+ControlType.Text | 4.6 MB | 477,1061,72,28
+ControlType.Text | 0 MB/s | 550,1061,72,28
+ControlType.Text | 0 Mbps | 623,1061,72,28
+ControlType.TreeItem | Print Spooler | 80,1061,616,28
+ControlType.Text | Name | 126,1061,80,28
+ControlType.TreeItem | SQL Server VSS Writer - 64 Bit | 50,1089,646,28
+ControlType.Text | Name | 102,1089,165,28
+ControlType.Text | 0% | 404,1089,72,28
+ControlType.Text | 1.4 MB | 477,1089,72,28
+ControlType.Text | 0 MB/s | 550,1089,72,28
+ControlType.Text | 0 Mbps | 623,1089,72,28
+ControlType.TreeItem | SQL Server VSS Writer | 80,1089,616,28
+ControlType.Text | Name | 126,1089,125,28
+ControlType.TreeItem | sshd | 50,1117,646,28
+ControlType.Text | Name | 102,1117,36,28
+ControlType.Text | 0% | 404,1117,72,28
+ControlType.Text | 1.8 MB | 477,1117,72,28
+ControlType.Text | 0 MB/s | 550,1117,72,28
+ControlType.Text | 0 Mbps | 623,1117,72,28
+ControlType.TreeItem | OpenSSH SSH Server | 80,1117,616,28
+ControlType.Text | Name | 126,1117,121,28
+ControlType.TreeItem | Start | 50,1145,646,28
+ControlType.Text | Name | 102,1145,36,28
+ControlType.Text | 0% | 404,1145,72,28
+ControlType.Text | 31.6 MB | 477,1145,72,28
+ControlType.Text | 0 MB/s | 550,1145,72,28
+ControlType.Text | 0 Mbps | 623,1145,72,28
+ControlType.TreeItem | Start | 80,1145,616,28
+ControlType.Text | Name | 126,1145,36,28
+ControlType.Text | 0% | 404,1145,72,28
+ControlType.Text | 31.6 MB | 477,1145,72,28
+ControlType.Text | 0 MB/s | 550,1145,72,28
+ControlType.Text | 0 Mbps | 623,1145,72,28
+ControlType.TreeItem | User OOBE Broker | 50,1173,646,28
+ControlType.Text | Name | 102,1173,106,28
+ControlType.Text | 0% | 404,1173,72,28
+ControlType.Text | 1.3 MB | 477,1173,72,28
+ControlType.Text | 0 MB/s | 550,1173,72,28
+ControlType.Text | 0 Mbps | 623,1173,72,28
+ControlType.TreeItem | Usermode Font Driver Host | 50,1201,646,28
+ControlType.Text | Name | 102,1201,155,28
+ControlType.Text | 0% | 404,1201,72,28
+ControlType.Text | 1.2 MB | 477,1201,72,28
+ControlType.Text | 0 MB/s | 550,1201,72,28
+ControlType.Text | 0 Mbps | 623,1201,72,28
+ControlType.TreeItem | Usermode Font Driver Host | 50,1229,646,28
+ControlType.Text | Name | 102,1229,155,28
+ControlType.Text | 0% | 404,1229,72,28
+ControlType.Text | 1.6 MB | 477,1229,72,28
+ControlType.Text | 0 MB/s | 550,1229,72,28
+ControlType.Text | 0 Mbps | 623,1229,72,28
+ControlType.TreeItem | Virtual Machine Management Service | 50,1257,646,28
+ControlType.Text | Name | 102,1257,181,28
+ControlType.Text | 0% | 404,1257,72,28
+ControlType.Text | 11.2 MB | 477,1257,72,28
+ControlType.Text | 0 MB/s | 550,1257,72,28
+ControlType.Text | 0 Mbps | 623,1257,72,28
+ControlType.TreeItem | Hyper-V Virtual Machine Management | 80,1257,616,28
+ControlType.Text | Name | 126,1257,154,28
+ControlType.TreeItem | Windows Defender SmartScreen | 50,1285,646,28
+ControlType.Text | Name | 102,1285,181,28
+ControlType.Text | 0% | 404,1285,72,28
+ControlType.Text | 1.5 MB | 477,1285,72,28
+ControlType.Text | 0 MB/s | 550,1285,72,28
+ControlType.Text | 0 Mbps | 623,1285,72,28
+ControlType.TreeItem | Windows Driver Foundation - User-mode Driver Framework Host Process | 50,1313,646,28
+ControlType.Text | Name | 102,1313,179,28
+ControlType.Text | 0% | 404,1313,72,28
+ControlType.Text | 1.6 MB | 477,1313,72,28
+ControlType.Text | 0 MB/s | 550,1313,72,28
+ControlType.Text | 0 Mbps | 623,1313,72,28
+ControlType.TreeItem | Windows PowerShell 5.1. 2 instances. | 50,1341,646,28
+ControlType.Text | Name | 102,1341,157,28
+ControlType.Text | 15.0% | 404,1341,72,28
+ControlType.Text | 99.1 MB | 477,1341,72,28
+ControlType.Text | 0 MB/s | 550,1341,72,28
+ControlType.Text | 0 Mbps | 623,1341,72,28
+ControlType.TreeItem | Windows PowerShell 5.1 | 80,1313,616,28
+ControlType.Text | Name | 126,1313,140,28
+ControlType.Text | 0% | 404,1313,72,28
+ControlType.Text | 42.9 MB | 477,1313,72,28
+ControlType.Text | 0 MB/s | 550,1313,72,28
+ControlType.Text | 0 Mbps | 623,1313,72,28
+ControlType.TreeItem | Windows PowerShell 5.1 | 80,1341,616,28
+ControlType.Text | Name | 126,1341,140,28
+ControlType.Text | 15.0% | 404,1341,72,28
+ControlType.Text | 56.2 MB | 477,1341,72,28
+ControlType.Text | 0 MB/s | 550,1341,72,28
+ControlType.Text | 0 Mbps | 623,1341,72,28
+ControlType.TreeItem | Windows Security Health Service | 50,1369,646,28
+ControlType.Text | Name | 102,1369,181,28
+ControlType.Text | 0% | 404,1369,72,28
+ControlType.Text | 7.6 MB | 477,1369,72,28
+ControlType.Text | 0 MB/s | 550,1369,72,28
+ControlType.Text | 0 Mbps | 623,1369,72,28
+ControlType.TreeItem | Windows Security Service | 80,1369,616,28
+ControlType.Text | Name | 126,1369,146,28
+ControlType.TreeItem | Windows Subsystem for Linux Service | 50,1397,646,28
+ControlType.Text | Name | 102,1397,179,28
+ControlType.Text | 0% | 404,1397,72,28
+ControlType.Text | 3.9 MB | 477,1397,72,28
+ControlType.Text | 0 MB/s | 550,1397,72,28
+ControlType.Text | 0 Mbps | 623,1397,72,28
+ControlType.TreeItem | WSL Service | 80,1397,616,28
+ControlType.Text | Name | 126,1397,75,28
+ControlType.TreeItem | Windows Terminal Host | 50,1425,646,28
+ControlType.Text | Name | 102,1425,138,28
+ControlType.Text | 0% | 404,1425,72,28
+ControlType.Text | 14.5 MB | 477,1425,72,28
+ControlType.Text | 0 MB/s | 550,1425,72,28
+ControlType.Text | 0 Mbps | 623,1425,72,28
+ControlType.TreeItem | WindowsAzureGuestAgent | 50,1453,646,28
+ControlType.Text | Name | 102,1453,153,28
+ControlType.Text | 0% | 404,1453,72,28
+ControlType.Text | 23.7 MB | 477,1453,72,28
+ControlType.Text | 0 MB/s | 550,1453,72,28
+ControlType.Text | 0 Mbps | 623,1453,72,28
+ControlType.TreeItem | Windows Azure Guest Agent | 80,1453,616,28
+ControlType.Text | Name | 126,1453,154,28
+ControlType.TreeItem | WMI Provider Host | 50,1481,646,28
+ControlType.Text | Name | 102,1481,112,28
+ControlType.Text | 0% | 404,1481,72,28
+ControlType.Text | 3.2 MB | 477,1481,72,28
+ControlType.Text | 0 MB/s | 550,1481,72,28
+ControlType.Text | 0 Mbps | 623,1481,72,28
+ControlType.TreeItem | WMI Provider Host | 50,1509,646,28
+ControlType.Text | Name | 102,1509,112,28
+ControlType.Text | 0% | 404,1509,72,28
+ControlType.Text | 3.3 MB | 477,1509,72,28
+ControlType.Text | 0 MB/s | 550,1509,72,28
+ControlType.Text | 0 Mbps | 623,1509,72,28
+ControlType.Group | Windows processes | 50,1537,646,2754
+ControlType.TreeItem | Client Server Runtime Process | 50,1575,646,28
+ControlType.Text | Name | 102,1575,169,28
+ControlType.Text | 0% | 404,1575,72,28
+ControlType.Text | 1.5 MB | 477,1575,72,28
+ControlType.Text | 0 MB/s | 550,1575,72,28
+ControlType.Text | 0 Mbps | 623,1575,72,28
+ControlType.TreeItem | Client Server Runtime Process | 50,1603,646,28
+ControlType.Text | Name | 102,1603,169,28
+ControlType.Text | 0% | 404,1603,72,28
+ControlType.Text | 1.4 MB | 477,1603,72,28
+ControlType.Text | 0 MB/s | 550,1603,72,28
+ControlType.Text | 0 Mbps | 623,1603,72,28
+ControlType.TreeItem | Console Window Host | 50,1631,646,28
+ControlType.Text | Name | 102,1631,130,28
+ControlType.Text | 0% | 404,1631,72,28
+ControlType.Text | 0.8 MB | 477,1631,72,28
+ControlType.Text | 0 MB/s | 550,1631,72,28
+ControlType.Text | 0 Mbps | 623,1631,72,28
+ControlType.TreeItem | Console Window Host | 50,1659,646,28
+ControlType.Text | Name | 102,1659,130,28
+ControlType.Text | 0% | 404,1659,72,28
+ControlType.Text | 0.9 MB | 477,1659,72,28
+ControlType.Text | 0 MB/s | 550,1659,72,28
+ControlType.Text | 0 Mbps | 623,1659,72,28
+ControlType.TreeItem | Console Window Host | 50,1687,646,28
+ControlType.Text | Name | 102,1687,130,28
+ControlType.Text | 0% | 404,1687,72,28
+ControlType.Text | 1.1 MB | 477,1687,72,28
+ControlType.Text | 0 MB/s | 550,1687,72,28
+ControlType.Text | 0 Mbps | 623,1687,72,28
+ControlType.TreeItem | Desktop Window Manager | 50,1715,646,28
+ControlType.Text | Name | 102,1715,152,28
+ControlType.Text | 0% | 404,1715,72,28
+ControlType.Text | 35.7 MB | 477,1715,72,28
+ControlType.Text | 0 MB/s | 550,1715,72,28
+ControlType.Text | 0 Mbps | 623,1715,72,28
+ControlType.TreeItem | Local Security Authority Process. 3 instances. | 50,1743,646,28
+ControlType.Text | Name | 102,1743,180,28
+ControlType.Text | 0% | 404,1743,72,28
+ControlType.Text | 7.5 MB | 477,1743,72,28
+ControlType.Text | 0 MB/s | 550,1743,72,28
+ControlType.Text | 0 Mbps | 623,1743,72,28
+ControlType.TreeItem | CNG Key Isolation | 80,1687,616,28
+ControlType.Text | Name | 126,1687,107,28
+ControlType.TreeItem | Credential Manager | 80,1715,616,28
+ControlType.Text | Name | 126,1715,116,28
+ControlType.TreeItem | Security Accounts Manager | 80,1743,616,28
+ControlType.Text | Name | 126,1743,157,28
+ControlType.TreeItem | LocalServiceHttp | 50,1771,646,28
+ControlType.Text | Name | 102,1771,101,28
+ControlType.Text | 0% | 404,1771,72,28
+ControlType.Text | 1.6 MB | 477,1771,72,28
+ControlType.Text | 0 MB/s | 550,1771,72,28
+ControlType.Text | 0 Mbps | 623,1771,72,28
+ControlType.TreeItem | WinHTTP Web Proxy Auto-Discovery Service | 80,1771,616,28
+ControlType.Text | Name | 126,1771,153,28
+ControlType.TreeItem | LocalServiceNoNetworkFirewall. 2 instances. | 50,1799,646,28
+ControlType.Text | Name | 102,1799,181,28
+ControlType.Text | 0% | 404,1799,72,28
+ControlType.Text | 8.9 MB | 477,1799,72,28
+ControlType.Text | 0 MB/s | 550,1799,72,28
+ControlType.Text | 0 Mbps | 623,1799,72,28
+ControlType.TreeItem | Base Filtering Engine | 80,1771,616,28
+ControlType.Text | Name | 126,1771,121,28
+ControlType.TreeItem | Windows Defender Firewall | 80,1799,616,28
+ControlType.Text | Name | 126,1799,155,28
+ControlType.TreeItem | Registry | 50,1827,646,28
+ControlType.Text | Name | 102,1827,54,28
+ControlType.Text | 0% | 404,1827,72,28
+ControlType.Text | 13.7 MB | 477,1827,72,28
+ControlType.Text | 0 MB/s | 550,1827,72,28
+ControlType.Text | 0 Mbps | 623,1827,72,28
+ControlType.TreeItem | Secure System | 50,1855,646,28
+ControlType.Text | Name | 102,1855,88,28
+ControlType.Text | 0% | 404,1855,72,28
+ControlType.Text | 52.4 MB | 477,1855,72,28
+ControlType.Text | 0 MB/s | 550,1855,72,28
+ControlType.Text | 0 Mbps | 623,1855,72,28
+ControlType.TreeItem | Service Host: App Readiness | 50,1883,646,28
+ControlType.Text | Name | 102,1883,160,28
+ControlType.Text | 0% | 404,1883,72,28
+ControlType.Text | 2.8 MB | 477,1883,72,28
+ControlType.Text | 0 MB/s | 550,1883,72,28
+ControlType.Text | 0 Mbps | 623,1883,72,28
+ControlType.TreeItem | App Readiness | 80,1883,616,28
+ControlType.Text | Name | 126,1883,89,28
+ControlType.TreeItem | Service Host: Application Host Helper Service | 50,1911,646,28
+ControlType.Text | Name | 102,1911,181,28
+ControlType.Text | 0% | 404,1911,72,28
+ControlType.Text | 3.5 MB | 477,1911,72,28
+ControlType.Text | 0 MB/s | 550,1911,72,28
+ControlType.Text | 0 Mbps | 623,1911,72,28
+ControlType.TreeItem | Application Host Helper Service | 80,1911,616,28
+ControlType.Text | Name | 126,1911,157,28
+ControlType.TreeItem | Service Host: Application Information | 50,1939,646,28
+ControlType.Text | Name | 102,1939,181,28
+ControlType.Text | 0% | 404,1939,72,28
+ControlType.Text | 1.1 MB | 477,1939,72,28
+ControlType.Text | 0 MB/s | 550,1939,72,28
+ControlType.Text | 0 Mbps | 623,1939,72,28
+ControlType.TreeItem | Application Information | 80,1939,616,28
+ControlType.Text | Name | 126,1939,139,28
+ControlType.TreeItem | Service Host: Capability Access Manager Service | 50,1967,646,28
+ControlType.Text | Name | 102,1967,179,28
+ControlType.Text | 0% | 404,1967,72,28
+ControlType.Text | 2.3 MB | 477,1967,72,28
+ControlType.Text | 0 MB/s | 550,1967,72,28
+ControlType.Text | 0 Mbps | 623,1967,72,28
+ControlType.TreeItem | Capability Access Manager Service | 80,1967,616,28
+ControlType.Text | Name | 126,1967,153,28
+ControlType.TreeItem | Service Host: Certificate Propagation | 50,1995,646,28
+ControlType.Text | Name | 102,1995,180,28
+ControlType.Text | 0% | 404,1995,72,28
+ControlType.Text | 1.3 MB | 477,1995,72,28
+ControlType.Text | 0 MB/s | 550,1995,72,28
+ControlType.Text | 0 Mbps | 623,1995,72,28
+ControlType.TreeItem | Certificate Propagation | 80,1995,616,28
+ControlType.Text | Name | 126,1995,134,28
+ControlType.TreeItem | Service Host: Clipboard User Service_b573b | 50,2023,646,28
+ControlType.Text | Name | 102,2023,179,28
+ControlType.Text | 0% | 404,2023,72,28
+ControlType.Text | 1.7 MB | 477,2023,72,28
+ControlType.Text | 0 MB/s | 550,2023,72,28
+ControlType.Text | 0 Mbps | 623,2023,72,28
+ControlType.TreeItem | Clipboard User Service_b573b | 80,2023,616,28
+ControlType.Text | Name | 126,2023,157,28
+ControlType.TreeItem | Service Host: COM+ Event System | 50,2051,646,28
+ControlType.Text | Name | 102,2051,180,28
+ControlType.Text | 0% | 404,2051,72,28
+ControlType.Text | 1.7 MB | 477,2051,72,28
+ControlType.Text | 0 MB/s | 550,2051,72,28
+ControlType.Text | 0 Mbps | 623,2051,72,28
+ControlType.TreeItem | COM+ Event System | 80,2051,616,28
+ControlType.Text | Name | 126,2051,121,28
+ControlType.TreeItem | Service Host: Connected Devices Platform Service | 50,2079,646,28
+ControlType.Text | Name | 102,2079,176,28
+ControlType.Text | 0% | 404,2079,72,28
+ControlType.Text | 2.0 MB | 477,2079,72,28
+ControlType.Text | 0 MB/s | 550,2079,72,28
+ControlType.Text | 0 Mbps | 623,2079,72,28
+ControlType.TreeItem | Connected Devices Platform Service | 80,2079,616,28
+ControlType.Text | Name | 126,2079,156,28
+ControlType.TreeItem | Service Host: DCOM Server Process Launcher. 5 instances. | 50,2107,646,28
+ControlType.Text | Name | 102,2107,177,28
+ControlType.Text | 0% | 404,2107,72,28
+ControlType.Text | 5.8 MB | 477,2107,72,28
+ControlType.Text | 0 MB/s | 550,2107,72,28
+ControlType.Text | 0 Mbps | 623,2107,72,28
+ControlType.TreeItem | Background Tasks Infrastructure Service | 80,1995,616,28
+ControlType.Text | Name | 126,1995,156,28
+ControlType.TreeItem | DCOM Server Process Launcher | 80,2023,616,28
+ControlType.Text | Name | 126,2023,157,28
+ControlType.TreeItem | Plug and Play | 80,2051,616,28
+ControlType.Text | Name | 126,2051,84,28
+ControlType.TreeItem | Power | 80,2079,616,28
+ControlType.Text | Name | 126,2079,45,28
+ControlType.TreeItem | System Events Broker | 80,2107,616,28
+ControlType.Text | Name | 126,2107,124,28
+ControlType.TreeItem | Service Host: DHCP Client | 50,2135,646,28
+ControlType.Text | Name | 102,2135,149,28
+ControlType.Text | 0% | 404,2135,72,28
+ControlType.Text | 1.8 MB | 477,2135,72,28
+ControlType.Text | 0 MB/s | 550,2135,72,28
+ControlType.Text | 0 Mbps | 623,2135,72,28
+ControlType.TreeItem | DHCP Client | 80,2135,616,28
+ControlType.Text | Name | 126,2135,78,28
+ControlType.TreeItem | Service Host: Diagnostic Policy Service | 50,2163,646,28
+ControlType.Text | Name | 102,2163,177,28
+ControlType.Text | 0% | 404,2163,72,28
+ControlType.Text | 7.9 MB | 477,2163,72,28
+ControlType.Text | 0 MB/s | 550,2163,72,28
+ControlType.Text | 0 Mbps | 623,2163,72,28
+ControlType.TreeItem | Diagnostic Policy Service | 80,2163,616,28
+ControlType.Text | Name | 126,2163,143,28
+ControlType.TreeItem | Service Host: Diagnostic System Host | 50,2191,646,28
+ControlType.Text | Name | 102,2191,178,28
+ControlType.Text | 0% | 404,2191,72,28
+ControlType.Text | 1.3 MB | 477,2191,72,28
+ControlType.Text | 0 MB/s | 550,2191,72,28
+ControlType.Text | 0 Mbps | 623,2191,72,28
+ControlType.TreeItem | Diagnostic System Host | 80,2191,616,28
+ControlType.Text | Name | 126,2191,137,28
+ControlType.TreeItem | Service Host: Display Policy Service | 50,2219,646,28
+ControlType.Text | Name | 102,2219,180,28
+ControlType.Text | 0% | 404,2219,72,28
+ControlType.Text | 1.1 MB | 477,2219,72,28
+ControlType.Text | 0 MB/s | 550,2219,72,28
+ControlType.Text | 0 Mbps | 623,2219,72,28
+ControlType.TreeItem | Display Policy Service | 80,2219,616,28
+ControlType.Text | Name | 126,2219,125,28
+ControlType.TreeItem | Service Host: Distributed Link Tracking Client | 50,2247,646,28
+ControlType.Text | Name | 102,2247,178,28
+ControlType.Text | 0% | 404,2247,72,28
+ControlType.Text | 1.0 MB | 477,2247,72,28
+ControlType.Text | 0 MB/s | 550,2247,72,28
+ControlType.Text | 0 Mbps | 623,2247,72,28
+ControlType.TreeItem | Distributed Link Tracking Client | 80,2247,616,28
+ControlType.Text | Name | 126,2247,155,28
+ControlType.TreeItem | Service Host: Group Policy | 50,2275,646,28
+ControlType.Text | Name | 102,2275,151,28
+ControlType.Text | 0% | 404,2275,72,28
+ControlType.Text | 1.9 MB | 477,2275,72,28
+ControlType.Text | 0 MB/s | 550,2275,72,28
+ControlType.Text | 0 Mbps | 623,2275,72,28
+ControlType.TreeItem | Group Policy Client | 80,2275,616,28
+ControlType.Text | Name | 126,2275,114,28
+ControlType.TreeItem | Service Host: Host Network Service | 50,2303,646,28
+ControlType.Text | Name | 102,2303,180,28
+ControlType.Text | 0% | 404,2303,72,28
+ControlType.Text | 3.3 MB | 477,2303,72,28
+ControlType.Text | 0 MB/s | 550,2303,72,28
+ControlType.Text | 0 Mbps | 623,2303,72,28
+ControlType.TreeItem | Host Network Service | 80,2303,616,28
+ControlType.Text | Name | 126,2303,125,28
+ControlType.TreeItem | Service Host: HV Host Service | 50,2331,646,28
+ControlType.Text | Name | 102,2331,167,28
+ControlType.Text | 0% | 404,2331,72,28
+ControlType.Text | 0.9 MB | 477,2331,72,28
+ControlType.Text | 0 MB/s | 550,2331,72,28
+ControlType.Text | 0 Mbps | 623,2331,72,28
+ControlType.TreeItem | HV Host Service | 80,2331,616,28
+ControlType.Text | Name | 126,2331,96,28
+ControlType.TreeItem | Service Host: Hyper-V Data Exchange Service | 50,2359,646,28
+ControlType.Text | Name | 102,2359,177,28
+ControlType.Text | 0% | 404,2359,72,28
+ControlType.Text | 1.2 MB | 477,2359,72,28
+ControlType.Text | 0 MB/s | 550,2359,72,28
+ControlType.Text | 0 Mbps | 623,2359,72,28
+ControlType.TreeItem | Hyper-V Data Exchange Service | 80,2359,616,28
+ControlType.Text | Name | 126,2359,154,28
+ControlType.TreeItem | Service Host: Hyper-V Guest Shutdown Service | 50,2387,646,28
+ControlType.Text | Name | 102,2387,178,28
+ControlType.Text | 0% | 404,2387,72,28
+ControlType.Text | 1.1 MB | 477,2387,72,28
+ControlType.Text | 0 MB/s | 550,2387,72,28
+ControlType.Text | 0 Mbps | 623,2387,72,28
+ControlType.TreeItem | Hyper-V Guest Shutdown Service | 80,2387,616,28
+ControlType.Text | Name | 126,2387,155,28
+ControlType.TreeItem | Service Host: Hyper-V Heartbeat Service | 50,2415,646,28
+ControlType.Text | Name | 102,2415,181,28
+ControlType.Text | 0% | 404,2415,72,28
+ControlType.Text | 1.4 MB | 477,2415,72,28
+ControlType.Text | 0 MB/s | 550,2415,72,28
+ControlType.Text | 0 Mbps | 623,2415,72,28
+ControlType.TreeItem | Hyper-V Heartbeat Service | 80,2415,616,28
+ControlType.Text | Name | 126,2415,151,28
+ControlType.TreeItem | Service Host: Hyper-V Time Synchronization Service | 50,2443,646,28
+ControlType.Text | Name | 102,2443,181,28
+ControlType.Text | 0% | 404,2443,72,28
+ControlType.Text | 1.2 MB | 477,2443,72,28
+ControlType.Text | 0 MB/s | 550,2443,72,28
+ControlType.Text | 0 Mbps | 623,2443,72,28
+ControlType.TreeItem | Hyper-V Time Synchronization Service | 80,2443,616,28
+ControlType.Text | Name | 126,2443,156,28
+ControlType.TreeItem | Service Host: Internet Connection Sharing (ICS) | 50,2471,646,28
+ControlType.Text | Name | 102,2471,181,28
+ControlType.Text | 0% | 404,2471,72,28
+ControlType.Text | 1.2 MB | 477,2471,72,28
+ControlType.Text | 0 MB/s | 550,2471,72,28
+ControlType.Text | 0 Mbps | 623,2471,72,28
+ControlType.TreeItem | Internet Connection Sharing (ICS) | 80,2471,616,28
+ControlType.Text | Name | 126,2471,156,28
+ControlType.TreeItem | Service Host: Internet Information Service. 2 instances. | 50,2499,646,28
+ControlType.Text | Name | 102,2499,178,28
+ControlType.Text | 0% | 404,2499,72,28
+ControlType.Text | 3.5 MB | 477,2499,72,28
+ControlType.Text | 0 MB/s | 550,2499,72,28
+ControlType.Text | 0 Mbps | 623,2499,72,28
+ControlType.TreeItem | Windows Process Activation Service | 80,2471,616,28
+ControlType.Text | Name | 126,2471,156,28
+ControlType.TreeItem | World Wide Web Publishing Service | 80,2499,616,28
+ControlType.Text | Name | 126,2499,155,28
+ControlType.TreeItem | Service Host: IP Helper | 50,2527,646,28
+ControlType.Text | Name | 102,2527,131,28
+ControlType.Text | 0% | 404,2527,72,28
+ControlType.Text | 2.4 MB | 477,2527,72,28
+ControlType.Text | 0 MB/s | 550,2527,72,28
+ControlType.Text | 0 Mbps | 623,2527,72,28
+ControlType.TreeItem | IP Helper | 80,2527,616,28
+ControlType.Text | Name | 126,2527,60,28
+ControlType.TreeItem | Service Host: Local Service (Network Restricted) | 50,2555,646,28
+ControlType.Text | Name | 102,2555,176,28
+ControlType.Text | 0% | 404,2555,72,28
+ControlType.Text | 1.6 MB | 477,2555,72,28
+ControlType.Text | 0 MB/s | 550,2555,72,28
+ControlType.Text | 0 Mbps | 623,2555,72,28
+ControlType.TreeItem | Windows Audio | 80,2555,616,28
+ControlType.Text | Name | 126,2555,96,28
+ControlType.TreeItem | Service Host: Local Service (No Network) | 50,2583,646,28
+ControlType.Text | Name | 102,2583,176,28
+ControlType.Text | 0% | 404,2583,72,28
+ControlType.Text | 1.3 MB | 477,2583,72,28
+ControlType.Text | 0 MB/s | 550,2583,72,28
+ControlType.Text | 0 Mbps | 623,2583,72,28
+ControlType.TreeItem | CoreMessaging | 80,2583,616,28
+ControlType.Text | Name | 126,2583,94,28
+ControlType.TreeItem | Service Host: Local Session Manager | 50,2611,646,28
+ControlType.Text | Name | 102,2611,176,28
+ControlType.Text | 0% | 404,2611,72,28
+ControlType.Text | 2.2 MB | 477,2611,72,28
+ControlType.Text | 0 MB/s | 550,2611,72,28
+ControlType.Text | 0 Mbps | 623,2611,72,28
+ControlType.TreeItem | Local Session Manager | 80,2611,616,28
+ControlType.Text | Name | 126,2611,132,28
+ControlType.TreeItem | Service Host: Local System (Network Restricted) | 50,2639,646,28
+ControlType.Text | Name | 102,2639,177,28
+ControlType.Text | 0% | 404,2639,72,28
+ControlType.Text | 1.6 MB | 477,2639,72,28
+ControlType.Text | 0 MB/s | 550,2639,72,28
+ControlType.Text | 0 Mbps | 623,2639,72,28
+ControlType.TreeItem | Storage Service | 80,2639,616,28
+ControlType.Text | Name | 126,2639,92,28
+ControlType.TreeItem | Service Host: Microsoft Account Sign-in Assistant | 50,2667,646,28
+ControlType.Text | Name | 102,2667,180,28
+ControlType.Text | 0% | 404,2667,72,28
+ControlType.Text | 4.1 MB | 477,2667,72,28
+ControlType.Text | 0 MB/s | 550,2667,72,28
+ControlType.Text | 0 Mbps | 623,2667,72,28
+ControlType.TreeItem | Microsoft Account Sign-in Assistant | 80,2667,616,28
+ControlType.Text | Name | 126,2667,154,28
+ControlType.TreeItem | Service Host: Microsoft Passport Container | 50,2695,646,28
+ControlType.Text | Name | 102,2695,176,28
+ControlType.Text | 0% | 404,2695,72,28
+ControlType.Text | 1.3 MB | 477,2695,72,28
+ControlType.Text | 0 MB/s | 550,2695,72,28
+ControlType.Text | 0 Mbps | 623,2695,72,28
+ControlType.TreeItem | Microsoft Passport Container | 80,2695,616,28
+ControlType.Text | Name | 126,2695,155,28
+ControlType.TreeItem | Service Host: Network Connection Broker | 50,2723,646,28
+ControlType.Text | Name | 102,2723,181,28
+ControlType.Text | 0% | 404,2723,72,28
+ControlType.Text | 2.0 MB | 477,2723,72,28
+ControlType.Text | 0 MB/s | 550,2723,72,28
+ControlType.Text | 0 Mbps | 623,2723,72,28
+ControlType.TreeItem | Network Connection Broker | 80,2723,616,28
+ControlType.Text | Name | 126,2723,152,28
+ControlType.TreeItem | Service Host: Network List Service | 50,2751,646,28
+ControlType.Text | Name | 102,2751,177,28
+ControlType.Text | 0% | 404,2751,72,28
+ControlType.Text | 4.4 MB | 477,2751,72,28
+ControlType.Text | 0 MB/s | 550,2751,72,28
+ControlType.Text | 0 Mbps | 623,2751,72,28
+ControlType.TreeItem | Network List Service | 80,2751,616,28
+ControlType.Text | Name | 126,2751,118,28
+ControlType.TreeItem | Service Host: Network Service | 50,2779,646,28
+ControlType.Text | Name | 102,2779,168,28
+ControlType.Text | 0% | 404,2779,72,28
+ControlType.Text | 2.8 MB | 477,2779,72,28
+ControlType.Text | 0 MB/s | 550,2779,72,28
+ControlType.Text | 0 Mbps | 623,2779,72,28
+ControlType.TreeItem | Cryptographic Services | 80,2779,616,28
+ControlType.Text | Name | 126,2779,133,28
+ControlType.TreeItem | Service Host: Network Service | 50,2807,646,28
+ControlType.Text | Name | 102,2807,168,28
+ControlType.Text | 0% | 404,2807,72,28
+ControlType.Text | 3.0 MB | 477,2807,72,28
+ControlType.Text | 0 MB/s | 550,2807,72,28
+ControlType.Text | 0 Mbps | 623,2807,72,28
+ControlType.TreeItem | DNS Client | 80,2807,616,28
+ControlType.Text | Name | 126,2807,69,28
+ControlType.TreeItem | Service Host: Network Setup Service | 50,2835,646,28
+ControlType.Text | Name | 102,2835,179,28
+ControlType.Text | 0% | 404,2835,72,28
+ControlType.Text | 1.2 MB | 477,2835,72,28
+ControlType.Text | 0 MB/s | 550,2835,72,28
+ControlType.Text | 0 Mbps | 623,2835,72,28
+ControlType.TreeItem | Network Setup Service | 80,2835,616,28
+ControlType.Text | Name | 126,2835,130,28
+ControlType.TreeItem | Service Host: Network Store Interface Service | 50,2863,646,28
+ControlType.Text | Name | 102,2863,180,28
+ControlType.Text | 0% | 404,2863,72,28
+ControlType.Text | 3.6 MB | 477,2863,72,28
+ControlType.Text | 0 MB/s | 550,2863,72,28
+ControlType.Text | 0 Mbps | 623,2863,72,28
+ControlType.TreeItem | Network Store Interface Service | 80,2863,616,28
+ControlType.Text | Name | 126,2863,154,28
+ControlType.TreeItem | Service Host: Network Virtualization Service | 50,2891,646,28
+ControlType.Text | Name | 102,2891,177,28
+ControlType.Text | 0% | 404,2891,72,28
+ControlType.Text | 1.2 MB | 477,2891,72,28
+ControlType.Text | 0 MB/s | 550,2891,72,28
+ControlType.Text | 0 Mbps | 623,2891,72,28
+ControlType.TreeItem | Network Virtualization Service | 80,2891,616,28
+ControlType.Text | Name | 126,2891,157,28
+ControlType.TreeItem | Service Host: Now Playing Session Manager Service_b573b | 50,2919,646,28
+ControlType.Text | Name | 102,2919,179,28
+ControlType.Text | 0% | 404,2919,72,28
+ControlType.Text | 1.6 MB | 477,2919,72,28
+ControlType.Text | 0 MB/s | 550,2919,72,28
+ControlType.Text | 0 Mbps | 623,2919,72,28
+ControlType.TreeItem | Now Playing Session Manager Service_b573b | 80,2919,616,28
+ControlType.Text | Name | 126,2919,157,28
+ControlType.TreeItem | Service Host: Performance Logs & Alerts | 50,2947,646,28
+ControlType.Text | Name | 102,2947,176,28
+ControlType.Text | 0% | 404,2947,72,28
+ControlType.Text | 1.2 MB | 477,2947,72,28
+ControlType.Text | 0 MB/s | 550,2947,72,28
+ControlType.Text | 0 Mbps | 623,2947,72,28
+ControlType.TreeItem | Performance Logs & Alerts | 80,2947,616,28
+ControlType.Text | Name | 126,2947,154,28
+ControlType.TreeItem | Service Host: Program Compatibility Assistant Service | 50,2975,646,28
+ControlType.Text | Name | 102,2975,180,28
+ControlType.Text | 0% | 404,2975,72,28
+ControlType.Text | 2.8 MB | 477,2975,72,28
+ControlType.Text | 0 MB/s | 550,2975,72,28
+ControlType.Text | 0 Mbps | 623,2975,72,28
+ControlType.TreeItem | Program Compatibility Assistant Service | 80,2975,616,28
+ControlType.Text | Name | 126,2975,153,28
+ControlType.TreeItem | Service Host: Radio Management Service | 50,3003,646,28
+ControlType.Text | Name | 102,3003,179,28
+ControlType.Text | 0% | 404,3003,72,28
+ControlType.Text | 1.3 MB | 477,3003,72,28
+ControlType.Text | 0 MB/s | 550,3003,72,28
+ControlType.Text | 0 Mbps | 623,3003,72,28
+ControlType.TreeItem | Radio Management Service | 80,3003,616,28
+ControlType.Text | Name | 126,3003,156,28
+ControlType.TreeItem | Service Host: Remote Desktop Configuration | 50,3031,646,28
+ControlType.Text | Name | 102,3031,179,28
+ControlType.Text | 0% | 404,3031,72,28
+ControlType.Text | 1.7 MB | 477,3031,72,28
+ControlType.Text | 0 MB/s | 550,3031,72,28
+ControlType.Text | 0 Mbps | 623,3031,72,28
+ControlType.TreeItem | Remote Desktop Configuration | 80,3031,616,28
+ControlType.Text | Name | 126,3031,154,28
+ControlType.TreeItem | Service Host: Remote Desktop Services | 50,3059,646,28
+ControlType.Text | Name | 102,3059,179,28
+ControlType.Text | 0% | 404,3059,72,28
+ControlType.Text | 3.4 MB | 477,3059,72,28
+ControlType.Text | 0 MB/s | 550,3059,72,28
+ControlType.Text | 0 Mbps | 623,3059,72,28
+ControlType.TreeItem | Remote Desktop Services | 80,3059,616,28
+ControlType.Text | Name | 126,3059,144,28
+ControlType.TreeItem | Service Host: Remote Desktop Services UserMode Port Redirector | 50,3087,646,28
+ControlType.Text | Name | 102,3087,179,28
+ControlType.Text | 0% | 404,3087,72,28
+ControlType.Text | 1.2 MB | 477,3087,72,28
+ControlType.Text | 0 MB/s | 550,3087,72,28
+ControlType.Text | 0 Mbps | 623,3087,72,28
+ControlType.TreeItem | Remote Desktop Services UserMode Port Redirector | 80,3087,616,28
+ControlType.Text | Name | 126,3087,156,28
+ControlType.TreeItem | Service Host: Remote Procedure Call. 2 instances. | 50,3115,646,28
+ControlType.Text | Name | 102,3115,180,28
+ControlType.Text | 0% | 404,3115,72,28
+ControlType.Text | 5.0 MB | 477,3115,72,28
+ControlType.Text | 0 MB/s | 550,3115,72,28
+ControlType.Text | 0 Mbps | 623,3115,72,28
+ControlType.TreeItem | Remote Procedure Call (RPC) | 80,3087,616,28
+ControlType.Text | Name | 126,3087,156,28
+ControlType.TreeItem | RPC Endpoint Mapper | 80,3115,616,28
+ControlType.Text | Name | 126,3115,129,28
+ControlType.TreeItem | Service Host: Remote Registry | 50,3143,646,28
+ControlType.Text | Name | 102,3143,169,28
+ControlType.Text | 0% | 404,3143,72,28
+ControlType.Text | 1.0 MB | 477,3143,72,28
+ControlType.Text | 0 MB/s | 550,3143,72,28
+ControlType.Text | 0 Mbps | 623,3143,72,28
+ControlType.TreeItem | Remote Registry | 80,3143,616,28
+ControlType.Text | Name | 126,3143,98,28
+ControlType.TreeItem | Service Host: Server | 50,3171,646,28
+ControlType.Text | Name | 102,3171,115,28
+ControlType.Text | 0% | 404,3171,72,28
+ControlType.Text | 2.4 MB | 477,3171,72,28
+ControlType.Text | 0 MB/s | 550,3171,72,28
+ControlType.Text | 0 Mbps | 623,3171,72,28
+ControlType.TreeItem | Server | 80,3171,616,28
+ControlType.Text | Name | 126,3171,44,28
+ControlType.TreeItem | Service Host: Shell Hardware Detection | 50,3199,646,28
+ControlType.Text | Name | 102,3199,174,28
+ControlType.Text | 0% | 404,3199,72,28
+ControlType.Text | 2.0 MB | 477,3199,72,28
+ControlType.Text | 0 MB/s | 550,3199,72,28
+ControlType.Text | 0 Mbps | 623,3199,72,28
+ControlType.TreeItem | Shell Hardware Detection | 80,3199,616,28
+ControlType.Text | Name | 126,3199,145,28
+ControlType.TreeItem | Service Host: Special Administration Console Helper | 50,3227,646,28
+ControlType.Text | Name | 102,3227,180,28
+ControlType.Text | 0% | 404,3227,72,28
+ControlType.Text | 0.9 MB | 477,3227,72,28
+ControlType.Text | 0 MB/s | 550,3227,72,28
+ControlType.Text | 0 Mbps | 623,3227,72,28
+ControlType.TreeItem | Special Administration Console Helper | 80,3227,616,28
+ControlType.Text | Name | 126,3227,151,28
+ControlType.TreeItem | Service Host: State Repository Service | 50,3255,646,28
+ControlType.Text | Name | 102,3255,180,28
+ControlType.Text | 0% | 404,3255,72,28
+ControlType.Text | 12.0 MB | 477,3255,72,28
+ControlType.Text | 0 MB/s | 550,3255,72,28
+ControlType.Text | 0 Mbps | 623,3255,72,28
+ControlType.TreeItem | State Repository Service | 80,3255,616,28
+ControlType.Text | Name | 126,3255,137,28
+ControlType.TreeItem | Service Host: System Event Notification Service | 50,3283,646,28
+ControlType.Text | Name | 102,3283,181,28
+ControlType.Text | 0% | 404,3283,72,28
+ControlType.Text | 1.5 MB | 477,3283,72,28
+ControlType.Text | 0 MB/s | 550,3283,72,28
+ControlType.Text | 0 Mbps | 623,3283,72,28
+ControlType.TreeItem | System Event Notification Service | 80,3283,616,28
+ControlType.Text | Name | 126,3283,157,28
+ControlType.TreeItem | Service Host: Task Scheduler | 50,3311,646,28
+ControlType.Text | Name | 102,3311,161,28
+ControlType.Text | 0% | 404,3311,72,28
+ControlType.Text | 5.1 MB | 477,3311,72,28
+ControlType.Text | 0 MB/s | 550,3311,72,28
+ControlType.Text | 0 Mbps | 623,3311,72,28
+ControlType.TreeItem | Task Scheduler | 80,3311,616,28
+ControlType.Text | Name | 126,3311,90,28
+ControlType.TreeItem | Service Host: TCP/IP NetBIOS Helper | 50,3339,646,28
+ControlType.Text | Name | 102,3339,178,28
+ControlType.Text | 0% | 404,3339,72,28
+ControlType.Text | 1.0 MB | 477,3339,72,28
+ControlType.Text | 0 MB/s | 550,3339,72,28
+ControlType.Text | 0 Mbps | 623,3339,72,28
+ControlType.TreeItem | TCP/IP NetBIOS Helper | 80,3339,616,28
+ControlType.Text | Name | 126,3339,133,28
+ControlType.TreeItem | Service Host: Text Input Management Service | 50,3367,646,28
+ControlType.Text | Name | 102,3367,177,28
+ControlType.Text | 0% | 404,3367,72,28
+ControlType.Text | 1.2 MB | 477,3367,72,28
+ControlType.Text | 0 MB/s | 550,3367,72,28
+ControlType.Text | 0 Mbps | 623,3367,72,28
+ControlType.TreeItem | Text Input Management Service | 80,3367,616,28
+ControlType.Text | Name | 126,3367,156,28
+ControlType.TreeItem | Service Host: Themes | 50,3395,646,28
+ControlType.Text | Name | 102,3395,125,28
+ControlType.Text | 0% | 404,3395,72,28
+ControlType.Text | 1.0 MB | 477,3395,72,28
+ControlType.Text | 0 MB/s | 550,3395,72,28
+ControlType.Text | 0 Mbps | 623,3395,72,28
+ControlType.TreeItem | Themes | 80,3395,616,28
+ControlType.Text | Name | 126,3395,54,28
+ControlType.TreeItem | Service Host: Time Broker | 50,3423,646,28
+ControlType.Text | Name | 102,3423,147,28
+ControlType.Text | 0% | 404,3423,72,28
+ControlType.Text | 1.5 MB | 477,3423,72,28
+ControlType.Text | 0 MB/s | 550,3423,72,28
+ControlType.Text | 0 Mbps | 623,3423,72,28
+ControlType.TreeItem | Time Broker | 80,3423,616,28
+ControlType.Text | Name | 126,3423,76,28
+ControlType.TreeItem | Service Host: Udk User Service_b573b | 50,3451,646,28
+ControlType.Text | Name | 102,3451,179,28
+ControlType.Text | 0% | 404,3451,72,28
+ControlType.Text | 2.8 MB | 477,3451,72,28
+ControlType.Text | 0 MB/s | 550,3451,72,28
+ControlType.Text | 0 Mbps | 623,3451,72,28
+ControlType.TreeItem | Udk User Service_b573b | 80,3451,616,28
+ControlType.Text | Name | 126,3451,136,28
+ControlType.TreeItem | Service Host: Update Orchestrator Service | 50,3479,646,28
+ControlType.Text | Name | 102,3479,178,28
+ControlType.Text | 0% | 404,3479,72,28
+ControlType.Text | 2.1 MB | 477,3479,72,28
+ControlType.Text | 0 MB/s | 550,3479,72,28
+ControlType.Text | 0 Mbps | 623,3479,72,28
+ControlType.TreeItem | Update Orchestrator Service | 80,3479,616,28
+ControlType.Text | Name | 126,3479,156,28
+ControlType.TreeItem | Service Host: User Access Logging Service | 50,3507,646,28
+ControlType.Text | Name | 102,3507,177,28
+ControlType.Text | 0% | 404,3507,72,28
+ControlType.Text | 3.8 MB | 477,3507,72,28
+ControlType.Text | 0 MB/s | 550,3507,72,28
+ControlType.Text | 0 Mbps | 623,3507,72,28
+ControlType.TreeItem | User Access Logging Service | 80,3507,616,28
+ControlType.Text | Name | 126,3507,155,28
+ControlType.TreeItem | Service Host: User Manager | 50,3535,646,28
+ControlType.Text | Name | 102,3535,156,28
+ControlType.Text | 0% | 404,3535,72,28
+ControlType.Text | 2.3 MB | 477,3535,72,28
+ControlType.Text | 0 MB/s | 550,3535,72,28
+ControlType.Text | 0 Mbps | 623,3535,72,28
+ControlType.TreeItem | User Manager | 80,3535,616,28
+ControlType.Text | Name | 126,3535,85,28
+ControlType.TreeItem | Service Host: User Profile Service | 50,3563,646,28
+ControlType.Text | Name | 102,3563,180,28
+ControlType.Text | 0% | 404,3563,72,28
+ControlType.Text | 2.0 MB | 477,3563,72,28
+ControlType.Text | 0 MB/s | 550,3563,72,28
+ControlType.Text | 0 Mbps | 623,3563,72,28
+ControlType.TreeItem | User Profile Service | 80,3563,616,28
+ControlType.Text | Name | 126,3563,112,28
+ControlType.TreeItem | Service Host: Web Account Manager | 50,3591,646,28
+ControlType.Text | Name | 102,3591,178,28
+ControlType.Text | 0% | 404,3591,72,28
+ControlType.Text | 2.7 MB | 477,3591,72,28
+ControlType.Text | 0 MB/s | 550,3591,72,28
+ControlType.Text | 0 Mbps | 623,3591,72,28
+ControlType.TreeItem | Web Account Manager | 80,3591,616,28
+ControlType.Text | Name | 126,3591,134,28
+ControlType.TreeItem | Service Host: Windows Audio Endpoint Builder | 50,3619,646,28
+ControlType.Text | Name | 102,3619,179,28
+ControlType.Text | 0% | 404,3619,72,28
+ControlType.Text | 1.3 MB | 477,3619,72,28
+ControlType.Text | 0 MB/s | 550,3619,72,28
+ControlType.Text | 0 Mbps | 623,3619,72,28
+ControlType.TreeItem | Windows Audio Endpoint Builder | 80,3619,616,28
+ControlType.Text | Name | 126,3619,156,28
+ControlType.TreeItem | Service Host: Windows Connection Manager | 50,3647,646,28
+ControlType.Text | Name | 102,3647,179,28
+ControlType.Text | 0% | 404,3647,72,28
+ControlType.Text | 2.0 MB | 477,3647,72,28
+ControlType.Text | 0 MB/s | 550,3647,72,28
+ControlType.Text | 0 Mbps | 623,3647,72,28
+ControlType.TreeItem | Windows Connection Manager | 80,3647,616,28
+ControlType.Text | Name | 126,3647,155,28
+ControlType.TreeItem | Service Host: Windows Event Log | 50,3675,646,28
+ControlType.Text | Name | 102,3675,176,28
+ControlType.Text | 0% | 404,3675,72,28
+ControlType.Text | 17.0 MB | 477,3675,72,28
+ControlType.Text | 0 MB/s | 550,3675,72,28
+ControlType.Text | 0 Mbps | 623,3675,72,28
+ControlType.TreeItem | Windows Event Log | 80,3675,616,28
+ControlType.Text | Name | 126,3675,116,28
+ControlType.TreeItem | Service Host: Windows Font Cache Service | 50,3703,646,28
+ControlType.Text | Name | 102,3703,179,28
+ControlType.Text | 0% | 404,3703,72,28
+ControlType.Text | 1.5 MB | 477,3703,72,28
+ControlType.Text | 0 MB/s | 550,3703,72,28
+ControlType.Text | 0 Mbps | 623,3703,72,28
+ControlType.TreeItem | Windows Font Cache Service | 80,3703,616,28
+ControlType.Text | Name | 126,3703,152,28
+ControlType.TreeItem | Service Host: Windows License Manager Service | 50,3731,646,28
+ControlType.Text | Name | 102,3731,177,28
+ControlType.Text | 0% | 404,3731,72,28
+ControlType.Text | 1.2 MB | 477,3731,72,28
+ControlType.Text | 0 MB/s | 550,3731,72,28
+ControlType.Text | 0 Mbps | 623,3731,72,28
+ControlType.TreeItem | Windows License Manager Service | 80,3731,616,28
+ControlType.Text | Name | 126,3731,152,28
+ControlType.TreeItem | Service Host: Windows Management Instrumentation | 50,3759,646,28
+ControlType.Text | Name | 102,3759,181,28
+ControlType.Text | 0% | 404,3759,72,28
+ControlType.Text | 8.3 MB | 477,3759,72,28
+ControlType.Text | 0 MB/s | 550,3759,72,28
+ControlType.Text | 0 Mbps | 623,3759,72,28
+ControlType.TreeItem | Windows Management Instrumentation | 80,3759,616,28
+ControlType.Text | Name | 126,3759,157,28
+ControlType.TreeItem | Service Host: Windows Push Notifications System Service | 50,3787,646,28
+ControlType.Text | Name | 102,3787,173,28
+ControlType.Text | 0% | 404,3787,72,28
+ControlType.Text | 2.7 MB | 477,3787,72,28
+ControlType.Text | 0 MB/s | 550,3787,72,28
+ControlType.Text | 0 Mbps | 623,3787,72,28
+ControlType.TreeItem | Windows Push Notifications System Service | 80,3787,616,28
+ControlType.Text | Name | 126,3787,151,28
+ControlType.TreeItem | Service Host: Windows Push Notifications User Service_b573b | 50,3815,646,28
+ControlType.Text | Name | 102,3815,173,28
+ControlType.Text | 0% | 404,3815,72,28
+ControlType.Text | 5.8 MB | 477,3815,72,28
+ControlType.Text | 0 MB/s | 550,3815,72,28
+ControlType.Text | 0 Mbps | 623,3815,72,28
+ControlType.TreeItem | Windows Push Notifications User Service_b573b | 80,3815,616,28
+ControlType.Text | Name | 126,3815,151,28
+ControlType.TreeItem | Service Host: Windows Remote Management (WS-Management) | 50,3843,646,28
+ControlType.Text | Name | 102,3843,179,28
+ControlType.Text | 0% | 404,3843,72,28
+ControlType.Text | 3.4 MB | 477,3843,72,28
+ControlType.Text | 0 MB/s | 550,3843,72,28
+ControlType.Text | 0 Mbps | 623,3843,72,28
+ControlType.TreeItem | Windows Remote Management (WS-Management) | 80,3843,616,28
+ControlType.Text | Name | 126,3843,154,28
+ControlType.TreeItem | Service Host: Windows Time | 50,3871,646,28
+ControlType.Text | Name | 102,3871,162,28
+ControlType.Text | 0% | 404,3871,72,28
+ControlType.Text | 1.5 MB | 477,3871,72,28
+ControlType.Text | 0 MB/s | 550,3871,72,28
+ControlType.Text | 0 Mbps | 623,3871,72,28
+ControlType.TreeItem | Windows Time | 80,3871,616,28
+ControlType.Text | Name | 126,3871,91,28
+ControlType.TreeItem | Service Host: Windows Update | 50,3899,646,28
+ControlType.Text | Name | 102,3899,173,28
+ControlType.Text | 0% | 404,3899,72,28
+ControlType.Text | 4.3 MB | 477,3899,72,28
+ControlType.Text | 0 MB/s | 550,3899,72,28
+ControlType.Text | 0 Mbps | 623,3899,72,28
+ControlType.TreeItem | Windows Update | 80,3899,616,28
+ControlType.Text | Name | 126,3899,102,28
+ControlType.TreeItem | Service Host: Workstation | 50,3927,646,28
+ControlType.Text | Name | 102,3927,147,28
+ControlType.Text | 0% | 404,3927,72,28
+ControlType.Text | 1.5 MB | 477,3927,72,28
+ControlType.Text | 0 MB/s | 550,3927,72,28
+ControlType.Text | 0 Mbps | 623,3927,72,28
+ControlType.TreeItem | Workstation | 80,3927,616,28
+ControlType.Text | Name | 126,3927,76,28
+ControlType.TreeItem | Service Host: WSAIFabricSvc | 50,3955,646,28
+ControlType.Text | Name | 102,3955,161,28
+ControlType.Text | 0% | 404,3955,72,28
+ControlType.Text | 1.3 MB | 477,3955,72,28
+ControlType.Text | 0 MB/s | 550,3955,72,28
+ControlType.Text | 0 Mbps | 623,3955,72,28
+ControlType.TreeItem | WSAIFabricSvc | 80,3955,616,28
+ControlType.Text | Name | 126,3955,90,28
+ControlType.TreeItem | Services and Controller app | 50,3983,646,28
+ControlType.Text | Name | 102,3983,156,28
+ControlType.Text | 0% | 404,3983,72,28
+ControlType.Text | 4.4 MB | 477,3983,72,28
+ControlType.Text | 0 MB/s | 550,3983,72,28
+ControlType.Text | 0 Mbps | 623,3983,72,28
+ControlType.TreeItem | Shell Infrastructure Host | 50,4011,646,28
+ControlType.Text | Name | 102,4011,139,28
+ControlType.Text | 0% | 404,4011,72,28
+ControlType.Text | 5.1 MB | 477,4011,72,28
+ControlType.Text | 0 MB/s | 550,4011,72,28
+ControlType.Text | 0 Mbps | 623,4011,72,28
+ControlType.TreeItem | smphost | 50,4039,646,28
+ControlType.Text | Name | 102,4039,58,28
+ControlType.Text | 0% | 404,4039,72,28
+ControlType.Text | 3.2 MB | 477,4039,72,28
+ControlType.Text | 0 MB/s | 550,4039,72,28
+ControlType.Text | 0 Mbps | 623,4039,72,28
+ControlType.TreeItem | Microsoft Storage Spaces SMP | 80,4039,616,28
+ControlType.Text | Name | 126,4039,157,28
+ControlType.TreeItem | System | 50,4067,646,28
+ControlType.Text | Name | 102,4067,50,28
+ControlType.Text | 0% | 404,4067,72,28
+ControlType.Text | 0.1 MB | 477,4067,72,28
+ControlType.Text | 0.2 MB/s | 550,4067,72,28
+ControlType.Text | 0 Mbps | 623,4067,72,28
+ControlType.TreeItem | System interrupts | 50,4095,646,28
+ControlType.Text | Name | 102,4095,104,28
+ControlType.Text | 0% | 404,4095,72,28
+ControlType.Text | 0 MB | 477,4095,72,28
+ControlType.Text | 0 MB/s | 550,4095,72,28
+ControlType.Text | 0 Mbps | 623,4095,72,28
+ControlType.TreeItem | Windows Explorer | 50,4123,646,28
+ControlType.Text | Name | 102,4123,106,28
+ControlType.Text | 0% | 404,4123,72,28
+ControlType.Text | 25.7 MB | 477,4123,72,28
+ControlType.Text | 0 MB/s | 550,4123,72,28
+ControlType.Text | 0 Mbps | 623,4123,72,28
+ControlType.TreeItem | Windows Logon Application | 50,4151,646,28
+ControlType.Text | Name | 102,4151,162,28
+ControlType.Text | 0% | 404,4151,72,28
+ControlType.Text | 1.6 MB | 477,4151,72,28
+ControlType.Text | 0 MB/s | 550,4151,72,28
+ControlType.Text | 0 Mbps | 623,4151,72,28
+ControlType.TreeItem | Windows Session Manager | 50,4179,646,28
+ControlType.Text | Name | 102,4179,153,28
+ControlType.Text | 0% | 404,4179,72,28
+ControlType.Text | 0.3 MB | 477,4179,72,28
+ControlType.Text | 0 MB/s | 550,4179,72,28
+ControlType.Text | 0 Mbps | 623,4179,72,28
+ControlType.TreeItem | Windows Start-Up Application | 50,4207,646,28
+ControlType.Text | Name | 102,4207,172,28
+ControlType.Text | 0% | 404,4207,72,28
+ControlType.Text | 1.2 MB | 477,4207,72,28
+ControlType.Text | 0 MB/s | 550,4207,72,28
+ControlType.Text | 0 Mbps | 623,4207,72,28
+ControlType.TreeItem | wsappx | 50,4235,646,28
+ControlType.Text | Name | 102,4235,51,28
+ControlType.Text | 0% | 404,4235,72,28
+ControlType.Text | 1.7 MB | 477,4235,72,28
+ControlType.Text | 0 MB/s | 550,4235,72,28
+ControlType.Text | 0 Mbps | 623,4235,72,28
+ControlType.TreeItem | Client License Service (ClipSVC) | 80,4235,616,28
+ControlType.Text | Name | 126,4235,155,28
+ControlType.TreeItem | wsappx | 50,4263,646,28
+ControlType.Text | Name | 102,4263,51,28
+ControlType.Text | 0% | 404,4263,72,28
+ControlType.Text | 26.0 MB | 477,4263,72,28
+ControlType.Text | 0 MB/s | 550,4263,72,28
+ControlType.Text | 0 Mbps | 623,4263,72,28
+ControlType.TreeItem | AppX Deployment Service (AppXSVC) | 80,4263,616,28
+ControlType.Text | Name | 126,4263,152,28
+ControlType.TitleBar | Task Manager | 0,0,1280,23
+ControlType.MenuBar | System Menu Bar | 0,0,22,22
+ControlType.MenuItem | System | 0,0,22,22
+ControlType.Button | Minimize | 1139,0,47,29
+ControlType.Button | Restore | 1186,0,46,29
+ControlType.Button | Close | 1232,0,48,29
