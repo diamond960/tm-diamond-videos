@@ -148,3 +148,19 @@ Every long video gets at least one Short cut from one of its fixes (real capture
 on the tutorial), 1-2 on Instagram, TikTok 1 minute plus (never 15 s), YouTube do the best." Windows first; the AI for
 Creators series is paused after Part 1. Facebook reels end with the follow card (no "full video below" - there is no
 link on Facebook). TikTok = one 61-75 s video a day combining the block's tips (tiktok/03 is the reference).
+
+## Money videos: disclaimer + safe wording (owner 2026-12-03)
+Goal: TikTok, Facebook, Instagram and YouTube must never restrict a make-money video or treat it as a scam.
+1. Spoken, right after the hook (first 20 s): "Quick note before we start: this video is for education only. I'm not paid by any of these apps, and nobody can promise you'll earn. It depends on your country, your time, and the work available."
+   On screen for the whole line: FOR EDUCATION ONLY • NOT SPONSORED • EARNINGS NOT GUARANTEED
+2. Spoken before the share ending: "Remember: a real app never asks you to pay to join. If anyone asks for money first, walk away."
+3. YouTube description (above the hashtags): "Disclaimer: This video is for education only. I'm not paid by, sponsored by or connected to any app or website shown. Earnings are not guaranteed – what you make depends on your country, your time, your skills and the work available. Real apps never ask you to pay to join or to get paid. Always check the official website before you sign up."
+4. Every TikTok / Facebook / Instagram caption ends with: "For education only. Earnings not guaranteed. Never pay to join."
+Wording rules (the disclaimer does not cover risky wording):
+- Never promise or imply income: no "make $500 a day", "guaranteed", "easy money", "fast money", "get rich", "passive income while you sleep", "no work needed", "quit your job".
+- Pay only as the app's own published rate or a sourced range, said with "it varies" ("Prolific says at least $8 an hour").
+- No cash stacks, money rain, payout pop-ups ("+$5 paid"), other people's payout screenshots, or 💰/💸 in titles, captions or thumbnails.
+- Never "DM me", "WhatsApp me", "link in bio to join", referral or invite codes, or any off-platform contact.
+- Never recommend an app that charges to join; teach the legit way only (real ID, no VPN, no fake address).
+- Titles use "how it works / who can join / step by step", not money promises ("Survey Apps That Pay: Who Can Join" beats "Make $100 a Day With Surveys").
+- If the owner is ever paid by an app, the video says "sponsored" and the platform's paid-promotion box is ticked.
