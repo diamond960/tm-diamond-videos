@@ -19,7 +19,7 @@ HK = [{"y": 34, "h": '<span class="anton wh" style="font-size:104px">5 SURVEY AP
 seg("hook", [
  ("i", "These apps pay you real money, just for answering questions.", [SHOT("sj_100", B(0.0))]),
  ("i", "Here are five that actually pay, and where each one works.", [], 0.4),
-], hw="gp", hc={"x": 800, "y": 742, "z": 0.6425, "z2": 0.68}, hbg=0.45, hk=HK,
+], hw="gp", hc={"x": 800, "y": 500, "z": 0.95, "z2": 0.99}, hbg=0.45, hk=HK,
    chips=["Toluna", "Freecash", "Google", "Prolific", "Junkie"])
 seg("f1", [
  ("t", "One: Toluna.", [*TO_TX("s1", B(-0.3))], 0.2),

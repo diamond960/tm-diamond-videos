@@ -2,7 +2,9 @@
 const WINS = { tx: "w_tx", gp: "w_gp" };
 const WINPAGES = { tx: [null], gp: [null] };
 const LIGHTWIN = new Set([]);
-const FRAME = { tx: { x: 800, y: 742, z: 0.6425 }, gp: { x: 800, y: 742, z: 0.6425 } };
+// the desk is 1600x1000: show its middle 1082x1000 at z 0.95 so text stays big on a phone
+const VPFULL = { x: 800, y: 500, z: 0.95 };
+const FRAME = { tx: { x: 800, y: 500, z: 0.95 }, gp: { x: 800, y: 500, z: 0.95 } };
 const WXI = ["Settings"];
 const SELRX = /^zz_$/, ROWX = /^zz_$/;
 const MAXZ = 1.25;
@@ -17,7 +19,7 @@ const APPS = [
  ["s5", "SURVEY <span class='y'>JUNKIE</span>", [["\u{1F4B5}", "Cash out", "From $5 (500 points)"], ["\u{1F4B3}", "Pays with", "PayPal, bank, gift cards"], ["\u{1F30D}", "Who", "18+ in US, Canada, Australia, UK"]]]];
 function txWin() {
  const pg = (k, h) => `<div class="tpg" id="tp_${k}">${h}</div>`;
- return `<div class="win sl" id="w_tx" style="left:0;top:0;width:1600px;height:1484px">` +
+ return `<div class="win sl" id="w_tx" style="left:0;top:0;width:1600px;height:1000px">` +
   APPS.map(([k, big, rows], i) => pg(k, `<div class="kick">APP ${i + 1} / 5</div><div class="big">${big}</div><div class="rows">${rows.map(([e, a, b], j) => ROW(`${k}r${j + 1}`, e, a, b)).join("")}</div>`)).join("") +
   pg("rule", `<div class="kick red">1 RULE</div><div class="big">NEVER PAY <span class="y">TO GET PAID</span></div><div class="rows">${ROW("ru1", "\u{1F193}", "Real survey apps are free", "Free to join, free to use")}${ROW("ru2", "\u{1F6AB}", "Asked to pay first?", "It's a scam: close it")}</div>`) +
   pg("end", `<div class="kick">THE FULL LIST</div><div class="big">ALL <span class="y">9 APPS</span></div><div class="rows">${ROW("en1", "\u{1F4FA}", "On TM Diamond", "With where each one works")}</div>`) + `</div>`;
@@ -29,7 +31,7 @@ const FACT = { toluna_100: "Brands pay Toluna → <span class='y'>Toluna pays yo
   fcpp_z: "Nigeria ✔ <span class='y'>on the PayPal list</span>", gorpay_z: "Google pays you <span class='y'>via PayPal</span>", gor_z1: "39 countries · <span class='r'>not Nigeria</span>",
   prolpay_z1: "At least <span class='y'>£6 / $8</span> an hour", sj_z2: "Cash out from <span class='y'>$5</span>", sj_z1: "18+ · <span class='y'>US, Canada, Australia, UK</span>" };
 function gpWin() {
- return `<div class="win sl" id="w_gp" style="left:0;top:0;width:1600px;height:1484px"><div class="gpk"><div class="kick" id="gp_kick">APP 1</div><div class="big2" id="gp_head">TOLUNA</div></div>` +
+ return `<div class="win sl" id="w_gp" style="left:0;top:0;width:1600px;height:1000px"><div class="gpk"><div class="kick" id="gp_kick">APP 1</div><div class="big2" id="gp_head">TOLUNA</div></div>` +
   `<div class="gpf" id="gp_frame"><img id="gp_img" src="gp/sj_100.jpg"></div><div class="fact" id="gp_fact"></div></div>`;
 }
 const SHARE = { t1: "Send this to a friend", t2: "who's on their phone all day", badge: "\u{1F4F1} MY PHONE PAYS ME", bw: "pay" };
@@ -58,7 +60,7 @@ function CUSTOM(t) {
    const e = evAt("gpx", t), age = e ? t - e.t : 0, z = 1 + 0.05 * clamp(age / 6);
    // hook: the real page sits low under the hook text; afterwards a slow push-in from the moment each page appears
    $("gp_frame").style.transformOrigin = "50% 100%";
-   $("gp_frame").style.transform = q > 0 ? `translate(0px,${300 * q}px) scale(${1 - 0.12 * q})` : "none";
+   $("gp_frame").style.transform = q > 0 ? `translate(0px,${235 * q}px) scale(${1 - 0.12 * q})` : "none";
    $("gp_img").style.transformOrigin = "50% 35%"; $("gp_img").style.transform = q > 0 ? "none" : `scale(${z})`;
    document.querySelector(".gpk").style.opacity = 1 - q; $("gp_fact").style.opacity = 1 - q;
    const src = `gp/${e ? e.v : "sj_100"}.jpg`; if (src !== lastImg) { $("gp_img").src = src; lastImg = src; } }
