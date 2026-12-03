@@ -1,0 +1,295 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  205,
+                   "w":  1139,
+                   "h":  641,
+                   "title":  "Home - File Explorer",
+                   "x":  400
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       540
+                   ],
+        "note":  "",
+        "label":  "desk",
+        "file":  "001_desk.png"
+    },
+    {
+        "fg":  {
+                   "y":  205,
+                   "w":  1139,
+                   "h":  641,
+                   "title":  "Home - File Explorer",
+                   "x":  400
+               },
+        "i":  2,
+        "rects":  {
+                      "tv":  {
+                                 "y":  1032,
+                                 "w":  44,
+                                 "h":  48,
+                                 "name":  "Task View",
+                                 "x":  985
+                             }
+                  },
+        "cursor":  [
+                       960,
+                       540
+                   ],
+        "note":  "taskview button: {\"y\":1032,\"w\":44,\"h\":48,\"name\":\"Task View\",\"x\":985}",
+        "label":  "taskbar_tv",
+        "file":  "002_taskbar_tv.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Task View",
+                   "x":  0
+               },
+        "i":  3,
+        "rects":  {
+                      "nd":  null
+                  },
+        "cursor":  [
+                       960,
+                       540
+                   ],
+        "note":  "new desktop: ",
+        "label":  "tv_open",
+        "file":  "003_tv_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Task View",
+                   "x":  0
+               },
+        "i":  4,
+        "rects":  {
+                      "d2":  null
+                  },
+        "cursor":  [
+                       960,
+                       540
+                   ],
+        "note":  "desktop 2: ",
+        "label":  "tv_two",
+        "file":  "004_tv_two.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Task View",
+                   "x":  0
+               },
+        "i":  5,
+        "rects":  {
+                      "np":  null,
+                      "d2":  null
+                  },
+        "cursor":  [
+                       960,
+                       540
+                   ],
+        "note":  "notepad: ",
+        "label":  "before_move",
+        "file":  "005_before_move.png"
+    },
+    {
+        "fg":  {
+                   "y":  205,
+                   "w":  1139,
+                   "h":  641,
+                   "title":  "Home - File Explorer",
+                   "x":  400
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       540
+                   ],
+        "note":  "",
+        "label":  "desk1_after",
+        "file":  "006_desk1_after.png"
+    },
+    {
+        "fg":  {
+                   "y":  205,
+                   "w":  1139,
+                   "h":  641,
+                   "title":  "Home - File Explorer",
+                   "x":  400
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       540
+                   ],
+        "note":  "",
+        "label":  "switched_right",
+        "file":  "007_switched_right.png"
+    },
+    {
+        "fg":  {
+                   "y":  205,
+                   "w":  1139,
+                   "h":  641,
+                   "title":  "Home - File Explorer",
+                   "x":  400
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       540
+                   ],
+        "note":  "",
+        "label":  "switched_left",
+        "file":  "008_switched_left.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       540
+                   ],
+        "note":  "",
+        "label":  "win_ctrl_d",
+        "file":  "009_win_ctrl_d.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Task View",
+                   "x":  0
+               },
+        "i":  10,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       540
+                   ],
+        "note":  "",
+        "label":  "tv_three",
+        "file":  "010_tv_three.png"
+    },
+    {
+        "fg":  {
+                   "y":  1032,
+                   "w":  1920,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       540
+                   ],
+        "note":  "",
+        "label":  "closed",
+        "file":  "011_closed.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Task View",
+                   "x":  0
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       540
+                   ],
+        "note":  "",
+        "label":  "tv_after_close",
+        "file":  "012_tv_after_close.png"
+    },
+    {
+        "fg":  {
+                   "y":  32,
+                   "w":  1216,
+                   "h":  941,
+                   "title":  "Settings",
+                   "x":  40
+               },
+        "i":  13,
+        "rects":  {
+                      "ds":  {
+                                 "y":  289,
+                                 "w":  850,
+                                 "h":  69,
+                                 "name":  "Desktops",
+                                 "x":  374
+                             }
+                  },
+        "cursor":  [
+                       960,
+                       540
+                   ],
+        "note":  "",
+        "label":  "settings",
+        "file":  "013_settings.png"
+    },
+    {
+        "fg":  {
+                   "y":  32,
+                   "w":  1216,
+                   "h":  941,
+                   "title":  "Settings",
+                   "x":  40
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       799,
+                       324
+                   ],
+        "note":  "",
+        "label":  "settings_desktops",
+        "file":  "014_settings_desktops.png"
+    }
+]

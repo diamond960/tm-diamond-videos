@@ -1,0 +1,46 @@
+﻿ControlType.Window | Settings | 1060,33,188,32
+ControlType.Button | Minimize Settings | 1110,33,46,32
+ControlType.Button | Maximize Settings | 1156,33,46,32
+ControlType.Button | Close Settings | 1202,33,46,32
+ControlType.Window | Settings | 48,33,1200,932
+ControlType.Text | Settings | 98,49,962,16
+ControlType.Edit | Search box, Find a setting | 390,41,516,32
+ControlType.Button | Back | 52,39,40,36
+ControlType.Button | runneradmin Local Account | 53,82,290,75
+ControlType.Image | User profile picture | 64,90,60,60
+ControlType.Text | runneradmin | 136,103,83,19
+ControlType.Text | Local Account | 136,122,83,16
+ControlType.ListItem | System | 64,176,280,36
+ControlType.ListItem | Bluetooth & devices | 64,216,280,36
+ControlType.ListItem | Network & internet | 64,256,280,36
+ControlType.ListItem | Personalization | 64,296,280,36
+ControlType.ListItem | Apps | 64,336,280,36
+ControlType.ListItem | Accounts | 64,376,280,36
+ControlType.ListItem | Time & language | 64,416,280,36
+ControlType.ListItem | Accessibility | 64,456,280,36
+ControlType.ListItem | Privacy & security | 64,496,280,36
+ControlType.ListItem | Windows Update | 64,536,280,36
+ControlType.Button | System | 372,84,134,44
+ControlType.Text | System | 373,87,92,38
+ControlType.Button | Multitasking | 507,87,159,38
+ControlType.Text | Multitasking | 507,87,159,38
+ControlType.Group | Snap windows | 374,144,850,70
+ControlType.Text | Snap windows | 433,162,89,19
+ControlType.Text | Snap windows to automatically resize and arrange them into layouts | 433,181,370,16
+ControlType.Button | Snap windows | 1107,159,72,40
+ControlType.Button | Show more settings | 1183,163,32,32
+ControlType.Text | Show tabs from apps when snapping or pressing Alt+Tab | 433,242,353,19
+ControlType.ComboBox | Show tabs from apps when snapping or pressing Alt+Tab | 1038,232,173,40
+ControlType.ListItem | 3 most recent tabs | 1054,242,115,19
+ControlType.Group | Desktops | 374,289,850,69
+ControlType.Text | Desktops | 433,314,58,19
+ControlType.Button | Show more settings | 1183,308,32,32
+ControlType.Text | Title bar window shake | 433,379,142,19
+ControlType.Text | When I grab a window’s title bar and shake it, minimize all other windows | 433,398,398,16
+ControlType.Button | Title bar window shake | 1135,376,72,40
+ControlType.Group | Give feedback | 374,463,121,21
+ControlType.Hyperlink | Give feedback | 406,463,89,21
+ControlType.Text | Give feedback | 407,464,87,19
+ControlType.TitleBar | Settings | 48,40,1200,23
+ControlType.MenuBar | System Menu Bar | 48,40,22,22
+ControlType.MenuItem | System | 48,40,22,22
