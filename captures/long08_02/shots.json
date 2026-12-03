@@ -1,0 +1,1137 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Home - Influence Your World | Toluna - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "toluna2_100",
+        "file":  "001_toluna2_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Home - Influence Your World | Toluna - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "toluna2_pg1",
+        "file":  "002_toluna2_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:points",
+        "label":  "toluna2_f1",
+        "file":  "003_toluna2_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Home - Influence Your World | Toluna - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "toluna2_f1_clean",
+        "file":  "004_toluna2_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Earn Money Answering Surveys with AttaPoll | Join Now! - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       846,
+                       582
+                   ],
+        "note":  "",
+        "label":  "atta2_100",
+        "file":  "005_atta2_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Earn Money Answering Surveys with AttaPoll | Join Now! - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       846,
+                       582
+                   ],
+        "note":  "",
+        "label":  "atta2_pg1",
+        "file":  "006_atta2_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Earn Money Answering Surveys with AttaPoll | Join Now! - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       846,
+                       582
+                   ],
+        "note":  "",
+        "label":  "atta2_pg2",
+        "file":  "007_atta2_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       846,
+                       582
+                   ],
+        "note":  "find:surveys",
+        "label":  "atta2_f1",
+        "file":  "008_atta2_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Earn Money Answering Surveys with AttaPoll | Join Now! - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       846,
+                       582
+                   ],
+        "note":  "",
+        "label":  "atta2_f1_clean",
+        "file":  "009_atta2_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Our panel - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  10,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       868,
+                       508
+                   ],
+        "note":  "",
+        "label":  "yougov2_100",
+        "file":  "010_yougov2_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Our panel - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       868,
+                       508
+                   ],
+        "note":  "",
+        "label":  "yougov2_pg1",
+        "file":  "011_yougov2_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       868,
+                       508
+                   ],
+        "note":  "find:paid for surveys",
+        "label":  "yougov2_f1",
+        "file":  "012_yougov2_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Our panel - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  13,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       868,
+                       508
+                   ],
+        "note":  "",
+        "label":  "yougov2_f1_clean",
+        "file":  "013_yougov2_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       868,
+                       508
+                   ],
+        "note":  "find:length and complexity",
+        "label":  "yougov2_f2",
+        "file":  "014_yougov2_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Our panel - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  15,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       868,
+                       508
+                   ],
+        "note":  "",
+        "label":  "yougov2_f2_clean",
+        "file":  "015_yougov2_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Prolific | Participants | Prolific - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  16,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       868,
+                       508
+                   ],
+        "note":  "",
+        "label":  "prolific2_100",
+        "file":  "016_prolific2_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Prolific | Participants | Prolific - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       868,
+                       508
+                   ],
+        "note":  "",
+        "label":  "prolific2_pg1",
+        "file":  "017_prolific2_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Frequently asked questions by participants on Prolific | Prolific - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  18,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       868,
+                       508
+                   ],
+        "note":  "",
+        "label":  "prolfaq2_100",
+        "file":  "018_prolfaq2_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  19,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       868,
+                       508
+                   ],
+        "note":  "find:Who can participate in studies #1",
+        "label":  "prolfaq2_open",
+        "file":  "019_prolfaq2_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Frequently asked questions by participants on Prolific | Prolific - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  20,
+        "rects":  {
+                      "click":  {
+                                    "y":  373,
+                                    "x":  521
+                                }
+                  },
+        "cursor":  [
+                       521,
+                       373
+                   ],
+        "note":  "",
+        "label":  "prolfaq2_open_open",
+        "file":  "020_prolfaq2_open_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  21,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       521,
+                       373
+                   ],
+        "note":  "find:OECD",
+        "label":  "prolfaq2_f1",
+        "file":  "021_prolfaq2_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Frequently asked questions by participants on Prolific | Prolific - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  22,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       521,
+                       373
+                   ],
+        "note":  "",
+        "label":  "prolfaq2_f1_clean",
+        "file":  "022_prolfaq2_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Underpaying studies | Prolific Participants - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  23,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       521,
+                       373
+                   ],
+        "note":  "",
+        "label":  "prolpay_100",
+        "file":  "023_prolpay_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  24,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       521,
+                       373
+                   ],
+        "note":  "find:absolute minimum",
+        "label":  "prolpay_f1",
+        "file":  "024_prolpay_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Underpaying studies | Prolific Participants - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  25,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       521,
+                       373
+                   ],
+        "note":  "",
+        "label":  "prolpay_f1_clean",
+        "file":  "025_prolpay_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  26,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       521,
+                       373
+                   ],
+        "note":  "find:recommend",
+        "label":  "prolpay_f2",
+        "file":  "026_prolpay_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Underpaying studies | Prolific Participants - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  27,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       521,
+                       373
+                   ],
+        "note":  "",
+        "label":  "prolpay_f2_clean",
+        "file":  "027_prolpay_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "App availability and eligibility - Opinion Rewards Help - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  28,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       521,
+                       373
+                   ],
+        "note":  "",
+        "label":  "gor2_100",
+        "file":  "028_gor2_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  29,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       521,
+                       373
+                   ],
+        "note":  "find:In which countries is the app currently available #1",
+        "label":  "gor2_open",
+        "file":  "029_gor2_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "App availability and eligibility - Opinion Rewards Help - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  30,
+        "rects":  {
+                      "click":  {
+                                    "y":  446,
+                                    "x":  283
+                                }
+                  },
+        "cursor":  [
+                       283,
+                       446
+                   ],
+        "note":  "",
+        "label":  "gor2_open_open",
+        "file":  "030_gor2_open_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  31,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       283,
+                       446
+                   ],
+        "note":  "find:South Africa",
+        "label":  "gor2_f1",
+        "file":  "031_gor2_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "App availability and eligibility - Opinion Rewards Help - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  32,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       283,
+                       446
+                   ],
+        "note":  "",
+        "label":  "gor2_f1_clean",
+        "file":  "032_gor2_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  33,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       283,
+                       446
+                   ],
+        "note":  "find:over 18",
+        "label":  "gor2_f2",
+        "file":  "033_gor2_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "App availability and eligibility - Opinion Rewards Help - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  34,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       283,
+                       446
+                   ],
+        "note":  "",
+        "label":  "gor2_f2_clean",
+        "file":  "034_gor2_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Earn rewards - Opinion Rewards Help - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  35,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       283,
+                       446
+                   ],
+        "note":  "",
+        "label":  "gorpay2_100",
+        "file":  "035_gorpay2_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  36,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       283,
+                       446
+                   ],
+        "note":  "find:How much #1",
+        "label":  "gorpay2_open",
+        "file":  "036_gorpay2_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Earn rewards - Opinion Rewards Help - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  37,
+        "rects":  {
+                      "click":  {
+                                    "y":  374,
+                                    "x":  149
+                                }
+                  },
+        "cursor":  [
+                       149,
+                       374
+                   ],
+        "note":  "",
+        "label":  "gorpay2_open_open",
+        "file":  "037_gorpay2_open_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  38,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       149,
+                       374
+                   ],
+        "note":  "find:2.00",
+        "label":  "gorpay2_f1",
+        "file":  "038_gorpay2_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Earn rewards - Opinion Rewards Help - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  39,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       149,
+                       374
+                   ],
+        "note":  "",
+        "label":  "gorpay2_f1_clean",
+        "file":  "039_gorpay2_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  40,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       149,
+                       374
+                   ],
+        "note":  "find:PayPal",
+        "label":  "gorpay2_f2",
+        "file":  "040_gorpay2_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Earn rewards - Opinion Rewards Help - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  41,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       149,
+                       374
+                   ],
+        "note":  "",
+        "label":  "gorpay2_f2_clean",
+        "file":  "041_gorpay2_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Get Paid to Take Surveys \u0026 Make Money Online - Survey Junkie - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  42,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1049,
+                       622
+                   ],
+        "note":  "",
+        "label":  "sj2_100",
+        "file":  "042_sj2_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Get Paid to Take Surveys \u0026 Make Money Online - Survey Junkie - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  43,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1049,
+                       622
+                   ],
+        "note":  "",
+        "label":  "sj2_pg1",
+        "file":  "043_sj2_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  44,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1049,
+                       622
+                   ],
+        "note":  "find:Who can participate #1",
+        "label":  "sj2_open1",
+        "file":  "044_sj2_open1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Get Paid to Take Surveys \u0026 Make Money Online - Survey Junkie - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  45,
+        "rects":  {
+                      "click":  {
+                                    "y":  373,
+                                    "x":  162
+                                }
+                  },
+        "cursor":  [
+                       162,
+                       373
+                   ],
+        "note":  "",
+        "label":  "sj2_open1_open",
+        "file":  "045_sj2_open1_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  46,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       162,
+                       373
+                   ],
+        "note":  "find:at least 18",
+        "label":  "sj2_f1",
+        "file":  "046_sj2_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Get Paid to Take Surveys \u0026 Make Money Online - Survey Junkie - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  47,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       162,
+                       373
+                   ],
+        "note":  "",
+        "label":  "sj2_f1_clean",
+        "file":  "047_sj2_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  48,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       162,
+                       373
+                   ],
+        "note":  "find:available rewards #1",
+        "label":  "sj2_open2",
+        "file":  "048_sj2_open2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Get Paid to Take Surveys \u0026 Make Money Online - Survey Junkie - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  49,
+        "rects":  {
+                      "click":  {
+                                    "y":  374,
+                                    "x":  269
+                                }
+                  },
+        "cursor":  [
+                       269,
+                       374
+                   ],
+        "note":  "",
+        "label":  "sj2_open2_open",
+        "file":  "049_sj2_open2_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  50,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       269,
+                       374
+                   ],
+        "note":  "find:500 points",
+        "label":  "sj2_f2",
+        "file":  "050_sj2_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Get Paid to Take Surveys \u0026 Make Money Online - Survey Junkie - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  51,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       269,
+                       374
+                   ],
+        "note":  "",
+        "label":  "sj2_f2_clean",
+        "file":  "051_sj2_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  52,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       269,
+                       374
+                   ],
+        "note":  "find:20 million",
+        "label":  "sj2_f3",
+        "file":  "052_sj2_f3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Get Paid to Take Surveys \u0026 Make Money Online - Survey Junkie - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  53,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       269,
+                       374
+                   ],
+        "note":  "",
+        "label":  "sj2_f3_clean",
+        "file":  "053_sj2_f3_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Earn Free Cash Online | Make Extra Money With ySense - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  54,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       269,
+                       374
+                   ],
+        "note":  "",
+        "label":  "ysense2_100",
+        "file":  "054_ysense2_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  55,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       269,
+                       374
+                   ],
+        "note":  "find:PayPal",
+        "label":  "ysense2_f1",
+        "file":  "055_ysense2_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Earn Free Cash Online | Make Extra Money With ySense - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  56,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       269,
+                       374
+                   ],
+        "note":  "",
+        "label":  "ysense2_f1_clean",
+        "file":  "056_ysense2_f1_clean.png"
+    }
+]
