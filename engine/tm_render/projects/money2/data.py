@@ -19,7 +19,7 @@ def TO_GP(name, at): return [CL("tx", at), OP("gp", at), SHOT(name, at)]
 def TO_TX(page, at): return [CL("gp", at), OP("tx", at), S("tx", page, at)]
 def C(k, n, at): return S(k, str(n), at, snd=P)                  # reveal card n on app slide k
 HK = [{"y": 110, "h": '<span class="anton wh" style="font-size:120px">9 SURVEY APPS</span>', "t": 0},
-      {"y": 240, "h": '<span class="anton yel" style="font-size:230px">THAT PAY</span>', "t": 0.25},
+      {"y": 240, "h": '<span class="anton yel" style="font-size:210px">THAT PAY</span>', "t": 0.25},
       {"y": 510, "h": '<span class="serif" style="font-size:66px">real companies · real money</span>', "w": "nine", "si": 0, "k": 0, "o": 0.0},
       {"y": 630, "h": '<span class="anton wh" style="font-size:86px">STAY FOR </span><span class="anton yel" style="font-size:86px">APP #7</span>', "w": "stay", "si": 1, "o": -0.05}]
 seg("hook", [

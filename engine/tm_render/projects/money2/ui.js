@@ -26,8 +26,8 @@ const APPS = [
  ["a4", "<span class='y'>FREECASH</span>", [[GL, "Works in", "Nigeria is on its PayPal list"], [CARDI, "Pays with", "PayPal, gift cards, crypto"], [CASH, "Cash out", "PayPal from $5 · first cash out $25"]]],
  ["a5", "<span class='y'>YSENSE</span>", [[GL, "Works in", "Most countries, not all: check yours"], [CARDI, "Pays with", "PayPal, Payoneer, Skrill, gift cards"], ["\u{1F9E9}", "Earn from", "Surveys, offers, quick tasks"]]],
  ["a6", "<span class='y'>YOUGOV</span>", [[GL, "Works in", "UK, Americas, Europe, Middle East, India, Asia Pacific"], [GIFT, "Pays with", "Points → a reward you choose"], ["\u{1F4CA}", "Tip", "Longer survey = more points"]]],
- ["a7", "<span class='y'>PROLIFIC</span>", [[GL, "Works in", "Most OECD countries, 18+ (not Nigeria, Kenya, Ghana)"], ["\u{1F393}", "What", "Real research studies"], [CASH, "Pay", "At least £6 / $8 an hour"]]],
- ["a8", "GOOGLE <span class='y'>OPINION REWARDS</span>", [[GL, "Works in", "39 countries, 18+ (not Nigeria, Kenya, Ghana)"], [CARDI, "Pays with", "Google Play credit or PayPal"], [CASH, "Cash out", "PayPal at every $2"]]],
+ ["a7", "<span class='y'>PROLIFIC</span>", [[GL, "Works in", "Most OECD countries \u00b7 18+ \u00b7 not Nigeria, Kenya, Ghana"], ["\u{1F393}", "What", "Real research studies"], [CASH, "Pay", "At least £6 / $8 an hour"]]],
+ ["a8", "GOOGLE <span class='y'>OPINION REWARDS</span>", [[GL, "Works in", "39 countries \u00b7 18+ \u00b7 not Nigeria, Kenya, Ghana"], [CARDI, "Pays with", "Google Play credit or PayPal"], [CASH, "Cash out", "PayPal at every $2"]]],
  ["a9", "SURVEY <span class='y'>JUNKIE</span>", [[GL, "Works in", "US, Canada, Australia, UK · 18+"], [CARDI, "Pays with", "PayPal, bank, gift cards"], [CASH, "Cash out", "From $5 (500 points)"]]]];
 const RECAP = [["\u{1F30D}", "Toluna"], ["\u{1F4F1}", "AttaPoll"], ["\u{1F5F3}️", "Poll Pay"], ["\u{1FA99}", "Freecash"], ["\u{1F9E9}", "ySense"], ["\u{1F4CA}", "YouGov"], ["\u{1F393}", "Prolific"], ["\u{1F50E}", "Google"], ["\u{1F4B5}", "Survey Junkie"]];
 function txWin() {
@@ -68,7 +68,7 @@ const SET0 = { tx: "a1", rc: "0", ru: "0", pk: "0", a1: "0", a2: "0", a3: "0", a
 // screen prefix -> heading over the real page
 const GPH = { toluna: [1, "TOLUNA"], tolpdf: [1, "TOLUNA <span class='y'>COUNTRIES</span>"], atta: [2, "ATTAPOLL"], pollpay: [3, "POLL PAY"],
   freecash: [4, "FREECASH"], fclim: [4, "FREECASH <span class='y'>CASH OUT</span>"], fcpp: [4, "FREECASH <span class='y'>PAYPAL LIST</span>"], ysense: [5, "YSENSE"],
-  yougov: [6, "YOUGOV"], prolific: [7, "PROLIFIC"], prolfaq: [7, "PROLIFIC <span class='y'>WHO CAN JOIN</span>"], gor: [8, "GOOGLE <span class='y'>OPINION REWARDS</span>"],
+  yougov: [6, "YOUGOV"], prolific: [7, "PROLIFIC"], prolfaq: [7, "PROLIFIC <span class='y'>WHO CAN JOIN</span>"], prolpay: [7, "PROLIFIC <span class='y'>MINIMUM PAY</span>"], gor: [8, "GOOGLE <span class='y'>OPINION REWARDS</span>"],
   gorpay: [8, "GOOGLE <span class='y'>PAYMENTS</span>"], sj: [9, "SURVEY <span class='y'>JUNKIE</span>"] };
 const SETF = {
  tx: v => TXP.forEach(k => VIS("tp_" + k, k === v)),
@@ -84,7 +84,7 @@ function CUSTOM(t) {
    $("gp_frame").style.transformOrigin = "100% 50%";
    // real page: shrunk to the right during the hook; otherwise a slow push-in from the moment it appears
    const e = evAt("gpx", t), age = e ? t - e.t : 0, z = 1 + 0.05 * clamp(age / 6);
-   $("gp_frame").style.transform = q > 0 ? `translate(${110 * q}px,${70 * q}px) scale(${1 - 0.38 * q})` : "none";
+   $("gp_frame").style.transform = q > 0 ? `translate(${130 * q}px,${130 * q}px) scale(${1 - 0.45 * q})` : "none";
    $("gp_img").style.transformOrigin = "50% 30%"; $("gp_img").style.transform = q > 0 ? "none" : `scale(${z})`;
    document.querySelector(".gpk").style.opacity = 1 - q;
    const src = `gp/${e ? e.v : "sj_100"}.jpg`; if (src !== lastImg) { $("gp_img").src = src; lastImg = src; } }
