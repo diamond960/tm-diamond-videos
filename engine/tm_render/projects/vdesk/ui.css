@@ -39,3 +39,6 @@
 #tp_end .row{padding:10px 20px;gap:20px;border-radius:22px}#tp_end .ric{width:74px;height:74px;border-radius:18px}#tp_end .ric .emo{font-size:44px}
 #tp_end .row b{font-size:38px}#tp_end .row i{font-size:28px}#tp_end .kcs .kc{min-width:48px;height:46px;font-size:22px;padding:0 10px}#tp_end .kcs svg{width:26px;height:26px}#tp_end .kcs .kp{font-size:24px}
 #tp_end .big{font-size:110px}
+#tp_end{padding-top:30px}#tp_end .kick{font-size:32px;padding:6px 18px}#tp_end .big{font-size:92px;margin-top:10px}#tp_end .rows{gap:9px!important;margin-top:14px!important}
+#tp_end .row{padding:7px 18px}#tp_end .ric{width:62px;height:62px}#tp_end .ric .emo{font-size:38px}#tp_end .row b{font-size:34px}#tp_end .row i{font-size:26px;margin-top:2px}
+#tp_end .kcs{margin-top:4px}#tp_end .kcs .kc{height:40px;min-width:42px;font-size:20px}
