@@ -1,0 +1,326 @@
+﻿ControlType.Pane | Intel vs AMD: Which CPUs Are Better in 2026? | Tom's Hardware - High memory usage - 1.7 GB - Microsoft Edge | 0,0,1280,672
+ControlType.Button | Minimize | 1142,0,46,40
+ControlType.Button | Restore | 1188,0,46,40
+ControlType.Button | Close | 1234,0,46,40
+ControlType.ToolBar | App bar | 0,40,1280,40
+ControlType.Button | Back | 0,44,36,32
+ControlType.Button | Refresh | 40,44,32,32
+ControlType.Button | View site information | 80,48,24,24
+ControlType.Edit | Address and search bar | 104,48,905,24
+ControlType.Button | Enter Reading mode (F9) | 1013,48,24,24
+ControlType.Button | Add this page to favorites (Ctrl+D) | 1041,48,24,24
+ControlType.Button | Favorites | 1073,44,32,32
+ControlType.Button | Profile 1 Profile, Please sign in | 1109,44,32,32
+ControlType.Button | Settings and more (Alt+F) | 1145,44,36,32
+ControlType.Button | Chat | 1181,44,71,32
+ControlType.Button | Copilot menu | 1252,44,24,32
+ControlType.Text | For quick access, place your favorites here on the favorites bar. | 197,66,386,28
+ControlType.Hyperlink | Manage favorites now | 587,66,122,28
+ControlType.Document | Intel vs AMD: Which CPUs Are Better in 2026? | Tom's Hardware | 4,80,1272,588
+ControlType.Hyperlink | Skip to main content | -995,-17138,1,1
+ControlType.Text | BECOME A MEMBER FOR FREE | 54,180,259,52
+ControlType.Text | Join for quick access. Enter your email below and we'll send confirmation plus sign you up to our newsletter. | 54,240,307,59
+ControlType.Edit | your@example.com | 54,318,310,47
+ControlType.CheckBox | Contact me with news and offers from tomshardware and other Future brands. | 54,388,13,17
+ControlType.Text | Contact me with news and offers from tomshardware and other Future brands. | 75,378,226,35
+ControlType.Button | SIGN UP | 54,428,310,50
+ControlType.Text | By submitting your information you agree to the  | 55,507,273,17
+ControlType.Hyperlink | Terms & Conditions | 67,507,296,32
+ControlType.Text |  and  | 139,522,29,17
+ControlType.Hyperlink | Privacy Policy | 167,522,76,17
+ControlType.Text |  and are aged 16 or over. | 194,522,157,32
+ControlType.Text | Join Tom’s Hardware today | 179,97,223,22
+ControlType.Hyperlink | EXPLORE | 955,89,105,38
+ControlType.Text | Choose how you want to join Tom’s Hardware | 49,184,471,27
+ControlType.Text | MEMBER | 66,254,80,22
+ControlType.Text | Get started with free access to reviews, badges and discussions. | 66,289,334,39
+ControlType.Hyperlink | BECOME A MEMBER | 66,486,340,38
+ControlType.Text | PREMIUM MEMBER | 455,254,174,22
+ControlType.Text | Unlock exclusive tools and insights for enthusiasts who want more. | 455,291,437,19
+ControlType.Text | Bench Database | 480,415,111,19
+ControlType.Text | Exclusive Features | 680,415,63,37
+ControlType.Text | Roadmaps | 851,415,72,19
+ControlType.Text | Deep Analysis | 1016,415,95,19
+ControlType.Hyperlink | BECOME A PREMIUM MEMBER | 455,488,729,36
+ControlType.Group | Main Navigation | 4,-17138,1257,104
+ControlType.Group | Site header | 4,-17138,1257,60
+ControlType.Group | Main navigation | 147,-17138,971,60
+ControlType.Hyperlink | Tom's Hardware | 147,-17119,501,22
+ControlType.Button | US Edition flag of US | 664,-17129,83,42
+ControlType.Image | flag of US | 718,-17116,21,16
+ControlType.Hyperlink | Visit us on facebook | 762,-17120,25,24
+ControlType.Hyperlink | Visit us on twitter | 794,-17120,25,24
+ControlType.Hyperlink | Visit us on instagram | 826,-17120,25,24
+ControlType.Hyperlink | Visit us on youtube | 858,-17120,25,24
+ControlType.Hyperlink | Visit us on flipboard | 890,-17120,25,24
+ControlType.Hyperlink | RSS | 922,-17120,25,24
+ControlType.Group | Really Simple Syndication | 922,-17118,25,19
+ControlType.Text | Sign in | 967,-17118,44,19
+ControlType.Button | Search | 1045,-17118,73,20
+ControlType.Hyperlink | Home | 147,-17078,41,44
+ControlType.ListItem | Best Picks | 187,-17078,90,44
+ControlType.Hyperlink | Best Picks | 187,-17078,90,44
+ControlType.ListItem | CPUs | 276,-17078,58,44
+ControlType.Hyperlink | CPUs | 276,-17078,58,44
+ControlType.ListItem | GPUs | 333,-17078,58,44
+ControlType.Hyperlink | GPUs | 333,-17078,58,44
+ControlType.ListItem | PC Components | 390,-17078,133,44
+ControlType.Hyperlink | PC Components | 390,-17078,133,44
+ControlType.ListItem | News | 522,-17078,60,44
+ControlType.Hyperlink | News | 522,-17078,60,44
+ControlType.ListItem | Laptops | 581,-17078,77,44
+ControlType.Hyperlink | Laptops | 581,-17078,77,44
+ControlType.ListItem | Desktops | 657,-17078,85,44
+ControlType.Hyperlink | Desktops | 657,-17078,85,44
+ControlType.ListItem | Software & AI | 741,-17078,116,44
+ControlType.Hyperlink | Software & AI | 741,-17078,116,44
+ControlType.ListItem | Coupons | 856,-17078,83,44
+ControlType.Hyperlink | Coupons | 856,-17078,83,44
+ControlType.Hyperlink | Premium | 960,-17078,85,44
+ControlType.Hyperlink | Forums | 1044,-17078,74,44
+ControlType.Group | TRENDING | 171,-16784,923,40
+ControlType.Text | TRENDING | 185,-16774,72,19
+ControlType.ListItem | Go Ad-free | 285,-16784,101,34
+ControlType.Hyperlink | Go Ad-free | 292,-16781,87,33
+ControlType.ListItem | Gift Guides | 415,-16784,104,34
+ControlType.Hyperlink | Gift Guides | 422,-16781,90,33
+ControlType.ListItem | RTX Spark Deals | 548,-16784,138,34
+ControlType.Hyperlink | RTX Spark Deals | 555,-16781,124,33
+ControlType.ListItem | AI Data Centers | 715,-16784,134,34
+ControlType.Hyperlink | AI Data Centers | 722,-16781,120,33
+ControlType.ListItem | TH App | 878,-16784,78,34
+ControlType.Hyperlink | TH App | 885,-16781,64,33
+ControlType.ListItem | AMD Venice | 985,-16784,109,34
+ControlType.Hyperlink | AMD Venice | 992,-16781,95,33
+ControlType.ListItem | Nova Lake | 1123,-16784,100,34
+ControlType.Hyperlink | Nova Lake | 1130,-16781,86,33
+ControlType.ListItem | Vera Rubin | 1252,-16784,103,34
+ControlType.Hyperlink | Vera Rubin | 1259,-16781,89,33
+ControlType.ListItem | RAM Shortage | 1384,-16784,124,34
+ControlType.Hyperlink | RAM Shortage | 1391,-16781,110,33
+ControlType.ListItem | Tom's 30th Anniversary | 1537,-16784,188,34
+ControlType.Hyperlink | Tom's 30th Anniversary | 1544,-16781,174,33
+ControlType.ListItem | RAM Combo Deals | 1754,-16784,153,34
+ControlType.Hyperlink | RAM Combo Deals | 1761,-16781,139,33
+ControlType.Group | Breadcrumbs | 171,-16713,603,24
+ControlType.ListItem | PC Components | 171,-16713,144,24
+ControlType.Hyperlink | PC Components | 171,-16713,124,24
+ControlType.ListItem | CPUs | 318,-16713,40,24
+ControlType.Hyperlink | CPUs | 318,-16713,40,24
+ControlType.Text | Intel vs AMD: Which CPUs Are Better in 2026? | 171,-16669,603,68
+ControlType.Hyperlink | News | 171,-16589,53,28
+ControlType.Text | By  | 231,-16593,21,19
+ControlType.Hyperlink | View profile for Jake Roach | 251,-16593,71,19
+ControlType.Text | Contributions by  | 330,-16593,114,19
+ControlType.Hyperlink | View profile for Paul Alcorn | 443,-16593,75,20
+ControlType.Text | last updated  | 231,-16574,74,17
+ControlType.Text | November 21, 2026 | 304,-16574,111,17
+ControlType.Text | We put Intel vs AMD in a battle of processor prowess. | 171,-16551,479,27
+ControlType.Text | When you purchase through links on our site, we may earn an affiliate commission.  | 171,-16503,507,18
+ControlType.Hyperlink | Here’s how it works | 171,-16503,586,36
+ControlType.Text | . | 207,-16485,5,18
+ControlType.Button | navigate left | 172,137,23,48
+ControlType.Text | JUMP TO: | -2151,151,64,19
+ControlType.ListItem | Intel vs AMD: Which CPU is Best? | -2088,137,238,48
+ControlType.Hyperlink | Intel vs AMD: Which CPU is Best? | -2088,137,237,48
+ControlType.ListItem | AMD vs Intel CPU Pricing and Value | -1851,137,255,48
+ControlType.Hyperlink | AMD vs Intel CPU Pricing and Value | -1851,137,254,48
+ControlType.ListItem | Intel vs AMD CPU Gaming Performance | -1597,137,281,48
+ControlType.Hyperlink | Intel vs AMD CPU Gaming Performance | -1597,137,280,48
+ControlType.ListItem | AMD vs Intel Productivity and Content Creation Performance | -1317,137,421,48
+ControlType.Hyperlink | AMD vs Intel Productivity and Content Creation Performance | -1317,137,420,48
+ControlType.ListItem | Intel vs AMD Processor Specifications and Features | -897,137,357,48
+ControlType.Hyperlink | Intel vs AMD Processor Specifications and Features | -897,137,356,48
+ControlType.ListItem | AMD vs Intel CPU Power Consumption and Heat | -541,137,338,48
+ControlType.Hyperlink | AMD vs Intel CPU Power Consumption and Heat | -541,137,337,48
+ControlType.ListItem | Intel vs AMD CPU Overclocking | -204,137,226,48
+ControlType.Hyperlink | Intel vs AMD CPU Overclocking | -204,137,225,48
+ControlType.ListItem | Intel vs AMD CPU Drivers and Software | 21,137,279,48
+ControlType.Hyperlink | Intel vs AMD CPU Drivers and Software | 21,137,278,48
+ControlType.ListItem | AMD vs Intel Chipset and Socket Support | 299,137,301,48
+ControlType.Hyperlink | AMD vs Intel Chipset and Socket Support | 299,137,300,45
+ControlType.ListItem | AMD vs Intel CPU Security | 599,137,194,48
+ControlType.Hyperlink | AMD vs Intel CPU Security | 599,137,193,48
+ControlType.ListItem | FAQ: Frequently Asked Questions | 792,137,243,48
+ControlType.Hyperlink | FAQ: Frequently Asked Questions | 792,137,242,48
+ControlType.Button | navigate right | 750,137,23,48
+ControlType.Button | Share this article | 171,-16350,39,34
+ControlType.Hyperlink | Comment Count Link | 217,-16350,82,34
+ControlType.Hyperlink | Add us as a preferred source on Google | 568,-16350,95,34
+ControlType.Button | Newsletter | 670,-16350,104,34
+ControlType.Image | Intel vs AMD | 171,-16287,603,299
+ControlType.Hyperlink |  | 171,-16021,33,33
+ControlType.Text | (Image credit: Tom's Hardware) | 171,-15978,176,18
+ControlType.Text | YOU MAY LIKE | 422,-13534,100,20
+ControlType.ListItem | The Best CPU for Gaming in 2026 | 171,-13508,603,93
+ControlType.Hyperlink | Several CPUs on a table. The Best CPU for Gaming in 2026 | 171,-13500,603,76
+ControlType.Image | Several CPUs on a table. | 698,-13500,76,76
+ControlType.ListItem | CPU Benchmarks and Hierarchy 2026: CPU Rankings | 171,-13416,603,93
+ControlType.Hyperlink | CPUs laying out. CPU Benchmarks and Hierarchy 2026: CPU Rankings | 171,-13408,603,76
+ControlType.Image | CPUs laying out. | 698,-13408,76,76
+ControlType.ListItem | Best Budget CPUs of 2026, Benchmarked and Ranked | 171,-13324,603,93
+ControlType.Hyperlink | Best Budget CPUs Best Budget CPUs of 2026, Benchmarked and Ranked | 171,-13316,603,76
+ControlType.Image | Best Budget CPUs | 698,-13316,76,76
+ControlType.Text | Stay On the Cutting Edge: Get the Tom's Hardware Newsletter | 191,-12867,461,63
+ControlType.Text | Get Tom's Hardware's best news and in-depth reviews, straight to your inbox. | 191,-12790,528,47
+ControlType.Group | Stay On the Cutting Edge: Get the Tom's Hardware Newsletter | 191,-12727,563,45
+ControlType.Edit | Your Email Address | 191,-12727,356,45
+ControlType.Button | Submit Newsletter Form | 556,-12727,198,45
+ControlType.Text | By signing up, you agree to our  | 210,-12660,189,19
+ControlType.Hyperlink | Terms of services  | 398,-12660,108,19
+ControlType.Text | and acknowledge that you have read our  | 210,-12660,515,35
+ControlType.Hyperlink | Privacy Notice | 234,-12644,85,19
+ControlType.Text | . You also agree to receive marketing emails from us that may include promotions from our trusted partners and sponsors, which you can unsubscribe from at any time. | 210,-12644,523,53
+ControlType.Text | WHAT TO READ NEXT | 399,-12007,147,20
+ControlType.ListItem | AMD Ryzen 5 5500F review: Vermeer rides again for budget gaming PCs | 171,-11980,603,93
+ControlType.Hyperlink | AMD Ryzen 5 5500F AMD Ryzen 5 5500F review: Vermeer rides again for budget gaming PCs | 171,-11972,603,76
+ControlType.Image | AMD Ryzen 5 5500F | 698,-11972,76,76
+ControlType.ListItem | Intel reclaims overall CPU market share for the first time since 2025 | 171,-11888,603,93
+ControlType.Hyperlink | Mercury Research Intel reclaims overall CPU market share for the first time since 2025 | 171,-11880,603,76
+ControlType.Image | Mercury Research | 698,-11880,76,76
+ControlType.ListItem | AMD Zen 6 EPYC ‘Venice’ deep dive and benchmarking | 171,-11796,603,93
+ControlType.Hyperlink | AMD Zen 6 EPYC ‘Venice’ AMD Zen 6 EPYC ‘Venice’ deep dive and benchmarking | 171,-11788,603,76
+ControlType.Image | AMD Zen 6 EPYC ‘Venice’ | 698,-11788,76,76
+ControlType.Text | TOPICS | 171,2929,57,23
+ControlType.Hyperlink | Intel | 171,2969,54,37
+ControlType.Hyperlink | AMD | 234,2969,57,37
+ControlType.Hyperlink | Workstation | 300,2969,112,37
+ControlType.Hyperlink | zen 3 | 421,2969,60,37
+ControlType.Hyperlink | Intel Core | 491,2969,93,37
+ControlType.Hyperlink | x86 | 593,2969,48,37
+ControlType.Hyperlink | Hardware | 650,2969,94,37
+ControlType.Hyperlink | Ryzen | 171,3015,65,37
+ControlType.Hyperlink | Arrow Lake | 245,3015,105,37
+ControlType.Hyperlink | TSMC | 359,3015,63,37
+ControlType.Hyperlink | AMD Ryzen 7 9800X3D | 431,3015,190,37
+ControlType.Hyperlink | Intel 18A | 630,3015,86,37
+ControlType.Hyperlink | Zen 5 | 171,3061,62,37
+ControlType.Hyperlink | Snapdragon X | 242,3061,125,37
+ControlType.Hyperlink | Intel Arc | 376,3061,83,37
+ControlType.Hyperlink | AMD Ryzen 9000 | 468,3061,146,37
+ControlType.Hyperlink | AMD Ryzen 9 9950X3D | 171,3107,190,37
+ControlType.Hyperlink | Raptor Lake | 370,3107,110,37
+ControlType.Hyperlink | Nova Lake | 489,3107,98,37
+ControlType.Hyperlink | Intel Core Ultra | 596,3107,134,37
+ControlType.Hyperlink | Intel Foundry | 171,3153,120,37
+ControlType.Hyperlink |  SEE ALL COMMENTS (248) | 171,3229,224,45
+ControlType.Button |  SEE ALL COMMENTS (248) | 171,3229,224,45
+ControlType.Image | Jake Roach | 181,3315,71,71
+ControlType.Hyperlink | Jake Roach | 266,3321,109,25
+ControlType.Group |  Social Links Navigation  | 266,3352,69,27
+ControlType.Hyperlink | TWITTER | 266,3352,35,27
+ControlType.Hyperlink | LINKEDIN | 300,3352,35,27
+ControlType.Text | Senior Analyst, CPUs | 374,3323,155,23
+ControlType.Text | Jake Roach is the Senior CPU Analyst at Tom’s Hardware, writing reviews, news, and features about the latest consumer and workstation processors. | 176,3407,588,49
+ControlType.Text | With contributions from | 176,3480,187,23
+ControlType.ListItem | Paul Alcorn Editor-in-Chief | 176,3515,593,29
+ControlType.Hyperlink | Paul Alcorn  | 176,3518,89,23
+ControlType.Text | READ MORE | 183,3589,95,23
+ControlType.Hyperlink | AMD Ryzen 5 5500F review: Vermeer rides again for budget gaming PCs - CPUs | 171,3640,603,413
+ControlType.Image | AMD Ryzen 5 5500F | 171,3640,603,339
+ControlType.Text |   | 171,4418,5,23
+ControlType.Text |   | 171,4442,5,23
+ControlType.Hyperlink | Intel reclaims overall CPU market share for the first time since 2025 - CPUs | 171,4491,603,413
+ControlType.Image | Mercury Research | 171,4491,603,339
+ControlType.Text |   | 171,5269,5,23
+ControlType.Text |   | 171,5293,5,23
+ControlType.Hyperlink | Leaked 256-core Zen 6c EPYC CPU destroys Zen 5 in early single-threaded benchmarks hints at 24% IPC gain - CPUs | 171,5342,603,438
+ControlType.Image | A photograph of someone holding an AMD Venice processor without its mounted heatspreader. | 171,5342,603,340
+ControlType.Text |   | 171,6144,5,23
+ControlType.Text |   | 171,6168,5,23
+ControlType.Hyperlink | CPU Price Index 2026 - Gift Guides and Seasonal Sales | 171,6217,603,414
+ControlType.Image | Lowest CPU Pricing | 171,6217,603,340
+ControlType.Text |   | 171,6996,5,23
+ControlType.Text |   | 171,7020,5,23
+ControlType.Hyperlink | AMD targets Nvidia with first official benchmarks for EPYC 'Venice' CPUs - CPUs | 171,7069,603,413
+ControlType.Image | AMD Venice CPU.  | 171,7069,603,339
+ControlType.Text |   | 171,7847,5,23
+ControlType.Text |   | 171,7871,5,23
+ControlType.Hyperlink | Grab AMD's fastest mainstream gaming CPU for a record-low $399.99 right now - CPUs | 171,7920,603,437
+ControlType.Image | AMD Ryzen 7 9800X3D deal | 171,7920,603,339
+ControlType.Text |   | 171,8722,5,23
+ControlType.Text |   | 171,8746,5,23
+ControlType.Text | LATEST IN CPUS | 183,8812,125,23
+ControlType.Hyperlink | Leaked AMD Zen 6 'Olympic Ridge' overclocking features reveal per-chiplet control and individual core clock floors — potentially significant features for stability and higher overclocking limits - CPUs | 171,8863,603,462
+ControlType.Image | AMD Ryzen Processor | 171,8863,603,340
+ControlType.Text |   | 171,9689,5,23
+ControlType.Text |   | 171,9713,5,23
+ControlType.Hyperlink | AMD CTO says high RAM prices ‘will free up more memory for servers’ as desktop PC market declines - CPUs | 171,9762,603,438
+ControlType.Image | AMD&#039;s Mark Papermaster. | 171,9762,603,340
+ControlType.Text |   | 171,10565,5,23
+ControlType.Text |   | 171,10589,5,23
+ControlType.Hyperlink | Intel teases next-gen Nova Lake CPUs as Intel Core Ultra Series 4 - CPUs | 171,10638,603,413
+ControlType.Image | Intel Core Series 2 CPU | 171,10638,603,339
+ControlType.Text |   | 171,11416,5,23
+ControlType.Text |   | 171,11440,5,23
+ControlType.Hyperlink | AMD launches new Ryzen 8000 APUs for the AM5 socket - CPUs | 171,11489,603,413
+ControlType.Image | AMD Ryzen 7 8700G | 171,11489,603,339
+ControlType.Text |   | 171,12267,5,23
+ControlType.Text |   | 171,12291,5,23
+ControlType.Hyperlink | Intel upgrades bundled CPU coolers for 14th-Gen CPUs - CPUs | 171,12340,603,414
+ControlType.Image | Intel new bundled cooler. | 171,12340,603,340
+ControlType.Text |   | 171,13118,5,23
+ControlType.Text |   | 171,13142,5,23
+ControlType.Hyperlink | Intel's flagship Core i9-14900K drops to all-time low price of $359.99 - CPUs | 171,13191,603,414
+ControlType.Image | Intel Core i9-14900K. | 171,13191,603,340
+ControlType.Text |   | 171,13970,5,23
+ControlType.Text |   | 171,13994,5,23
+ControlType.Text | LATEST IN NEWS | 183,14060,130,23
+ControlType.Hyperlink | Windows 11 lockouts being caused by legacy optical disc driver, says Microsoft - Windows | 171,14111,603,437
+ControlType.Image | Microsoft Windows RE used in workaround | 171,14111,603,339
+ControlType.Text |   | 171,14913,5,23
+ControlType.Text |   | 171,14937,5,23
+ControlType.Hyperlink | GameStop’s 14,000-item eBay auction of gaming memorabilia reaches $100 million - Video Games | 171,14986,603,437
+ControlType.Image | A picture of the outside of a GameStop store. | 171,14986,603,339
+ControlType.Text |   | 171,15788,5,23
+ControlType.Text |   | 171,15812,5,23
+ControlType.Hyperlink | Nvidia made a secret agreement with the Chinese Communist Party, House Select claims - Policy | 171,15861,603,438
+ControlType.Image | Nvidia | 171,15861,603,340
+ControlType.Text |   | 171,16663,5,23
+ControlType.Text |   | 171,16687,5,23
+ControlType.Hyperlink | Canadian Mounties raid home of unwitting occupant hosting North Korean laptop farm - Cybersecurity | 171,16736,603,438
+ControlType.Image | Laptop farm operated by Christina Chapman for North Korea, photographed during a government raid of her home in October 2023 | 171,16736,603,340
+ControlType.Text |   | 171,17539,5,23
+ControlType.Text |   | 171,17563,5,23
+ControlType.Hyperlink | China tested kinetic space weapon that can fire missiles or projectiles at other satellites, report claims - Space | 171,17612,603,437
+ControlType.Image | A Long March 12 carrier rocket carrying internet satellite group blasts off from the Hainan Commercial Spacecraft Launch Site on October 10, 2026 in Wenchang, Hainan Province of China.  | 171,17612,603,339
+ControlType.Text |   | 171,18414,5,23
+ControlType.Text |   | 171,18438,5,23
+ControlType.Hyperlink | New open-source Linux Nvidia GPU driver unlocks hidden performance and features - GPUs | 171,18487,603,437
+ControlType.Image | asdf | 171,18487,603,339
+ControlType.Text |   | 171,19289,5,23
+ControlType.Text |   | 171,19313,5,23
+ControlType.Group | footer content | 4,19456,1257,388
+ControlType.Text | Tom's Hardware is part of Future US Inc, an international media group and leading digital publisher.  | 176,19484,654,20
+ControlType.Hyperlink | Visit our corporate site | 829,19484,161,20
+ControlType.Text | . | 989,19484,5,20
+ControlType.Hyperlink | Add as a preferred source on Google Add as a preferred source on Google | 176,19536,141,45
+ControlType.Image | Add as a preferred source on Google | 176,19536,141,45
+ControlType.Group | Footer Navigation | 176,19612,913,163
+ControlType.ListItem | Terms and conditions | 176,19629,229,33
+ControlType.Hyperlink | Terms and conditions | 176,19629,142,20
+ControlType.ListItem | Contact Future's experts | 404,19629,229,33
+ControlType.Hyperlink | Contact Future's experts | 404,19629,160,20
+ControlType.ListItem | Privacy policy | 632,19629,229,33
+ControlType.Hyperlink | Privacy policy | 632,19629,89,20
+ControlType.ListItem | Cookies policy | 860,19629,229,33
+ControlType.Hyperlink | Cookies policy | 860,19629,93,20
+ControlType.ListItem | Accessibility Statement | 176,19673,229,33
+ControlType.Hyperlink | Accessibility Statement | 176,19673,151,20
+ControlType.ListItem | Advertise with us | 404,19673,229,33
+ControlType.Hyperlink | Advertise with us | 404,19673,113,20
+ControlType.ListItem | About us | 632,19673,229,33
+ControlType.Hyperlink | About us | 632,19673,59,20
+ControlType.ListItem | Coupons | 860,19673,229,33
+ControlType.Hyperlink | Coupons | 860,19673,59,20
+ControlType.ListItem | Careers | 176,19717,229,41
+ControlType.Hyperlink | Careers | 176,19717,51,20
+ControlType.ListItem | Do not sell or share my personal information | 404,19717,229,41
+ControlType.Hyperlink | Do not sell or share my personal information | 404,19717,213,40
+ControlType.Text | © Future US, Inc. Full 7th Floor, 130 West 42nd Street, New York, NY 10036. | 176,19795,489,20
+ControlType.Document | data | 4,-17138,1257,36982
+ControlType.Tab | Tab bar | 2,0,1140,41
+ControlType.Button | Search tabs | 4,0,32,36
+ControlType.TabItem | Intel vs AMD: Which CPUs Are Better in 2026? | Tom's Hardware - High memory usage - 1.7 GB | 32,0,256,41
+ControlType.Button | Close tab | 256,12,16,16
+ControlType.Button | New Tab | 284,0,32,41

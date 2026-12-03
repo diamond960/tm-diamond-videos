@@ -1,0 +1,162 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "find:Which CPUs Are Better",
+        "label":  "toms3_title",
+        "file":  "001_toms3_title.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "",
+        "label":  "toms3_title_clean",
+        "file":  "002_toms3_title_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "find:through 2027",
+        "label":  "toms3_am5a",
+        "file":  "003_toms3_am5a.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "",
+        "label":  "toms3_am5a_clean",
+        "file":  "004_toms3_am5a_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "find:through 2027",
+        "label":  "toms3_am5",
+        "file":  "005_toms3_am5.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "",
+        "label":  "toms3_am5_clean",
+        "file":  "006_toms3_am5_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "find:earns our recommendation",
+        "label":  "toms3_rec",
+        "file":  "007_toms3_rec.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "",
+        "label":  "toms3_rec_clean",
+        "file":  "008_toms3_rec_clean.png"
+    }
+]
