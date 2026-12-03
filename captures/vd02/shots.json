@@ -1,0 +1,462 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  130,
+                   "w":  1440,
+                   "h":  753,
+                   "title":  "*Untitled - Notepad",
+                   "x":  130
+               },
+        "i":  1,
+        "rects":  {
+                      "tv":  {
+                                 "y":  1032,
+                                 "w":  44,
+                                 "h":  48,
+                                 "x":  985
+                             }
+                  },
+        "cursor":  [
+                       960,
+                       540
+                   ],
+        "note":  "",
+        "label":  "desk",
+        "file":  "001_desk.png"
+    },
+    {
+        "fg":  {
+                   "y":  130,
+                   "w":  1440,
+                   "h":  753,
+                   "title":  "*Untitled - Notepad",
+                   "x":  130
+               },
+        "i":  2,
+        "rects":  {
+                      "tv":  {
+                                 "y":  1032,
+                                 "w":  44,
+                                 "h":  48,
+                                 "x":  985
+                             }
+                  },
+        "cursor":  [
+                       1007,
+                       1056
+                   ],
+        "note":  "",
+        "label":  "tv_btn_hover",
+        "file":  "002_tv_btn_hover.png"
+    },
+    {
+        "fg":  {
+                   "y":  1032,
+                   "w":  1920,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1007,
+                       1056
+                   ],
+        "note":  "",
+        "label":  "tv_open",
+        "file":  "003_tv_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  1032,
+                   "w":  1920,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  4,
+        "rects":  {
+                      "nd":  {
+                                 "y":  886,
+                                 "w":  219,
+                                 "h":  121,
+                                 "x":  973
+                             }
+                  },
+        "cursor":  [
+                       1082,
+                       946
+                   ],
+        "note":  "",
+        "label":  "tv_hover_new",
+        "file":  "004_tv_hover_new.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1082,
+                       946
+                   ],
+        "note":  "",
+        "label":  "tv_two",
+        "file":  "005_tv_two.png"
+    },
+    {
+        "fg":  {
+                   "y":  130,
+                   "w":  1440,
+                   "h":  753,
+                   "title":  "*Untitled - Notepad",
+                   "x":  130
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       885,
+                       868
+                   ],
+        "note":  "",
+        "label":  "rename_click",
+        "file":  "006_rename_click.png"
+    },
+    {
+        "fg":  {
+                   "y":  130,
+                   "w":  1440,
+                   "h":  753,
+                   "title":  "*Untitled - Notepad",
+                   "x":  130
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       885,
+                       868
+                   ],
+        "note":  "",
+        "label":  "rename_typed",
+        "file":  "007_rename_typed.png"
+    },
+    {
+        "fg":  {
+                   "y":  130,
+                   "w":  1440,
+                   "h":  753,
+                   "title":  "*Untitled - Notepad",
+                   "x":  130
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       885,
+                       868
+                   ],
+        "note":  "",
+        "label":  "renamed",
+        "file":  "008_renamed.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  0,
+                   "h":  0,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "ctx_desktop",
+        "file":  "009_ctx_desktop.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  0,
+                   "h":  0,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  10,
+        "rects":  {
+                      "np":  {
+                                 "y":  300,
+                                 "w":  300,
+                                 "h":  250,
+                                 "x":  698
+                             }
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "notepad thumb x=848 run=1424",
+        "label":  "before_drag",
+        "file":  "010_before_drag.png"
+    },
+    {
+        "fg":  {
+                   "y":  130,
+                   "w":  1440,
+                   "h":  753,
+                   "title":  "*Untitled - Notepad",
+                   "x":  130
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       938,
+                       841
+                   ],
+        "note":  "",
+        "label":  "dragging",
+        "file":  "011_dragging.png"
+    },
+    {
+        "fg":  {
+                   "y":  130,
+                   "w":  1440,
+                   "h":  753,
+                   "title":  "*Untitled - Notepad",
+                   "x":  130
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "after_drag",
+        "file":  "012_after_drag.png"
+    },
+    {
+        "fg":  {
+                   "y":  130,
+                   "w":  1440,
+                   "h":  753,
+                   "title":  "*Untitled - Notepad",
+                   "x":  130
+               },
+        "i":  13,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "hover_school",
+        "file":  "013_hover_school.png"
+    },
+    {
+        "fg":  {
+                   "y":  130,
+                   "w":  1440,
+                   "h":  753,
+                   "title":  "*Untitled - Notepad",
+                   "x":  130
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "desk1_after",
+        "file":  "014_desk1_after.png"
+    },
+    {
+        "fg":  {
+                   "y":  130,
+                   "w":  1440,
+                   "h":  753,
+                   "title":  "*Untitled - Notepad",
+                   "x":  130
+               },
+        "i":  15,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "on_school",
+        "file":  "015_on_school.png"
+    },
+    {
+        "fg":  {
+                   "y":  130,
+                   "w":  1440,
+                   "h":  753,
+                   "title":  "*Untitled - Notepad",
+                   "x":  130
+               },
+        "i":  16,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "back_desk1",
+        "file":  "016_back_desk1.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "win_ctrl_d",
+        "file":  "017_win_ctrl_d.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Task View",
+                   "x":  0
+               },
+        "i":  18,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "tv_three",
+        "file":  "018_tv_three.png"
+    },
+    {
+        "fg":  {
+                   "y":  1032,
+                   "w":  1920,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  19,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "closed_empty",
+        "file":  "019_closed_empty.png"
+    },
+    {
+        "fg":  {
+                   "y":  1032,
+                   "w":  1920,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  20,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "on_school2",
+        "file":  "020_on_school2.png"
+    },
+    {
+        "fg":  {
+                   "y":  1032,
+                   "w":  1920,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  21,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "closed_school",
+        "file":  "021_closed_school.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Task View",
+                   "x":  0
+               },
+        "i":  22,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "tv_after_close",
+        "file":  "022_tv_after_close.png"
+    }
+]
