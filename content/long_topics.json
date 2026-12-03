@@ -114,9 +114,10 @@
    "topic": "Make Money With $0 Part 4: How to Make Money as a Student With $0",
    "evidence": "how to make money as a student (+online, in 2026, with ai); how to make money online in nigeria as a student",
    "monthly_searches": null,
-   "status": "approved",
+   "status": "proposed",
    "series": "Make Money With $0",
-   "approved_at": "2026-12-02"
+   "approved_at": "2026-12-02",
+   "notes": "2026-12-03: postponed - owner chose Atlas Capture as the next video (first step-by-step setup video)."
   },
   {
    "n": 15,
@@ -162,6 +163,31 @@
    "proposed_at": "2026-12-03",
    "series": "Make Money With $0 (owner 2026-12-03: apps like Atlas Capture that people make money from)",
    "length": "8-12 min"
+  },
+  {
+   "n": 20,
+   "status": "approved",
+   "approved_at": "2026-12-03",
+   "length": "8-12 min",
+   "topic": "Atlas Capture: Get Paid to Film Your Chores - Real or Fake? Full Setup, Step by Step",
+   "format": "TEACHER: hook -> what it is -> who can join -> what you need -> step-by-step setup and first task -> how pay works and how to withdraw -> red flags / real or fake -> mistakes that get accounts banned -> recap -> next video: micro1 step by step",
+   "evidence": "YouTube autocomplete: atlas capture app (review, real or fake, how to use, how to download in android); top videos 24K, 13K, 13K, 3.1K, 2.7K views (1-7 months old)",
+   "facts_checked": [
+    "Official site atlascapture.io: film everyday chores (folding laundry, dishes, watering plants, wiping counters, sweeping); the app calls out each step; reviewers check hands in view, movement and video quality",
+    "Needs: iPhone 11 or newer with an ultra-wide camera (NOT iPhone SE, 16e, 6-8, X, XR, XS); a headstrap ('from the app'); steady internet. iPhone only - no Android app (App Store: 'Only for iPhone', iOS 16.4+)",
+    "App Store: age rating 18+; 4.7 stars; 'see the payout before you start'; phone must be mounted on your head following each task's instructions; referral bonus $10 (v1.1.6 notes)",
+    "Pay is per approved hour; withdraw from $10; withdrawals unlock at 5 approved hours (official site). Steps: download, sign up and verify, get a headstrap, record, get paid for approved hours (vision-program page)",
+    "Rates are NOT published. Origin Data Partners (Nov 2026, citing The Globe and Mail): about $2.86-$2.94/hour reported for recorders in the Philippines and Nigeria; ID verification before first payout; wallet paid weekly on Mondays; 30 days to dispute a rejection; VPNs and location spoofing prohibited; sign-up open in 'most countries' but tasks/headstraps/payouts vary by country",
+    "Red flags (say them honestly): Trustpilot 1.9 from ~95 reviews (payment delays, low pay, mostly about labelling work); paused/banned accounts reported; privacy policy says video may include biometric data and may be kept for research (deletion on request); fake 'Atlas Capture APK' files for Android are not from Atlas - never install them"
+   ],
+   "sources": [
+    "https://www.atlascapture.io/",
+    "https://www.atlascapture.io/vision-program",
+    "https://apps.apple.com/us/app/atlas-capture-earn-money/id6755671397",
+    "https://origindatapartners.com/physical-ai/is-atlas-capture-legit",
+    "https://www.technologyreview.com/2026/04/01/1134863/humanoid-data-training-gig-economy-2026-breakthrough-technology/amp/"
+   ],
+   "screens": "Film on the capture PC: atlascapture.io (home, how it works, requirements, FAQ), vision-program page (iPhone list), the App Store page incl. its official app screenshots (scroll the screenshot carousel), Origin article red-flag section, Trustpilot summary. Owner phone recordings in content/owner_recordings/atlas/ if present."
   }
  ]
 }
