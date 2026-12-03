@@ -1,0 +1,640 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Support | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       194,
+                       612
+                   ],
+        "note":  "",
+        "label":  "support_100",
+        "file":  "001_support_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Support | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       194,
+                       612
+                   ],
+        "note":  "",
+        "label":  "support_pg1",
+        "file":  "002_support_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Support | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       194,
+                       612
+                   ],
+        "note":  "",
+        "label":  "support_pg2",
+        "file":  "003_support_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       194,
+                       612
+                   ],
+        "note":  "find:How do I get paid #1",
+        "label":  "support_q1",
+        "file":  "004_support_q1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Support | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  5,
+        "rects":  {
+                      "click":  {
+                                    "y":  404,
+                                    "x":  653
+                                }
+                  },
+        "cursor":  [
+                       653,
+                       404
+                   ],
+        "note":  "",
+        "label":  "support_q1_open",
+        "file":  "005_support_q1_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       653,
+                       404
+                   ],
+        "note":  "find:Where can I work #1",
+        "label":  "support_q2",
+        "file":  "006_support_q2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Support | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  7,
+        "rects":  {
+                      "click":  {
+                                    "y":  647,
+                                    "x":  660
+                                }
+                  },
+        "cursor":  [
+                       660,
+                       647
+                   ],
+        "note":  "",
+        "label":  "support_q2_open",
+        "file":  "007_support_q2_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       660,
+                       647
+                   ],
+        "note":  "find:What equipment do I need #1",
+        "label":  "support_q3",
+        "file":  "008_support_q3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Support | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  9,
+        "rects":  {
+                      "click":  {
+                                    "y":  382,
+                                    "x":  704
+                                }
+                  },
+        "cursor":  [
+                       704,
+                       382
+                   ],
+        "note":  "",
+        "label":  "support_q3_open",
+        "file":  "009_support_q3_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Is Atlas Capture legit and safe? | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  10,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       382
+                   ],
+        "note":  "",
+        "label":  "safety_100",
+        "file":  "010_safety_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Is Atlas Capture legit and safe? | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       382
+                   ],
+        "note":  "",
+        "label":  "safety_pg1",
+        "file":  "011_safety_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Is Atlas Capture legit and safe? | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       382
+                   ],
+        "note":  "",
+        "label":  "safety_pg2",
+        "file":  "012_safety_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  13,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       382
+                   ],
+        "note":  "find:varies by country",
+        "label":  "safety_f1",
+        "file":  "013_safety_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Is Atlas Capture legit and safe? | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       382
+                   ],
+        "note":  "",
+        "label":  "safety_f1_clean",
+        "file":  "014_safety_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  15,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       382
+                   ],
+        "note":  "find:consent",
+        "label":  "safety_f2",
+        "file":  "015_safety_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Is Atlas Capture legit and safe? | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  16,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       382
+                   ],
+        "note":  "",
+        "label":  "safety_f2_clean",
+        "file":  "016_safety_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Atlas Capture: Get paid to record at home. - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       382
+                   ],
+        "note":  "",
+        "label":  "faqh_100",
+        "file":  "017_faqh_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  18,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       382
+                   ],
+        "note":  "find:Where is Atlas available #1",
+        "label":  "faqh_q1",
+        "file":  "018_faqh_q1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Atlas Capture: Get paid to record at home. - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  19,
+        "rects":  {
+                      "click":  {
+                                    "y":  404,
+                                    "x":  711
+                                }
+                  },
+        "cursor":  [
+                       711,
+                       404
+                   ],
+        "note":  "",
+        "label":  "faqh_q1_open",
+        "file":  "019_faqh_q1_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  20,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       711,
+                       404
+                   ],
+        "note":  "find:How do I get paid #1",
+        "label":  "faqh_q2",
+        "file":  "020_faqh_q2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Atlas Capture: Get paid to record at home. - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  21,
+        "rects":  {
+                      "click":  {
+                                    "y":  419,
+                                    "x":  682
+                                }
+                  },
+        "cursor":  [
+                       682,
+                       419
+                   ],
+        "note":  "",
+        "label":  "faqh_q2_open",
+        "file":  "021_faqh_q2_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  22,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       682,
+                       419
+                   ],
+        "note":  "find:How much can I earn #1",
+        "label":  "faqh_q3",
+        "file":  "022_faqh_q3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Atlas Capture: Get paid to record at home. - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  23,
+        "rects":  {
+                      "click":  {
+                                    "y":  329,
+                                    "x":  701
+                                }
+                  },
+        "cursor":  [
+                       701,
+                       329
+                   ],
+        "note":  "",
+        "label":  "faqh_q3_open",
+        "file":  "023_faqh_q3_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Online contributor terms of use | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  24,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       701,
+                       329
+                   ],
+        "note":  "",
+        "label":  "terms_100",
+        "file":  "024_terms_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Online contributor terms of use | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  25,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       701,
+                       329
+                   ],
+        "note":  "",
+        "label":  "terms_pg1",
+        "file":  "025_terms_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  26,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       701,
+                       329
+                   ],
+        "note":  "find:VPN",
+        "label":  "terms_f1",
+        "file":  "026_terms_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Online contributor terms of use | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  27,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       701,
+                       329
+                   ],
+        "note":  "",
+        "label":  "terms_f1_clean",
+        "file":  "027_terms_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  28,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       701,
+                       329
+                   ],
+        "note":  "find:18",
+        "label":  "terms_f2",
+        "file":  "028_terms_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Online contributor terms of use | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  29,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       701,
+                       329
+                   ],
+        "note":  "",
+        "label":  "terms_f2_clean",
+        "file":  "029_terms_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  30,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       701,
+                       329
+                   ],
+        "note":  "find:one account",
+        "label":  "terms_f3",
+        "file":  "030_terms_f3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Online contributor terms of use | Atlas Capture - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  31,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       701,
+                       329
+                   ],
+        "note":  "",
+        "label":  "terms_f3_clean",
+        "file":  "031_terms_f3_clean.png"
+    }
+]
