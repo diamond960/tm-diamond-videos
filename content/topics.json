@@ -1481,6 +1481,15 @@
    "youtube": "https://youtu.be/Tjv02DoTstA",
    "publish_at": "2026-12-30T17:00:00Z",
    "date": "2026-12-30"
+  },
+  {
+   "topic": "How to create multiple virtual desktops in Windows 11 (Task View, new desktop, rename, Move to, switch, close)",
+   "category": "A",
+   "source": "projects/vdesk",
+   "platform": "youtube short",
+   "youtube": "https://youtu.be/-Wziof3YFKQ",
+   "publish_at": "2026-12-31T17:00:00Z",
+   "date": "2026-12-31"
   }
  ]
 }
