@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(fonts/Anton.ttf)}@font-face{font-family:Mont;src:url(fonts/Montserrat.ttf);font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1280px;height:720px;overflow:hidden;background:#07090f;position:relative;font-family:Mont}
+#glow{position:absolute;left:640px;top:40px;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(255,200,0,.55) 0%,rgba(255,140,0,.22) 40%,rgba(0,0,0,0) 70%)}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:64px 64px}
+#pres{position:absolute;right:-30px;bottom:0;height:700px;filter:drop-shadow(0 0 30px rgba(0,0,0,.6))}
+.pill{position:absolute;font:900 34px Mont;letter-spacing:1px;padding:8px 22px;border-radius:12px;color:#fff}
+#p1{left:46px;top:36px;background:#e11d2e}
+#t1{position:absolute;left:40px;top:96px;font:400 140px/1 Anton;color:#fff;letter-spacing:2px;text-shadow:0 8px 0 #000,0 0 40px rgba(0,0,0,.8);-webkit-text-stroke:3px #000}
+#t2{position:absolute;left:36px;top:250px;font:400 270px/1 Anton;color:#FFD60A;letter-spacing:4px;text-shadow:0 10px 0 #000,0 0 60px rgba(255,214,10,.45);-webkit-text-stroke:5px #000}
+#p2{left:46px;top:574px;background:#16a34a;font-size:36px}
+#p3{left:46px;top:640px;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.35);font-size:26px;font-weight:800}
+#ring{position:absolute;left:898px;top:452px;width:170px;height:200px;border:9px solid #ff2d2d;border-radius:50%;transform:rotate(-14deg);box-shadow:0 0 20px rgba(255,45,45,.6)}
+svg{position:absolute;left:560px;top:430px}
+.nt{position:absolute;white-space:nowrap;display:flex;align-items:center;gap:12px;padding:12px 20px 12px 12px;border-radius:18px;background:#fff;box-shadow:0 12px 30px rgba(0,0,0,.6);font:900 30px Mont;color:#111;transform:rotate(-4deg)}
+.nt i{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font:900 30px Mont;color:#fff;font-style:normal}
+.nt b{color:#16a34a}
+#n1{left:905px;top:24px}#n1 i{background:#16a34a}
+#n2{left:930px;top:112px;transform:rotate(3deg)}#n2 i{background:#2563eb}
+</style></head><body>
+<div id="grid"></div><div id="glow"></div>
+<img id="pres" src="pres.png">
+<div class="pill" id="p1">PART 3</div>
+<div id="t1">9 SURVEY APPS</div>
+<div id="t2">THAT PAY</div>
+<div class="pill" id="p2">LEGIT &bull; REAL MONEY &bull; 2026</div>
+<div class="pill" id="p3">WHICH ONES WORK IN YOUR COUNTRY?</div>
+<div id="ring"></div>
+<svg width="330" height="170" viewBox="0 0 330 170"><path d="M10 40 C 120 10, 220 30, 300 120" stroke="#ff2d2d" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M262 118 L312 138 L300 82" stroke="#ff2d2d" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<div class="nt" id="n1"><i>$</i><span>Paid <b>+$5.00</b></span></div>
+<div class="nt" id="n2"><i>&#10003;</i><span>Survey done <b>+$2</b></span></div>
+</body></html>
