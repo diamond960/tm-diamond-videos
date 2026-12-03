@@ -1,6 +1,6 @@
 {
  "about": "TM Diamond topic database. Check before choosing any topic (no repeats by meaning); append every new video. Categories: A Windows/PC, B Mac, C iPhone/Android/apps, D AI, E CMD/PowerShell/coding/dev, F laptops/gaming/hardware, X retired (bypass/unlock/activation - never make again).",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "topics": [
   {
    "topic": "I Connected 9 Apps to Claude and Built an AI Video Studio",
@@ -1443,7 +1443,26 @@
    "category": "D",
    "source": "youtube_long",
    "url": "https://youtu.be/gYWcnttoCJ8",
+   "date": "2026-12-04",
+   "status": "cancelled (private), replaced by Make Money With $0 series"
+  },
+  {
+   "topic": "Make Money With $0 Part 1: How to Make Money With No Money ($0 + Your Phone)",
+   "category": "D",
+   "source": "long/06",
+   "platform": "youtube long",
+   "youtube": "https://youtu.be/WTQKmS9HFKw",
+   "publish_at": "2026-12-04T16:00:00Z",
    "date": "2026-12-04"
+  },
+  {
+   "topic": "Make Money With $0 Part 2: How to Make Money With AI (5 ways)",
+   "category": "D",
+   "source": "long/07",
+   "platform": "youtube long",
+   "youtube": "https://youtu.be/x_8hNzPPquM",
+   "publish_at": "2026-12-08T16:00:00Z",
+   "date": "2026-12-08"
   }
  ]
 }
