@@ -11,7 +11,7 @@ const MAXZ = 1.25;
 const pageShow = p => [p];
 const E = (c) => `<span class="emo">${c}</span>`;
 const WLOGO = `<svg width="46" height="46" viewBox="0 0 24 24"><path fill="#fff" d="M2 2h9.5v9.5H2zM12.5 2H22v9.5h-9.5zM2 12.5h9.5V22H2zM12.5 12.5H22V22h-9.5z"/></svg>`;
-const KC = k => k === "WIN" ? `<span class="kc win">${WLOGO}</span>` : `<span class="kc">${k}</span>`;
+const KC = k => k === "WIN" ? `<span class="kc kwin">${WLOGO}</span>` : `<span class="kc">${k}</span>`;
 const KEYROW = ks => ks.map(KC).join(`<span class="kp">+</span>`);
 const ROW = (id, ic, a, b) => `<div class="row" id="${id}"><div class="ric">${E(ic)}</div><div><b>${a}</b>${b}</div></div>`;
 const KS = ks => `<div class="kcs">${KEYROW(ks)}</div>`;

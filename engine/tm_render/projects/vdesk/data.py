@@ -34,12 +34,12 @@ seg("f3", [
  ("t", "Step three: give it a name.", [SHOT("rn_click", B(-0.3))], 0.2),
  ("x", "Click the desktop's name, type something like School, and press Enter.", [
    SHOT("rn_click", W("click", -0.2)), SHOT("rn_typed", W("type", -0.1)), SHOT("rn_done", W("enter", -0.1), snd=P)], 0.2),
- ("x", "Right-click it, and you can even pick a different background for each desktop.", [SHOT("ctx", W("right", -0.2))], 0.3),
+ ("x", "Right-click it, and you can even pick a different background for each desktop.", [SHOT("ctx", W("rightclick", -0.2))], 0.3),
 ], n=3, b1="STEP 3", name="Name it")
 seg("f4", [
  ("t", "Step four: move an app to your new desktop.", [SHOT("tv_desk1", B(-0.3))], 0.2),
  ("x", "In Task View, right-click the window, choose Move to, and pick the desktop you want.", [
-   SHOT("tv_desk1", W("in", -0.2)), SHOT("ctx_moveto", W("right", -0.2)), SHOT("after_move", W("want", -0.1), snd=P)], 0.2),
+   SHOT("tv_desk1", W("in", -0.2)), SHOT("ctx_moveto", W("rightclick", -0.2)), SHOT("after_move", W("want", -0.1), snd=P)], 0.2),
  ("x", "Now Notepad lives on School, and your first desktop is clean.", [SHOT("desk1_without", W("first", -0.3))], 0.3),
 ], n=4, b1="STEP 4", name="Move an app")
 seg("f5", [
