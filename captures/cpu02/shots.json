@@ -1,0 +1,282 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:9800X3D",
+        "label":  "amdt_f1",
+        "file":  "001_amdt_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "AMD Ryzen™ Processors for Desktops - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "amdt_f1_clean",
+        "file":  "002_amdt_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:9600X",
+        "label":  "amdt_f2",
+        "file":  "003_amdt_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "AMD Ryzen™ Processors for Desktops - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "amdt_f2_clean",
+        "file":  "004_amdt_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:9700X",
+        "label":  "amdt_f3",
+        "file":  "005_amdt_f3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "AMD Ryzen™ Processors for Desktops - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "amdt_f3_clean",
+        "file":  "006_amdt_f3_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "",
+        "label":  "toms2_top",
+        "file":  "007_toms2_top.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "find:X3D chips dominate",
+        "label":  "toms2_f1",
+        "file":  "008_toms2_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "",
+        "label":  "toms2_f1_clean",
+        "file":  "009_toms2_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  10,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "find:slightly ahead on value",
+        "label":  "toms2_f2",
+        "file":  "010_toms2_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "",
+        "label":  "toms2_f2_clean",
+        "file":  "011_toms2_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "find:through 2027",
+        "label":  "toms2_f3",
+        "file":  "012_toms2_f3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  13,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "",
+        "label":  "toms2_f3_clean",
+        "file":  "013_toms2_f3_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "",
+        "label":  "toms2_f3_after",
+        "file":  "014_toms2_f3_after.png"
+    }
+]
