@@ -1,0 +1,48 @@
+{
+ "money": {
+  "title": "Make Money Online With $0 (Step by Step)",
+  "description": "Real ways to make money online with $0, step by step: no money, no experience, just your phone. Watch in order, Part 1 first.",
+  "playlist_id": null,
+  "status": "waiting: owner creates the empty playlist in YouTube Studio (Windsor has no create-playlist action), then Claude adds the videos with add_video_to_playlist",
+  "videos": [
+   [
+    "WTQKmS9HFKw",
+    "Part 1: Make Money With No Money"
+   ],
+   [
+    "x_8hNzPPquM",
+    "Part 2: Make Money With AI"
+   ],
+   [
+    "jG5BIzQl6ZY",
+    "Part 3: 9 Legit Survey Apps"
+   ],
+   [
+    "Tjv02DoTstA",
+    "Short: 5 Survey Apps That Pay"
+   ],
+   [
+    "0Fyh-mXw45w",
+    "Build a Faceless YouTube & TikTok Channel"
+   ],
+   [
+    "h-F7QwMsHyQ",
+    "Short: Faceless Channel"
+   ],
+   [
+    "9Rvwobn6oqg",
+    "Short: AI UGC Videos for Ads"
+   ],
+   [
+    "XTkg8FuyscU",
+    "ChatGPT: 5 Strategies to Earn Online (2023)"
+   ]
+  ],
+  "excluded": [
+   [
+    "gYWcnttoCJ8",
+    "private - cancelled AI-money video"
+   ]
+  ]
+ }
+}
