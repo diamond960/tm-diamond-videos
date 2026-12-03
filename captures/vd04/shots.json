@@ -1,0 +1,267 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Task View",
+                   "x":  0
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       885,
+                       868
+                   ],
+        "note":  "",
+        "label":  "school_made",
+        "file":  "001_school_made.png"
+    },
+    {
+        "fg":  {
+                   "y":  170,
+                   "w":  700,
+                   "h":  520,
+                   "title":  "*Untitled - Notepad",
+                   "x":  1080
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       710,
+                       946
+                   ],
+        "note":  "",
+        "label":  "desk1",
+        "file":  "002_desk1.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Task View",
+                   "x":  0
+               },
+        "i":  3,
+        "rects":  {
+                      "np":  {
+                                 "y":  300,
+                                 "w":  300,
+                                 "h":  250,
+                                 "x":  537
+                             }
+                  },
+        "cursor":  [
+                       710,
+                       946
+                   ],
+        "note":  "notepad thumb x=687 run=386",
+        "label":  "tv_desk1",
+        "file":  "003_tv_desk1.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Task View",
+                   "x":  0
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       687,
+                       420
+                   ],
+        "note":  "",
+        "label":  "np_hover",
+        "file":  "004_np_hover.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Task View",
+                   "x":  0
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       905,
+                       841
+                   ],
+        "note":  "",
+        "label":  "dragging",
+        "file":  "005_dragging.png"
+    },
+    {
+        "fg":  {
+                   "y":  170,
+                   "w":  700,
+                   "h":  520,
+                   "title":  "*Untitled - Notepad",
+                   "x":  1080
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "after_drag",
+        "file":  "006_after_drag.png"
+    },
+    {
+        "fg":  {
+                   "y":  170,
+                   "w":  700,
+                   "h":  520,
+                   "title":  "*Untitled - Notepad",
+                   "x":  1080
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "hover_school",
+        "file":  "007_hover_school.png"
+    },
+    {
+        "fg":  {
+                   "y":  170,
+                   "w":  700,
+                   "h":  520,
+                   "title":  "*Untitled - Notepad",
+                   "x":  1080
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "desk1_without_np",
+        "file":  "008_desk1_without_np.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "on_school",
+        "file":  "009_on_school.png"
+    },
+    {
+        "fg":  {
+                   "y":  170,
+                   "w":  700,
+                   "h":  520,
+                   "title":  "*Untitled - Notepad",
+                   "x":  1080
+               },
+        "i":  10,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "back_desk1",
+        "file":  "010_back_desk1.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Task View",
+                   "x":  0
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "tv_on_school",
+        "file":  "011_tv_on_school.png"
+    },
+    {
+        "fg":  {
+                   "y":  1032,
+                   "w":  1920,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "closed_school",
+        "file":  "012_closed_school.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1920,
+                   "h":  1080,
+                   "title":  "Task View",
+                   "x":  0
+               },
+        "i":  13,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       960,
+                       946
+                   ],
+        "note":  "",
+        "label":  "tv_final",
+        "file":  "013_tv_final.png"
+    }
+]
