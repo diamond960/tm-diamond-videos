@@ -1,0 +1,82 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "find:through 2027",
+        "label":  "toms4_a",
+        "file":  "001_toms4_a.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "",
+        "label":  "toms4_a_clean",
+        "file":  "002_toms4_a_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  754
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "find:through 2027",
+        "label":  "toms4_am5",
+        "file":  "003_toms4_am5.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Intel vs AMD: Which CPUs Are Better in 2026? | Tom\u0027s Hardware - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       704,
+                       200
+                   ],
+        "note":  "",
+        "label":  "toms4_am5_clean",
+        "file":  "004_toms4_am5_clean.png"
+    }
+]
