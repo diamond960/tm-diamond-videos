@@ -1,0 +1,17 @@
+﻿ControlType.Text | Total size before shrink in MB: | 426,226,288,13
+ControlType.Text | 153483 | 720,221,135,23
+ControlType.Text | Size of available shrink space in MB: | 426,256,288,13
+ControlType.Text | 5799 | 720,251,135,23
+ControlType.Text | Enter the amount of space to shrink in MB: | 426,285,288,13
+ControlType.Spinner | Enter the amount of space to shrink in MB: | 720,280,135,23
+ControlType.Button | Forward | 837,280,18,11
+ControlType.Button | Backward | 837,291,18,12
+ControlType.Text | Total size after shrink in MB: | 426,314,288,13
+ControlType.Text | 147684 | 720,309,135,23
+ControlType.Image | 147684 | 426,338,16,16
+ControlType.Text | You cannot shrink a volume beyond the point where any unmovable files are located. See the "defrag" event in the Application log for detailed information about the operation when it has completed. | 451,338,405,52
+ControlType.Text | See "Shrink a basic volume" in Disk Management help for more information | 451,408,386,26
+ControlType.Button | Shrink | 684,452,90,23
+ControlType.Button | Cancel | 780,452,75,23
+ControlType.TitleBar | Shrink C: | 415,187,450,23
+ControlType.Button | Close | 832,180,34,30

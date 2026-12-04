@@ -1,0 +1,140 @@
+﻿ControlType.Spinner | Spin | 417,195,34,17
+ControlType.Button | Backward | 417,195,17,17
+ControlType.Button | Forward | 434,195,17,17
+ControlType.TabItem | New Simple Volume Wizard | -103,196,142,18
+ControlType.RadioButton | Assign the following drive letter: | 69,240,173,16
+ControlType.ComboBox | Drive letter | 333,236,48,21
+ControlType.List | Drive letter | 0,21,48,314
+ControlType.ListItem | A | 1,22,46,13
+ControlType.ListItem | B | 1,35,46,13
+ControlType.ListItem | E | 1,48,46,13
+ControlType.ListItem | F | 1,61,46,13
+ControlType.ListItem | G | 1,74,46,13
+ControlType.ListItem | H | 1,87,46,13
+ControlType.ListItem | I | 1,100,46,13
+ControlType.ListItem | J | 1,113,46,13
+ControlType.ListItem | K | 1,126,46,13
+ControlType.ListItem | L | 1,139,46,13
+ControlType.ListItem | M | 1,152,46,13
+ControlType.ListItem | N | 1,165,46,13
+ControlType.ListItem | O | 1,178,46,13
+ControlType.ListItem | P | 1,191,46,13
+ControlType.ListItem | Q | 1,204,46,13
+ControlType.ListItem | R | 1,217,46,13
+ControlType.ListItem | S | 1,230,46,13
+ControlType.ListItem | T | 1,243,46,13
+ControlType.ListItem | U | 1,256,46,13
+ControlType.ListItem | V | 1,269,46,13
+ControlType.ListItem | W | 1,282,46,13
+ControlType.ListItem | X | 1,295,46,13
+ControlType.ListItem | Y | 1,308,46,13
+ControlType.ListItem | Z | 1,321,46,13
+ControlType.Button | Drop Down Button | 365,237,15,19
+ControlType.RadioButton | Mount in the following empty NTFS folder: | 69,264,353,16
+ControlType.Edit | Drive letter | 87,280,210,23
+ControlType.Button | Browse... | 306,280,75,23
+ControlType.RadioButton | Do not assign a drive letter or drive path | 69,314,215,16
+ControlType.TabItem | New Simple Volume Wizard | 39,196,142,18
+ControlType.RadioButton | Assign the following drive letter: | 69,240,173,16
+ControlType.ComboBox | Drive letter | 333,236,48,21
+ControlType.List | Drive letter | 0,21,48,314
+ControlType.ListItem | A | 1,22,46,13
+ControlType.ListItem | B | 1,35,46,13
+ControlType.ListItem | E | 1,48,46,13
+ControlType.ListItem | F | 1,61,46,13
+ControlType.ListItem | G | 1,74,46,13
+ControlType.ListItem | H | 1,87,46,13
+ControlType.ListItem | I | 1,100,46,13
+ControlType.ListItem | J | 1,113,46,13
+ControlType.ListItem | K | 1,126,46,13
+ControlType.ListItem | L | 1,139,46,13
+ControlType.ListItem | M | 1,152,46,13
+ControlType.ListItem | N | 1,165,46,13
+ControlType.ListItem | O | 1,178,46,13
+ControlType.ListItem | P | 1,191,46,13
+ControlType.ListItem | Q | 1,204,46,13
+ControlType.ListItem | R | 1,217,46,13
+ControlType.ListItem | S | 1,230,46,13
+ControlType.ListItem | T | 1,243,46,13
+ControlType.ListItem | U | 1,256,46,13
+ControlType.ListItem | V | 1,269,46,13
+ControlType.ListItem | W | 1,282,46,13
+ControlType.ListItem | X | 1,295,46,13
+ControlType.ListItem | Y | 1,308,46,13
+ControlType.ListItem | Z | 1,321,46,13
+ControlType.Button | Drop Down Button | 365,237,15,19
+ControlType.RadioButton | Mount in the following empty NTFS folder: | 69,264,353,16
+ControlType.Edit | Drive letter | 87,280,210,23
+ControlType.Button | Browse... | 306,280,75,23
+ControlType.RadioButton | Do not assign a drive letter or drive path | 69,314,215,16
+ControlType.TabItem | New Simple Volume Wizard | 181,196,142,18
+ControlType.RadioButton | Assign the following drive letter: | 69,240,173,16
+ControlType.ComboBox | Drive letter | 333,236,48,21
+ControlType.List | Drive letter | 0,21,48,314
+ControlType.ListItem | A | 1,22,46,13
+ControlType.ListItem | B | 1,35,46,13
+ControlType.ListItem | E | 1,48,46,13
+ControlType.ListItem | F | 1,61,46,13
+ControlType.ListItem | G | 1,74,46,13
+ControlType.ListItem | H | 1,87,46,13
+ControlType.ListItem | I | 1,100,46,13
+ControlType.ListItem | J | 1,113,46,13
+ControlType.ListItem | K | 1,126,46,13
+ControlType.ListItem | L | 1,139,46,13
+ControlType.ListItem | M | 1,152,46,13
+ControlType.ListItem | N | 1,165,46,13
+ControlType.ListItem | O | 1,178,46,13
+ControlType.ListItem | P | 1,191,46,13
+ControlType.ListItem | Q | 1,204,46,13
+ControlType.ListItem | R | 1,217,46,13
+ControlType.ListItem | S | 1,230,46,13
+ControlType.ListItem | T | 1,243,46,13
+ControlType.ListItem | U | 1,256,46,13
+ControlType.ListItem | V | 1,269,46,13
+ControlType.ListItem | W | 1,282,46,13
+ControlType.ListItem | X | 1,295,46,13
+ControlType.ListItem | Y | 1,308,46,13
+ControlType.ListItem | Z | 1,321,46,13
+ControlType.Button | Drop Down Button | 365,237,15,19
+ControlType.RadioButton | Mount in the following empty NTFS folder: | 69,264,353,16
+ControlType.Edit | Drive letter | 87,280,210,23
+ControlType.Button | Browse... | 306,280,75,23
+ControlType.RadioButton | Do not assign a drive letter or drive path | 69,314,215,16
+ControlType.TabItem | New Simple Volume Wizard | 323,196,142,18
+ControlType.RadioButton | Assign the following drive letter: | 69,240,173,16
+ControlType.ComboBox | Drive letter | 333,236,48,21
+ControlType.List | Drive letter | 0,21,48,314
+ControlType.ListItem | A | 1,22,46,13
+ControlType.ListItem | B | 1,35,46,13
+ControlType.ListItem | E | 1,48,46,13
+ControlType.ListItem | F | 1,61,46,13
+ControlType.ListItem | G | 1,74,46,13
+ControlType.ListItem | H | 1,87,46,13
+ControlType.ListItem | I | 1,100,46,13
+ControlType.ListItem | J | 1,113,46,13
+ControlType.ListItem | K | 1,126,46,13
+ControlType.ListItem | L | 1,139,46,13
+ControlType.ListItem | M | 1,152,46,13
+ControlType.ListItem | N | 1,165,46,13
+ControlType.ListItem | O | 1,178,46,13
+ControlType.ListItem | P | 1,191,46,13
+ControlType.ListItem | Q | 1,204,46,13
+ControlType.ListItem | R | 1,217,46,13
+ControlType.ListItem | S | 1,230,46,13
+ControlType.ListItem | T | 1,243,46,13
+ControlType.ListItem | U | 1,256,46,13
+ControlType.ListItem | V | 1,269,46,13
+ControlType.ListItem | W | 1,282,46,13
+ControlType.ListItem | X | 1,295,46,13
+ControlType.ListItem | Y | 1,308,46,13
+ControlType.ListItem | Z | 1,321,46,13
+ControlType.Button | Drop Down Button | 365,237,15,19
+ControlType.RadioButton | Mount in the following empty NTFS folder: | 69,264,353,16
+ControlType.Edit | Drive letter | 87,280,210,23
+ControlType.Button | Browse... | 306,280,75,23
+ControlType.RadioButton | Do not assign a drive letter or drive path | 69,314,215,16
+ControlType.Button | < Back | 278,452,75,23
+ControlType.Button | Next > | 353,452,75,23
+ControlType.Button | Cancel | 438,452,75,23
+ControlType.TitleBar | New Simple Volume Wizard | 26,101,497,23
+ControlType.Button | Close | 490,94,34,30

@@ -1,0 +1,10 @@
+﻿ControlType.Text | This wizard helps you create a simple volume on a disk. | 199,196,287,21
+ControlType.Text | A simple volume can only be on a single disk.
+
+To continue, click Next. | 199,225,287,158
+ControlType.Text | Welcome to the New Simple Volume Wizard | 199,137,287,47
+ControlType.Button | < Back | 278,452,75,23
+ControlType.Button | Next > | 353,452,75,23
+ControlType.Button | Cancel | 438,452,75,23
+ControlType.TitleBar | New Simple Volume Wizard | 26,101,497,23
+ControlType.Button | Close | 490,94,34,30

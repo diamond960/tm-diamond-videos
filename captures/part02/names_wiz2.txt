@@ -1,0 +1,44 @@
+﻿ControlType.Spinner | Spin | 417,195,34,17
+ControlType.Button | Backward | 417,195,17,17
+ControlType.Button | Forward | 434,195,17,17
+ControlType.TabItem | New Simple Volume Wizard | 39,196,142,18
+ControlType.Text | Simple volume size in MB: | 69,296,150,13
+ControlType.Spinner | Simple volume size in MB: | 279,295,71,23
+ControlType.Button | Forward | 332,295,18,11
+ControlType.Button | Backward | 332,306,18,12
+ControlType.Text | Maximum disk space in MB: | 69,238,185,13
+ControlType.Text | 5798 | 280,238,71,13
+ControlType.Text | Minimum disk space in MB: | 69,267,129,13
+ControlType.Text | 8 | 280,267,71,13
+ControlType.TabItem | New Simple Volume Wizard | 181,196,142,18
+ControlType.Text | Simple volume size in MB: | 69,296,150,13
+ControlType.Spinner | Simple volume size in MB: | 279,295,71,23
+ControlType.Button | Forward | 332,295,18,11
+ControlType.Button | Backward | 332,306,18,12
+ControlType.Text | Maximum disk space in MB: | 69,238,185,13
+ControlType.Text | 5798 | 280,238,71,13
+ControlType.Text | Minimum disk space in MB: | 69,267,129,13
+ControlType.Text | 8 | 280,267,71,13
+ControlType.TabItem | New Simple Volume Wizard | 323,196,142,18
+ControlType.Text | Simple volume size in MB: | 69,296,150,13
+ControlType.Spinner | Simple volume size in MB: | 279,295,71,23
+ControlType.Button | Forward | 332,295,18,11
+ControlType.Button | Backward | 332,306,18,12
+ControlType.Text | Maximum disk space in MB: | 69,238,185,13
+ControlType.Text | 5798 | 280,238,71,13
+ControlType.Text | Minimum disk space in MB: | 69,267,129,13
+ControlType.Text | 8 | 280,267,71,13
+ControlType.TabItem | New Simple Volume Wizard | 465,196,142,18
+ControlType.Text | Simple volume size in MB: | 69,296,150,13
+ControlType.Spinner | Simple volume size in MB: | 279,295,71,23
+ControlType.Button | Forward | 332,295,18,11
+ControlType.Button | Backward | 332,306,18,12
+ControlType.Text | Maximum disk space in MB: | 69,238,185,13
+ControlType.Text | 5798 | 280,238,71,13
+ControlType.Text | Minimum disk space in MB: | 69,267,129,13
+ControlType.Text | 8 | 280,267,71,13
+ControlType.Button | < Back | 278,452,75,23
+ControlType.Button | Next > | 353,452,75,23
+ControlType.Button | Cancel | 438,452,75,23
+ControlType.TitleBar | New Simple Volume Wizard | 26,101,497,23
+ControlType.Button | Close | 490,94,34,30

@@ -1,0 +1,140 @@
+﻿ControlType.Spinner | Spin | 417,195,34,17
+ControlType.Button | Backward | 417,195,17,17
+ControlType.Button | Forward | 434,195,17,17
+ControlType.TabItem | New Simple Volume Wizard | -245,196,142,18
+ControlType.RadioButton | Do not format this volume | 84,233,221,16
+ControlType.RadioButton | Format this volume with the following settings: | 84,257,306,16
+ControlType.Text | File system: | 112,283,125,13
+ControlType.ComboBox | File system: | 244,280,144,21
+ControlType.List | File system: | 0,21,144,41
+ControlType.ListItem | FAT32 | 1,22,142,13
+ControlType.ListItem | NTFS | 1,35,142,13
+ControlType.ListItem | ReFS | 1,48,142,13
+ControlType.Button | Drop Down Button | 372,281,15,19
+ControlType.Text | Allocation unit size: | 112,311,120,13
+ControlType.ComboBox | Allocation unit size: | 244,308,144,21
+ControlType.List | Allocation unit size: | 0,21,144,184
+ControlType.ListItem | Default | 1,22,142,13
+ControlType.ListItem | 512 | 1,35,142,13
+ControlType.ListItem | 1024 | 1,48,142,13
+ControlType.ListItem | 2048 | 1,61,142,13
+ControlType.ListItem | 4096 | 1,74,142,13
+ControlType.ListItem | 8192 | 1,87,142,13
+ControlType.ListItem | 16K | 1,100,142,13
+ControlType.ListItem | 32K | 1,113,142,13
+ControlType.ListItem | 64K | 1,126,142,13
+ControlType.ListItem | 128K | 1,139,142,13
+ControlType.ListItem | 256K | 1,152,142,13
+ControlType.ListItem | 512K | 1,165,142,13
+ControlType.ListItem | 1M | 1,178,142,13
+ControlType.ListItem | 2M | 1,191,142,13
+ControlType.Button | Drop Down Button | 372,309,15,19
+ControlType.Text | Volume label: | 112,339,120,13
+ControlType.Edit | Volume label: | 244,334,144,23
+ControlType.CheckBox | Perform a quick format | 112,366,156,16
+ControlType.CheckBox | Enable file and folder compression | 112,389,201,16
+ControlType.Text | Choose whether you want to format this volume, and if so, what settings you want to use. | 69,196,444,28
+ControlType.TabItem | New Simple Volume Wizard | -103,196,142,18
+ControlType.RadioButton | Do not format this volume | 84,233,221,16
+ControlType.RadioButton | Format this volume with the following settings: | 84,257,306,16
+ControlType.Text | File system: | 112,283,125,13
+ControlType.ComboBox | File system: | 244,280,144,21
+ControlType.List | File system: | 0,21,144,41
+ControlType.ListItem | FAT32 | 1,22,142,13
+ControlType.ListItem | NTFS | 1,35,142,13
+ControlType.ListItem | ReFS | 1,48,142,13
+ControlType.Button | Drop Down Button | 372,281,15,19
+ControlType.Text | Allocation unit size: | 112,311,120,13
+ControlType.ComboBox | Allocation unit size: | 244,308,144,21
+ControlType.List | Allocation unit size: | 0,21,144,184
+ControlType.ListItem | Default | 1,22,142,13
+ControlType.ListItem | 512 | 1,35,142,13
+ControlType.ListItem | 1024 | 1,48,142,13
+ControlType.ListItem | 2048 | 1,61,142,13
+ControlType.ListItem | 4096 | 1,74,142,13
+ControlType.ListItem | 8192 | 1,87,142,13
+ControlType.ListItem | 16K | 1,100,142,13
+ControlType.ListItem | 32K | 1,113,142,13
+ControlType.ListItem | 64K | 1,126,142,13
+ControlType.ListItem | 128K | 1,139,142,13
+ControlType.ListItem | 256K | 1,152,142,13
+ControlType.ListItem | 512K | 1,165,142,13
+ControlType.ListItem | 1M | 1,178,142,13
+ControlType.ListItem | 2M | 1,191,142,13
+ControlType.Button | Drop Down Button | 372,309,15,19
+ControlType.Text | Volume label: | 112,339,120,13
+ControlType.Edit | Volume label: | 244,334,144,23
+ControlType.CheckBox | Perform a quick format | 112,366,156,16
+ControlType.CheckBox | Enable file and folder compression | 112,389,201,16
+ControlType.Text | Choose whether you want to format this volume, and if so, what settings you want to use. | 69,196,444,28
+ControlType.TabItem | New Simple Volume Wizard | 39,196,142,18
+ControlType.RadioButton | Do not format this volume | 84,233,221,16
+ControlType.RadioButton | Format this volume with the following settings: | 84,257,306,16
+ControlType.Text | File system: | 112,283,125,13
+ControlType.ComboBox | File system: | 244,280,144,21
+ControlType.List | File system: | 0,21,144,41
+ControlType.ListItem | FAT32 | 1,22,142,13
+ControlType.ListItem | NTFS | 1,35,142,13
+ControlType.ListItem | ReFS | 1,48,142,13
+ControlType.Button | Drop Down Button | 372,281,15,19
+ControlType.Text | Allocation unit size: | 112,311,120,13
+ControlType.ComboBox | Allocation unit size: | 244,308,144,21
+ControlType.List | Allocation unit size: | 0,21,144,184
+ControlType.ListItem | Default | 1,22,142,13
+ControlType.ListItem | 512 | 1,35,142,13
+ControlType.ListItem | 1024 | 1,48,142,13
+ControlType.ListItem | 2048 | 1,61,142,13
+ControlType.ListItem | 4096 | 1,74,142,13
+ControlType.ListItem | 8192 | 1,87,142,13
+ControlType.ListItem | 16K | 1,100,142,13
+ControlType.ListItem | 32K | 1,113,142,13
+ControlType.ListItem | 64K | 1,126,142,13
+ControlType.ListItem | 128K | 1,139,142,13
+ControlType.ListItem | 256K | 1,152,142,13
+ControlType.ListItem | 512K | 1,165,142,13
+ControlType.ListItem | 1M | 1,178,142,13
+ControlType.ListItem | 2M | 1,191,142,13
+ControlType.Button | Drop Down Button | 372,309,15,19
+ControlType.Text | Volume label: | 112,339,120,13
+ControlType.Edit | Volume label: | 244,334,144,23
+ControlType.CheckBox | Perform a quick format | 112,366,156,16
+ControlType.CheckBox | Enable file and folder compression | 112,389,201,16
+ControlType.Text | Choose whether you want to format this volume, and if so, what settings you want to use. | 69,196,444,28
+ControlType.TabItem | New Simple Volume Wizard | 181,196,142,18
+ControlType.RadioButton | Do not format this volume | 84,233,221,16
+ControlType.RadioButton | Format this volume with the following settings: | 84,257,306,16
+ControlType.Text | File system: | 112,283,125,13
+ControlType.ComboBox | File system: | 244,280,144,21
+ControlType.List | File system: | 0,21,144,41
+ControlType.ListItem | FAT32 | 1,22,142,13
+ControlType.ListItem | NTFS | 1,35,142,13
+ControlType.ListItem | ReFS | 1,48,142,13
+ControlType.Button | Drop Down Button | 372,281,15,19
+ControlType.Text | Allocation unit size: | 112,311,120,13
+ControlType.ComboBox | Allocation unit size: | 244,308,144,21
+ControlType.List | Allocation unit size: | 0,21,144,184
+ControlType.ListItem | Default | 1,22,142,13
+ControlType.ListItem | 512 | 1,35,142,13
+ControlType.ListItem | 1024 | 1,48,142,13
+ControlType.ListItem | 2048 | 1,61,142,13
+ControlType.ListItem | 4096 | 1,74,142,13
+ControlType.ListItem | 8192 | 1,87,142,13
+ControlType.ListItem | 16K | 1,100,142,13
+ControlType.ListItem | 32K | 1,113,142,13
+ControlType.ListItem | 64K | 1,126,142,13
+ControlType.ListItem | 128K | 1,139,142,13
+ControlType.ListItem | 256K | 1,152,142,13
+ControlType.ListItem | 512K | 1,165,142,13
+ControlType.ListItem | 1M | 1,178,142,13
+ControlType.ListItem | 2M | 1,191,142,13
+ControlType.Button | Drop Down Button | 372,309,15,19
+ControlType.Text | Volume label: | 112,339,120,13
+ControlType.Edit | Volume label: | 244,334,144,23
+ControlType.CheckBox | Perform a quick format | 112,366,156,16
+ControlType.CheckBox | Enable file and folder compression | 112,389,201,16
+ControlType.Text | Choose whether you want to format this volume, and if so, what settings you want to use. | 69,196,444,28
+ControlType.Button | < Back | 278,452,75,23
+ControlType.Button | Next > | 353,452,75,23
+ControlType.Button | Cancel | 438,452,75,23
+ControlType.TitleBar | New Simple Volume Wizard | 26,101,497,23
+ControlType.Button | Close | 490,94,34,30

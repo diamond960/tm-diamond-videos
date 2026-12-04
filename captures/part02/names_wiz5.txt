@@ -1,0 +1,24 @@
+﻿ControlType.Text | You have successfully completed the New Simple Volume Wizard. | 197,189,288,33
+ControlType.Text | You selected the following settings: | 197,226,288,16
+ControlType.Text | Completing the New Simple Volume Wizard | 197,131,288,54
+ControlType.Text | To close this wizard, click Finish. | 197,361,266,20
+ControlType.List | To close this wizard, click Finish. | 197,241,288,104
+ControlType.ScrollBar | Vertical Scroll Bar | 466,243,17,100
+ControlType.Button | Back by small amount | 466,243,17,17
+ControlType.Thumb | Thumb | 466,260,17,51
+ControlType.Button | Forward by large amount | 466,311,17,15
+ControlType.Button | Forward by small amount | 466,326,17,17
+ControlType.ListItem | Volume type: Simple Volume | 199,243,267,13
+ControlType.ListItem | Disk selected: Disk 0 | 199,256,267,13
+ControlType.ListItem | Volume size: 5798 MB | 199,269,267,13
+ControlType.ListItem | Drive letter or path: E: | 199,282,267,13
+ControlType.ListItem | File system: NTFS | 199,295,267,13
+ControlType.ListItem | Allocation unit size: Default | 199,308,267,13
+ControlType.ListItem | Volume label: My Files | 199,321,267,13
+ControlType.ListItem | Quick format: Yes | 199,334,267,13
+ControlType.ListItem | Enable file and folder compression: No | 199,347,267,13
+ControlType.Button | < Back | 278,452,75,23
+ControlType.Button | Finish | 353,452,75,23
+ControlType.Button | Cancel | 438,452,75,23
+ControlType.TitleBar | New Simple Volume Wizard | 26,101,497,23
+ControlType.Button | Close | 490,94,34,30

@@ -1,0 +1,542 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "desk",
+        "file":  "001_desk.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  2,
+        "rects":  {
+                      "dm":  {
+                                 "y":  304,
+                                 "w":  186,
+                                 "h":  22,
+                                 "name":  "Disk Management (fixed)",
+                                 "x":  380
+                             }
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "dm: {\"y\":304,\"w\":186,\"h\":22,\"name\":\"Disk Management (fixed)\",\"x\":380}",
+        "label":  "winx",
+        "file":  "002_winx.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  3,
+        "rects":  {
+                      "dm":  {
+                                 "y":  304,
+                                 "w":  186,
+                                 "h":  22,
+                                 "name":  "Disk Management (fixed)",
+                                 "x":  380
+                             }
+                  },
+        "cursor":  [
+                       473,
+                       315
+                   ],
+        "note":  "",
+        "label":  "winx_hover",
+        "file":  "003_winx_hover.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       473,
+                       315
+                   ],
+        "note":  "",
+        "label":  "dm_open",
+        "file":  "004_dm_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  5,
+        "rects":  {
+                      "c":  {
+                                "y":  130,
+                                "w":  689,
+                                "h":  17,
+                                "name":  "Windows (C:)",
+                                "x":  2
+                            }
+                  },
+        "cursor":  [
+                       473,
+                       315
+                   ],
+        "note":  "c: {\"y\":130,\"w\":689,\"h\":17,\"name\":\"Windows (C:)\",\"x\":2}",
+        "label":  "dm_c",
+        "file":  "005_dm_c.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  6,
+        "rects":  {
+                      "shrink":  {
+                                     "y":  300,
+                                     "w":  260,
+                                     "h":  22,
+                                     "name":  "Shrink Volume...",
+                                     "x":  5
+                                 }
+                  },
+        "cursor":  [
+                       346,
+                       138
+                   ],
+        "note":  "shrink: {\"y\":300,\"w\":260,\"h\":22,\"name\":\"Shrink Volume...\",\"x\":5}",
+        "label":  "ctx_c",
+        "file":  "006_ctx_c.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  7,
+        "rects":  {
+                      "shrink":  {
+                                     "y":  300,
+                                     "w":  260,
+                                     "h":  22,
+                                     "name":  "Shrink Volume...",
+                                     "x":  5
+                                 }
+                  },
+        "cursor":  [
+                       135,
+                       311
+                   ],
+        "note":  "",
+        "label":  "ctx_c_hover",
+        "file":  "007_ctx_c_hover.png"
+    },
+    {
+        "fg":  {
+                   "y":  284,
+                   "w":  391,
+                   "h":  104,
+                   "title":  "Querying Shrink Space",
+                   "x":  445
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       135,
+                       311
+                   ],
+        "note":  "",
+        "label":  "querying",
+        "file":  "008_querying.png"
+    },
+    {
+        "fg":  {
+                   "y":  179,
+                   "w":  466,
+                   "h":  315,
+                   "title":  "Shrink C:",
+                   "x":  407
+               },
+        "i":  9,
+        "rects":  {
+                      "amt":  {
+                                  "y":  285,
+                                  "w":  288,
+                                  "h":  13,
+                                  "name":  "Enter the amount of space to shrink in MB:",
+                                  "x":  426
+                              }
+                  },
+        "cursor":  [
+                       135,
+                       311
+                   ],
+        "note":  "edits: ",
+        "label":  "shrink_dlg",
+        "file":  "009_shrink_dlg.png"
+    },
+    {
+        "fg":  {
+                   "y":  179,
+                   "w":  466,
+                   "h":  315,
+                   "title":  "Shrink C:",
+                   "x":  407
+               },
+        "i":  10,
+        "rects":  {
+                      "edit":  {
+
+                               },
+                      "btn":  {
+                                  "y":  452,
+                                  "w":  90,
+                                  "h":  23,
+                                  "name":  "Shrink",
+                                  "x":  684
+                              }
+                  },
+        "cursor":  [
+                       135,
+                       311
+                   ],
+        "note":  "want: 10240 ",
+        "label":  "shrink_typed",
+        "file":  "010_shrink_typed.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       729,
+                       464
+                   ],
+        "note":  "",
+        "label":  "dm_unalloc",
+        "file":  "011_dm_unalloc.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  12,
+        "rects":  {
+                      "un":  {
+                                 "y":  336,
+                                 "w":  388,
+                                 "h":  60,
+                                 "x":  850
+                             }
+                  },
+        "cursor":  [
+                       729,
+                       464
+                   ],
+        "note":  "unalloc at 1044,370",
+        "label":  "dm_unalloc2",
+        "file":  "012_dm_unalloc2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  13,
+        "rects":  {
+                      "nsv":  {
+                                  "y":  373,
+                                  "w":  217,
+                                  "h":  22,
+                                  "name":  "New Simple Volume...",
+                                  "x":  1047
+                              }
+                  },
+        "cursor":  [
+                       1044,
+                       370
+                   ],
+        "note":  "nsv: {\"y\":373,\"w\":217,\"h\":22,\"name\":\"New Simple Volume...\",\"x\":1047}",
+        "label":  "ctx_un",
+        "file":  "013_ctx_un.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  14,
+        "rects":  {
+                      "nsv":  {
+                                  "y":  373,
+                                  "w":  217,
+                                  "h":  22,
+                                  "name":  "New Simple Volume...",
+                                  "x":  1047
+                              }
+                  },
+        "cursor":  [
+                       1156,
+                       384
+                   ],
+        "note":  "",
+        "label":  "ctx_un_hover",
+        "file":  "014_ctx_un_hover.png"
+    },
+    {
+        "fg":  {
+                   "y":  93,
+                   "w":  513,
+                   "h":  400,
+                   "title":  "New Simple Volume Wizard",
+                   "x":  18
+               },
+        "i":  15,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1156,
+                       384
+                   ],
+        "note":  "",
+        "label":  "wiz1",
+        "file":  "015_wiz1.png"
+    },
+    {
+        "fg":  {
+                   "y":  93,
+                   "w":  513,
+                   "h":  400,
+                   "title":  "New Simple Volume Wizard",
+                   "x":  18
+               },
+        "i":  16,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       390,
+                       464
+                   ],
+        "note":  "",
+        "label":  "wiz2",
+        "file":  "016_wiz2.png"
+    },
+    {
+        "fg":  {
+                   "y":  93,
+                   "w":  513,
+                   "h":  400,
+                   "title":  "New Simple Volume Wizard",
+                   "x":  18
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       390,
+                       464
+                   ],
+        "note":  "",
+        "label":  "wiz3",
+        "file":  "017_wiz3.png"
+    },
+    {
+        "fg":  {
+                   "y":  93,
+                   "w":  513,
+                   "h":  400,
+                   "title":  "New Simple Volume Wizard",
+                   "x":  18
+               },
+        "i":  18,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       390,
+                       464
+                   ],
+        "note":  "",
+        "label":  "wiz4",
+        "file":  "018_wiz4.png"
+    },
+    {
+        "fg":  {
+                   "y":  93,
+                   "w":  513,
+                   "h":  400,
+                   "title":  "New Simple Volume Wizard",
+                   "x":  18
+               },
+        "i":  19,
+        "rects":  {
+                      "label":  {
+                                    "y":  334,
+                                    "w":  144,
+                                    "h":  23,
+                                    "name":  "Volume label:",
+                                    "x":  244
+                                }
+                  },
+        "cursor":  [
+                       316,
+                       346
+                   ],
+        "note":  "",
+        "label":  "wiz4_named",
+        "file":  "019_wiz4_named.png"
+    },
+    {
+        "fg":  {
+                   "y":  93,
+                   "w":  513,
+                   "h":  400,
+                   "title":  "New Simple Volume Wizard",
+                   "x":  18
+               },
+        "i":  20,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       390,
+                       464
+                   ],
+        "note":  "",
+        "label":  "wiz5",
+        "file":  "020_wiz5.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  21,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       390,
+                       464
+                   ],
+        "note":  "",
+        "label":  "dm_done",
+        "file":  "021_dm_done.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  22,
+        "rects":  {
+                      "mf":  {
+                                 "y":  113,
+                                 "w":  689,
+                                 "h":  17,
+                                 "name":  "My Files (E:)",
+                                 "x":  2
+                             }
+                  },
+        "cursor":  [
+                       390,
+                       464
+                   ],
+        "note":  "myfiles: {\"y\":113,\"w\":689,\"h\":17,\"name\":\"My Files (E:)\",\"x\":2}",
+        "label":  "dm_done2",
+        "file":  "022_dm_done2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "This PC - File Explorer",
+                   "x":  -8
+               },
+        "i":  23,
+        "rects":  {
+                      "mf":  {
+                                 "y":  162,
+                                 "w":  250,
+                                 "h":  52,
+                                 "name":  "My Files (E:)",
+                                 "x":  682
+                             }
+                  },
+        "cursor":  [
+                       390,
+                       464
+                   ],
+        "note":  "myfiles: {\"y\":162,\"w\":250,\"h\":52,\"name\":\"My Files (E:)\",\"x\":682}",
+        "label":  "thispc",
+        "file":  "023_thispc.png"
+    }
+]
