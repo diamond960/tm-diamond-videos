@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(fonts/Anton.ttf)}@font-face{font-family:Mont;src:url(fonts/Montserrat.ttf);font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#06080f;position:relative;font-family:Mont}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:72px 72px}
+.glow{position:absolute;border-radius:50%}
+#g1{left:-200px;top:-80px;width:1100px;height:1100px;background:radial-gradient(circle,rgba(30,120,255,.5) 0%,rgba(30,120,255,.15) 42%,rgba(0,0,0,0) 70%)}
+#g2{right:-260px;top:600px;width:1100px;height:1100px;background:radial-gradient(circle,rgba(255,200,0,.42) 0%,rgba(255,160,0,.12) 42%,rgba(0,0,0,0) 70%)}
+.pill{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font:900 46px Mont;letter-spacing:1px;padding:14px 34px;border-radius:18px;color:#fff}
+#p1{top:112px;background:#e11d2e;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.big{position:absolute;left:0;width:1080px;text-align:center;font:400 300px/1 Anton;letter-spacing:6px;-webkit-text-stroke:7px #000;paint-order:stroke fill}
+#t1{top:205px;color:#fff;text-shadow:0 12px 0 #000,0 0 70px rgba(40,130,255,.9)}
+#t2{top:500px;font-size:190px;color:#FFD60A;text-shadow:0 10px 0 #000,0 0 60px rgba(255,180,0,.7)}
+/* the drive bar, split in two */
+#bar{position:absolute;left:60px;top:780px;width:960px;height:250px;display:flex;gap:26px}
+.seg{position:relative;border-radius:26px;border:7px solid #000;box-shadow:0 18px 40px rgba(0,0,0,.6);display:flex;flex-direction:column;justify-content:center;padding-left:34px}
+.seg b{font:400 120px/1 Anton;letter-spacing:2px}.seg i{font:900 38px Mont;font-style:normal;margin-top:6px}
+#s1{flex:1.6;background:linear-gradient(180deg,#2f7bff,#1450c9);color:#fff}
+#s2{flex:1;background:linear-gradient(180deg,#ffe14d,#f5b800);color:#111;transform:rotate(3deg) translateY(-10px)}
+#s1:before,#s2:before{content:"";position:absolute;left:0;right:0;top:0;height:26px;background:#0a1a4a;border-radius:18px 18px 0 0}
+#s2:before{background:#111}
+#cut{position:absolute;left:640px;top:735px;font-size:110px;transform:rotate(90deg);filter:drop-shadow(0 6px 10px rgba(0,0,0,.6))}
+#p2{top:1085px;background:#16a34a;font-size:52px}
+#pres{position:absolute;right:-40px;bottom:0;height:780px;filter:drop-shadow(0 0 40px rgba(0,0,0,.7))}
+.tip{position:absolute;left:44px;white-space:nowrap;display:flex;align-items:center;gap:16px;padding:16px 26px 16px 16px;border-radius:22px;background:#fff;box-shadow:0 14px 34px rgba(0,0,0,.6);font:900 44px Mont;color:#111}
+.tip span{width:62px;height:62px;border-radius:16px;display:flex;align-items:center;justify-content:center;font:900 40px Mont;color:#fff;background:#16a34a}
+#k1{top:1290px;transform:rotate(-2deg)}#k2{top:1430px;transform:rotate(1.5deg)}#k3{top:1570px;transform:rotate(-1.5deg)}
+svg#arr{position:absolute;left:600px;top:1020px}
+</style></head><body>
+<div id="grid"></div><div class="glow" id="g1"></div><div class="glow" id="g2"></div>
+<div class="pill" id="p1">NO SOFTWARE • 100% FREE</div>
+<div class="big" id="t1">SPLIT</div>
+<div class="big" id="t2">YOUR DRIVE</div>
+<div id="bar"><div class="seg" id="s1"><b>C:</b><i>WINDOWS</i></div><div class="seg" id="s2"><b>E:</b><i>NEW DRIVE</i></div></div>
+
+<div class="pill" id="p2">BUILT INTO WINDOWS</div>
+<img id="pres" src="pres.png">
+<div class="tip" id="k1"><span>1</span>Shrink C:</div>
+<div class="tip" id="k2"><span>2</span>New Simple Volume</div>
+<div class="tip" id="k3"><span>3</span>Name it → Finish</div>
+</body></html>

@@ -702,7 +702,23 @@
      "end": 119.77,
      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/7ae9293f-240a-4229-8831-940042f4f832.mp4"
     }
-   ]
+   ],
+   "thumbnail": "thumbs/Intel_vs_AMD_thumbnail_9x16.jpg"
+  },
+  {
+   "n": 32,
+   "title": "How to Create a New Partition in Windows (No Software) #shorts",
+   "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/0081efff-50c4-4ae3-986d-96f4870eb4f2.mp4",
+   "status": "rendering",
+   "date": "2027-01-02",
+   "video_id": null,
+   "url": null,
+   "project": "engine/tm_render/projects/part",
+   "captures": [
+    "captures/part02"
+   ],
+   "length_s": 101.3,
+   "thumbnail": "thumbs/New_Partition_thumbnail_9x16.jpg"
   }
  ]
 }

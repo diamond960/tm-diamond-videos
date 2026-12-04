@@ -1499,6 +1499,15 @@
    "youtube": "pending upload",
    "publish_at": "2027-01-01T17:00:00Z",
    "date": "2027-01-01"
+  },
+  {
+   "topic": "Create a new partition in Windows without any software: Windows + X > Disk Management, right-click C: > Shrink Volume (MB, 1,024 MB = 1 GB), Unallocated > New Simple Volume wizard (size, letter, NTFS, label), new drive in This PC; warning: Delete Volume erases data",
+   "category": "A",
+   "source": "projects/part",
+   "platform": "youtube short",
+   "youtube": "pending upload",
+   "publish_at": "2027-01-02T17:00:00Z",
+   "date": "2027-01-02"
   }
  ]
 }
