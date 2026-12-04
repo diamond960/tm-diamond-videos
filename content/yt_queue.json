@@ -642,6 +642,67 @@
     "captures/vd08"
    ],
    "length_s": 86.7
+  },
+  {
+   "n": 31,
+   "title": "Intel vs AMD: Which Processor Should You Buy? #shorts",
+   "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/1d4a87dc-2a84-4939-bc24-f79d1a1426da.mp4",
+   "status": "upload_pending (YouTube rate limit 2026-12-04 00:05Z - retry)",
+   "date": "2027-01-01",
+   "video_id": null,
+   "url": null,
+   "project": "engine/tm_render/projects/cpu",
+   "captures": [
+    "captures/cpu01",
+    "captures/cpu02",
+    "captures/cpu03",
+    "captures/cpu05"
+   ],
+   "length_s": 119.8,
+   "ig_clips": [
+    {
+     "n": 1,
+     "start": 0,
+     "end": 19.04,
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/fdea9465-550f-4b2a-8da3-35de1f8554bb.mp4"
+    },
+    {
+     "n": 2,
+     "start": 19.04,
+     "end": 36.78,
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/3e3543e8-14bc-45e2-88f3-edb2dd70332e.mp4"
+    },
+    {
+     "n": 3,
+     "start": 36.78,
+     "end": 55.17,
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/1018a144-bb1e-484f-99bd-ae5fb5498c9e.mp4"
+    },
+    {
+     "n": 4,
+     "start": 55.17,
+     "end": 74.66,
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/b607195d-9761-4013-99d6-12f2cc1bfc89.mp4"
+    },
+    {
+     "n": 5,
+     "start": 74.66,
+     "end": 88.94,
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/f6103951-3385-4ed6-9842-d71fa8756f7d.mp4"
+    },
+    {
+     "n": 6,
+     "start": 88.94,
+     "end": 105.16,
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/ba9f38c9-314e-46f5-aadb-c71766a3b964.mp4"
+    },
+    {
+     "n": 7,
+     "start": 105.16,
+     "end": 119.77,
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/7ae9293f-240a-4229-8831-940042f4f832.mp4"
+    }
+   ]
   }
  ]
 }

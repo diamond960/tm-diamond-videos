@@ -1490,6 +1490,15 @@
    "youtube": "https://youtu.be/-Wziof3YFKQ",
    "publish_at": "2026-12-31T17:00:00Z",
    "date": "2026-12-31"
+  },
+  {
+   "topic": "Intel vs AMD processors: what a CPU is, check yours (Settings > System > About, Task Manager > Performance), read the name (tier 3/5/7/9, generation digit, letters K/F/H/HX/U and G/X3D), which to buy (Tom's Hardware Nov 2026: gaming AMD X3D, value Intel, AM5 through 2027)",
+   "category": "A",
+   "source": "projects/cpu",
+   "platform": "youtube short",
+   "youtube": "pending upload",
+   "publish_at": "2027-01-01T17:00:00Z",
+   "date": "2027-01-01"
   }
  ]
 }
