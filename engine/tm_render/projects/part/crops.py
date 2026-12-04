@@ -9,7 +9,7 @@ J = [  # name, source, crop box (16:9), rings [(x, y, w, h)] in screen pixels
  ('winx', A + '002_winx.png', (60, 96, 1060, 659), []),
  ('winx_dm', A + '003_winx_hover.png', (60, 96, 1060, 659), [(360, 302, 204, 26)]),
  ('dm_open', A + '004_dm_open.png', SCR, []),
- ('dm_parts', A + '004_dm_open.png', (0, 300, 747, 720), []),
+ ('dm_parts', A + '004_dm_open.png', (0, 290, 683, 674), []),
  ('dm_c', A + '005_dm_c.png', SCR, [(0, 127, 104, 23), (420, 344, 826, 88)]),
  ('ctx_shrink', A + '007_ctx_c_hover.png', (0, 100, 640, 460), [(6, 297, 262, 28)]),
  ('querying', A + '008_querying.png', (240, 150, 1040, 600), []),
