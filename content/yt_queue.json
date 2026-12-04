@@ -703,13 +703,28 @@
      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/7ae9293f-240a-4229-8831-940042f4f832.mp4"
     }
    ],
-   "thumbnail": "thumbs/Intel_vs_AMD_thumbnail_9x16.jpg"
+   "thumbnail": "thumbs/Intel_vs_AMD_thumbnail_9x16.jpg",
+   "description": "Intel or AMD? Here's how to choose the right processor in 5 simple steps.\n\n1. What a processor is: the CPU is the brain of your computer. Intel and AMD both make them, and both run the same Windows and apps.\n2. Check which one you have: Windows + I → System → About → Processor. Or Ctrl + Shift + Esc → Performance → the CPU name is at the top.\n3. Read the name: Intel Core Ultra 5 / 7 / 9, AMD Ryzen 3 / 5 / 7 / 9. A bigger number = a stronger tier. The first digit of the model number = the generation (bigger usually means newer).\n4. The letters at the end: Intel K = unlocked, high performance · F = needs a separate graphics card · H / HX = more power (laptops) · U = saves battery. AMD G = built-in graphics · X3D = extra cache for faster gaming.\n5. Which to buy (Tom's Hardware, updated November 2026): gaming → AMD X3D chips lead · value → Intel is slightly ahead with its cheaper chips · upgrade later → AMD's AM5 boards are supported through 2027.\n\nGolden rule: compare the same tier and the same generation, never just the brand.\n\nSources:\nIntel processor names and numbers: https://www.intel.com/content/www/us/en/processors/processor-numbers.html\nTom's Hardware, Intel vs AMD (updated Nov 21, 2026): https://www.tomshardware.com/features/amd-vs-intel-cpus\n\nMore Windows and PC tips every day on TM_Diamond.\n\n#intelvsamd #pcbuild #windows11",
+   "tags": [
+    "intel vs amd",
+    "amd vs intel 2026",
+    "which processor should i buy",
+    "intel or amd",
+    "cpu buying guide",
+    "ryzen vs core ultra",
+    "how to check cpu windows 11",
+    "processor names explained",
+    "x3d gaming cpu",
+    "laptop processor guide"
+   ],
+   "category_id": "28",
+   "publish_at": "2027-01-01T17:00:00Z"
   },
   {
    "n": 32,
    "title": "How to Create a New Partition in Windows (No Software) #shorts",
    "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/0081efff-50c4-4ae3-986d-96f4870eb4f2.mp4",
-   "status": "rendering",
+   "status": "upload_pending (YouTube rate limit 2026-12-04 01:14Z - retry)",
    "date": "2027-01-02",
    "video_id": null,
    "url": null,
@@ -718,7 +733,60 @@
     "captures/part02"
    ],
    "length_s": 101.3,
-   "thumbnail": "thumbs/New_Partition_thumbnail_9x16.jpg"
+   "thumbnail": "thumbs/New_Partition_thumbnail_9x16.jpg",
+   "description": "Make a second drive on your PC without buying anything or installing any software, in 5 steps.\n\n1. Open Disk Management: Windows + X → Disk Management\n2. Make free space: right-click your C: drive → Shrink Volume → type the amount in MB (1,024 MB = 1 GB) → Shrink. Your files on C: are not deleted.\n3. Find the black bar that says Unallocated, right-click it → New Simple Volume\n4. Wizard: Next → keep the full size → Next → pick a drive letter → Next → keep NTFS and type a name → Next → Finish\n5. Open File Explorer → This PC: your new drive is there\n\nWarning: never click Delete Volume on a drive with files. It erases everything, so back up first.\nWindows can only shrink up to where unmovable files (like the page file) sit, so the most you can take may be less than your free space.\n\nSource: Microsoft – Disk Management in Windows: https://support.microsoft.com/en-us/windows/help-in-disk-management-ad88ba19-f0d3-0809-7889-830f63e94405\n\nMore Windows fixes every day on TM_Diamond.\n\n#windows11 #partition #pctips",
+   "tags": [
+    "create partition windows 11",
+    "new partition without software",
+    "disk management windows 11",
+    "shrink volume c drive",
+    "how to partition hard drive",
+    "new simple volume",
+    "split c drive",
+    "partition ssd windows",
+    "unallocated space windows",
+    "windows 11 tips"
+   ],
+   "category_id": "28",
+   "publish_at": "2027-01-02T17:00:00Z",
+   "ig_clips": [
+    {
+     "n": 1,
+     "start": 0,
+     "end": 18.03,
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/b4bbc4f5-7d59-4acb-9f2b-b9d1d63e4f24.mp4"
+    },
+    {
+     "n": 2,
+     "start": 18.03,
+     "end": 31.55,
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/a6c4b6bf-cb24-4f95-88e2-4f359b02299a.mp4"
+    },
+    {
+     "n": 3,
+     "start": 31.55,
+     "end": 47.1,
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/f8dfc6dc-3d39-43f9-9a55-11cb4fba1aa4.mp4"
+    },
+    {
+     "n": 4,
+     "start": 47.1,
+     "end": 64.55,
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/b57a4c10-c4fb-4e70-9e92-827aa87c99d1.mp4"
+    },
+    {
+     "n": 5,
+     "start": 64.55,
+     "end": 84.5,
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/724e3a30-60c4-45ce-9530-3b23a00c5b61.mp4"
+    },
+    {
+     "n": 6,
+     "start": 84.5,
+     "end": 101.3,
+     "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/2595c21e-2891-408f-893c-401dfeaf7414.mp4"
+    }
+   ]
   }
  ]
 }
