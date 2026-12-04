@@ -48,7 +48,7 @@ function gpWin() {
  return `<div class="win sl" id="w_gp" style="left:0;top:0;width:1600px;height:1000px"><div class="gpk"><div class="kick" id="gp_kick">STEP 1</div><div class="big2" id="gp_head">CPU</div></div>` +
   `<div class="gpf" id="gp_frame"><img id="gp_img" src="gp/desk.jpg"></div><div class="keys" id="gp_keys"></div><div class="fact" id="gp_fact"></div></div>`;
 }
-const SHARE = { t1: "Send this to a friend", t2: "about to buy a new laptop", badge: "✅ RIGHT CHIP", bw: "wrong" };
+const SHARE = { t1: "Send this to a friend", t2: "with all their files on one drive", badge: "\u2705 ORGANIZED", bw: "organized" };
 const SHARE_HTML = () => `<div class="shh"><span class="shic"><svg width="38" height="38" viewBox="0 0 24 24"><path d="M14 5l7 7-7 7v-4.2c-5 0-8.3 1.5-11 5.2 1-5.2 4-10.3 11-11.3z" fill="#111"/></svg></span><b>SHARE IT</b></div>` +
  `<div class="shrow"><div class="shav"><span>&#128526;</span><i>YOU</i><em id="shr_gen">${SHARE.badge}</em></div><div class="shpath"><b id="shr_plane">&#9992;&#65039;</b></div><div class="shav"><span id="shr_face">&#129300;</span><i>FRIEND</i></div></div>` +
  `<div class="sht1">${SHARE.t1}</div><div class="sht2">${SHARE.t2}</div>`;
