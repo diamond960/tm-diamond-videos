@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(fonts/Anton.ttf)}@font-face{font-family:Mont;src:url(fonts/Montserrat.ttf);font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#06080f;position:relative;font-family:Mont}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:72px 72px}
+.glow{position:absolute;border-radius:50%}
+#gb{left:-260px;top:-120px;width:1100px;height:1100px;background:radial-gradient(circle,rgba(30,120,255,.55) 0%,rgba(30,120,255,.18) 42%,rgba(0,0,0,0) 70%)}
+#gr{right:-300px;top:560px;width:1150px;height:1150px;background:radial-gradient(circle,rgba(255,60,40,.5) 0%,rgba(255,60,40,.16) 42%,rgba(0,0,0,0) 70%)}
+#gy{left:290px;top:520px;width:500px;height:500px;background:radial-gradient(circle,rgba(255,214,10,.45) 0%,rgba(0,0,0,0) 68%)}
+.pill{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font:900 46px Mont;letter-spacing:1px;padding:14px 34px;border-radius:18px;color:#fff}
+#p1{top:112px;background:#e11d2e;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.big{position:absolute;left:0;width:1080px;text-align:center;font:400 330px/1 Anton;letter-spacing:6px;-webkit-text-stroke:7px #000;paint-order:stroke fill}
+#t1{top:200px;color:#fff;text-shadow:0 12px 0 #000,0 0 70px rgba(40,130,255,.9)}
+#t2{top:850px;color:#FFD60A;text-shadow:0 12px 0 #000,0 0 70px rgba(255,70,40,.85)}
+#chip{position:absolute;left:390px;top:548px;width:300px;height:300px}
+#vs{position:absolute;left:390px;top:548px;width:300px;height:300px;display:flex;align-items:center;justify-content:center;font:400 128px/1 Anton;color:#111;letter-spacing:2px}
+#pres{position:absolute;right:-30px;bottom:0;height:930px;filter:drop-shadow(0 0 40px rgba(0,0,0,.7))}
+.card{position:absolute;left:40px;width:610px;padding:18px 26px 20px;border-radius:24px;background:#fff;box-shadow:0 18px 40px rgba(0,0,0,.65)}
+.card i{display:block;font:900 30px Mont;font-style:normal;letter-spacing:4px;color:#5b6475}
+.card b{display:block;font:400 76px/1.05 Anton;color:#111;letter-spacing:1px;white-space:nowrap}
+.card u{text-decoration:none;position:relative;color:#e11d2e;margin-left:16px}
+.card u:after{content:"";position:absolute;left:-9px;top:-6px;right:-9px;bottom:-4px;border:7px solid #ff2d2d;border-radius:50%;transform:rotate(-6deg)}
+#c1{top:1278px;transform:rotate(-3deg)}
+#c2{top:1470px;transform:rotate(2deg)}
+#p2{top:1690px;left:300px;background:#16a34a;font-size:44px}
+</style></head><body>
+<div id="grid"></div><div class="glow" id="gb"></div><div class="glow" id="gr"></div><div class="glow" id="gy"></div>
+<div class="pill" id="p1">WHICH ONE SHOULD YOU BUY?</div>
+<div class="big" id="t1">INTEL</div>
+<svg id="chip" viewBox="0 0 300 300">
+ <defs><linearGradient id="pin" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffe680"/><stop offset="1" stop-color="#c99a1c"/></linearGradient>
+ <linearGradient id="body" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#2a3142"/><stop offset="1" stop-color="#11151f"/></linearGradient>
+ <linearGradient id="die" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ffe14d"/><stop offset="1" stop-color="#f5b800"/></linearGradient></defs>
+ <g fill="url(#pin)">
+  <rect x="62" y="6" width="14" height="40" rx="4"/><rect x="98" y="6" width="14" height="40" rx="4"/><rect x="134" y="6" width="14" height="40" rx="4"/><rect x="170" y="6" width="14" height="40" rx="4"/><rect x="206" y="6" width="14" height="40" rx="4"/>
+  <rect x="62" y="254" width="14" height="40" rx="4"/><rect x="98" y="254" width="14" height="40" rx="4"/><rect x="134" y="254" width="14" height="40" rx="4"/><rect x="170" y="254" width="14" height="40" rx="4"/><rect x="206" y="254" width="14" height="40" rx="4"/>
+  <rect x="6" y="62" width="40" height="14" rx="4"/><rect x="6" y="98" width="40" height="14" rx="4"/><rect x="6" y="134" width="40" height="14" rx="4"/><rect x="6" y="170" width="40" height="14" rx="4"/><rect x="6" y="206" width="40" height="14" rx="4"/>
+  <rect x="254" y="62" width="40" height="14" rx="4"/><rect x="254" y="98" width="40" height="14" rx="4"/><rect x="254" y="134" width="40" height="14" rx="4"/><rect x="254" y="170" width="40" height="14" rx="4"/><rect x="254" y="206" width="40" height="14" rx="4"/>
+ </g>
+ <rect x="34" y="34" width="232" height="232" rx="26" fill="url(#body)" stroke="#000" stroke-width="8"/>
+ <rect x="64" y="64" width="172" height="172" rx="18" fill="url(#die)" stroke="#000" stroke-width="6"/>
+</svg>
+<div id="vs">VS</div>
+<div class="big" id="t2">AMD</div>
+<img id="pres" src="pres.png">
+<div class="card" id="c1"><i>INTEL</i><b>Core Ultra 7 265<u>K</u></b></div>
+<div class="card" id="c2"><i>AMD</i><b>Ryzen 7 9800<u>X3D</u></b></div>
+<div class="pill" id="p2">5 EASY STEPS</div>
+</body></html>
