@@ -3,7 +3,7 @@ from PIL import Image, ImageDraw
 A = '/home/user/rp/captures/part02/'; G = 'render/gp/'
 SCR = (0, 0, 1280, 720)
 WIZ = (0, 96, 683, 480)
-ZR = (560, 290, 1280, 695)
+ZR = (600, 290, 1280, 672)
 J = [  # name, source, crop box (16:9), rings [(x, y, w, h)] in screen pixels
  ('desk', A + '001_desk.png', SCR, []),
  ('winx', A + '002_winx.png', (60, 96, 1060, 659), []),
