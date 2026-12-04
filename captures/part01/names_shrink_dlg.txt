@@ -1,0 +1,66 @@
+﻿ControlType.Window | Disk Management | -8,44,1296,636
+ControlType.Pane | Console Embedded Window | 0,75,1280,574
+ControlType.Header | Header | 2,77,1276,19
+ControlType.HeaderItem | Volume | 2,77,121,19
+ControlType.HeaderItem | Layout | 139,77,60,19
+ControlType.HeaderItem | Type | 215,77,52,19
+ControlType.HeaderItem | File System | 283,77,70,19
+ControlType.HeaderItem | Status | 369,77,61,19
+ControlType.HeaderItem | Capacity | 446,77,80,19
+ControlType.HeaderItem | Free Space | 542,77,50,19
+ControlType.HeaderItem | % Free  | 608,77,75,19
+ControlType.DataItem | (Disk 0 partition 2) | 2,96,689,17
+ControlType.Text | (Disk 0 partition 2) | 4,96,120,17
+ControlType.Text | Simple | 131,96,76,17
+ControlType.Text | Basic | 207,96,68,17
+ControlType.Text | Healthy (EFI System Partition) | 361,96,77,17
+ControlType.Text | 99 MB | 438,96,96,17
+ControlType.Text | 99 MB | 534,96,66,17
+ControlType.Text | 100 % | 600,96,91,17
+ControlType.DataItem | Temp (D:) | 2,113,689,17
+ControlType.Text | Temp (D:) | 4,113,76,17
+ControlType.Text | Simple | 131,113,76,17
+ControlType.Text | Basic | 207,113,68,17
+ControlType.Text | NTFS | 275,113,86,17
+ControlType.Text | Healthy (Basic Data Partition) | 361,113,77,17
+ControlType.Text | 219.98 GB | 438,113,96,17
+ControlType.Text | 217.90 GB | 534,113,66,17
+ControlType.Text | 99 % | 600,113,91,17
+ControlType.DataItem | Windows (C:) | 2,130,689,17
+ControlType.Text | Windows (C:) | 4,130,95,17
+ControlType.Text | Simple | 131,130,76,17
+ControlType.Text | Basic | 207,130,68,17
+ControlType.Text | NTFS | 275,130,86,17
+ControlType.Text | Healthy (Boot, Page File, Crash Dump, Basic Data Partition) | 361,130,77,17
+ControlType.Text | 149.89 GB | 438,130,96,17
+ControlType.Text | 26.20 GB | 534,130,66,17
+ControlType.Text | 17 % | 600,130,91,17
+ControlType.Table | Graphical View | 2,328,1276,299
+ControlType.Header | Disk 0 | 7,338,94,89
+ControlType.Custom | Disk 0, Region  1 | 106,338,315,89
+ControlType.Custom | Disk 0, Region  2 | 421,338,818,89
+ControlType.Header | Disk 1 | 7,437,94,89
+ControlType.Custom | Disk 1, Region  1 | 106,437,1170,89
+ControlType.Pane | DMLegend | 2,627,1276,20
+ControlType.List | Console Embedded Window Results | 195,75,380,202
+ControlType.Header | Console Embedded Results Header | 197,77,376,24
+ControlType.TitleBar | Disk Management | 0,52,1280,23
+ControlType.Button | Minimize | 0,23,19,19
+ControlType.Button | Restore | 19,23,19,19
+ControlType.Button | Close | 38,23,19,19
+ControlType.MenuItem | File | 2,23,34,22
+ControlType.MenuItem | Action | 36,23,51,22
+ControlType.MenuItem | View | 87,23,41,22
+ControlType.MenuItem | Help | 128,23,41,22
+ControlType.Button | Back | 2,47,23,22
+ControlType.Button | Forward | 25,47,23,22
+ControlType.Button | Show/Hide Console Tree | 56,47,23,22
+ControlType.Button | Help | 87,47,23,22
+ControlType.Button | Show/Hide Action Pane | 110,47,23,22
+ControlType.Button | Settings | 141,47,23,22
+ControlType.TitleBar | Disk Management | 0,0,1280,23
+ControlType.MenuBar | System Menu Bar | 0,0,22,22
+ControlType.MenuItem | System | 0,0,22,22
+ControlType.Button | Minimize | 1139,0,47,22
+ControlType.Button | Restore | 1186,0,46,22
+ControlType.Button | Close | 1232,0,48,22

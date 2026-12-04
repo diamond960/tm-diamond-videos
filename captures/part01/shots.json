@@ -1,0 +1,209 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "desk",
+        "file":  "001_desk.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  2,
+        "rects":  {
+                      "dm":  null
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "dm: ",
+        "label":  "winx",
+        "file":  "002_winx.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "dm_open",
+        "file":  "003_dm_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  4,
+        "rects":  {
+                      "c":  {
+                                "y":  130,
+                                "w":  689,
+                                "h":  17,
+                                "name":  "Windows (C:)",
+                                "x":  2
+                            }
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "c: {\"y\":130,\"w\":689,\"h\":17,\"name\":\"Windows (C:)\",\"x\":2}",
+        "label":  "dm_c",
+        "file":  "004_dm_c.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  5,
+        "rects":  {
+                      "shrink":  null
+                  },
+        "cursor":  [
+                       346,
+                       138
+                   ],
+        "note":  "shrink: ",
+        "label":  "ctx_c",
+        "file":  "005_ctx_c.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       346,
+                       138
+                   ],
+        "note":  "",
+        "label":  "querying",
+        "file":  "006_querying.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  7,
+        "rects":  {
+                      "amt":  null
+                  },
+        "cursor":  [
+                       346,
+                       138
+                   ],
+        "note":  "",
+        "label":  "shrink_dlg",
+        "file":  "007_shrink_dlg.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  8,
+        "rects":  {
+                      "edit":  null,
+                      "btn":  null
+                  },
+        "cursor":  [
+                       346,
+                       138
+                   ],
+        "note":  "",
+        "label":  "shrink_typed",
+        "file":  "008_shrink_typed.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Disk Management",
+                   "x":  -8
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       346,
+                       138
+                   ],
+        "note":  "",
+        "label":  "dm_unalloc",
+        "file":  "009_dm_unalloc.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "This PC - File Explorer",
+                   "x":  -8
+               },
+        "i":  10,
+        "rects":  {
+                      "mf":  null
+                  },
+        "cursor":  [
+                       346,
+                       138
+                   ],
+        "note":  "myfiles: ",
+        "label":  "thispc",
+        "file":  "010_thispc.png"
+    }
+]
