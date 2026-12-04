@@ -34,12 +34,12 @@ function dcWin() {
 // each real screen: which step it belongs to, the keys to show under it, or one fact line
 const STEPH = ["NEW <span class='y'>PARTITION</span>", "DISK <span class='y'>MANAGEMENT</span>", "MAKE <span class='y'>SPACE</span>", "FREE <span class='y'>SPACE</span>",
   "NEW <span class='y'>VOLUME</span>", "YOUR <span class='y'>NEW DRIVE</span>"];
-const SH = { desk: 0, thispc: 5, winx: 1, winx_dm: 1, dm_open: 1, dm_parts: 1, dm_c: 2, ctx_shrink: 2, querying: 2, shrink_avail: 2, shrink_amt: 2, shrink_btn: 2,
+const SH = { desk: 0, thispc: 5, winx: 1, winx_dm: 1, dm_open: 1, dm_parts: 1, dm_c: 2, ctx_shrink: 2, querying: 2, shrink_avail: 2, shrink_amt: 2, shrink_all: 2, shrink_btn: 2,
   unalloc: 3, ctx_nsv: 3, wiz1: 4, wiz2: 4, wiz3: 4, wiz4: 4, wiz5: 4, dm_done: 5 };
 const KEYS = { winx: ["WIN", "X"] };
 const FACT = { winx_dm: "Click <span class='y'>Disk Management</span>", dm_open: "Built into Windows · <span class='y'>free</span>", dm_parts: "Each box = <span class='y'>a partition</span>",
   dm_c: "Right-click <span class='y'>C:</span>", ctx_shrink: "Choose <span class='y'>Shrink Volume</span>", querying: "Checking free space… <span class='y'>wait</span>",
-  shrink_avail: "The most you can take: <span class='y'>5,799 MB</span>", shrink_amt: "<span class='y'>1,024 MB = 1 GB</span>", shrink_btn: "Click <span class='y'>Shrink</span> · files stay safe",
+  shrink_avail: "The most you can take: <span class='y'>5,799 MB</span>", shrink_amt: "<span class='y'>1,024 MB = 1 GB</span>", shrink_all: "All of it: <span class='y'>5,799 MB = 5.66 GB</span>", shrink_btn: "Click <span class='y'>Shrink</span> · files stay safe",
   unalloc: "Black bar = <span class='y'>Unallocated</span>", ctx_nsv: "Choose <span class='y'>New Simple Volume</span>", wiz1: "Click <span class='y'>Next</span>",
   wiz2: "Keep the full size → <span class='y'>Next</span>", wiz3: "Drive letter: <span class='y'>E</span>", wiz4: "NTFS + a name: <span class='y'>My Files</span>",
   wiz5: "Click <span class='y'>Finish</span>", dm_done: "New drive: <span class='y'>My Files (E:)</span>", thispc: "This PC → <span class='y'>My Files (E:)</span>" };

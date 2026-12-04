@@ -31,7 +31,7 @@ seg("f2", [
  ("x", "Right-click your C drive, and choose Shrink Volume.", [SHOT("dm_c", W("rightclick", -0.2)), SHOT("ctx_shrink", W("choose", -0.2), snd=P)], 0.2),
  ("x", "Windows checks how much space it can safely free up. This can take a minute.", [SHOT("querying", W("windows", -0.2), snd=P)], 0.2),
  ("x", "It shows the most you can take. Type the amount you want, in megabytes.", [SHOT("shrink_avail", W("shows", -0.2), snd=P), SHOT("shrink_amt", W("type", -0.2), snd=P)], 0.2),
- ("x", "Here I'm using all of it, almost six gigabytes. Then click Shrink. Your files on C are not deleted.", [SHOT("shrink_btn", W("then", -0.2), snd=P)], 0.3),
+ ("x", "Here I'm using all of it, almost six gigabytes. Then click Shrink. Your files on C are not deleted.", [SHOT("shrink_all", W("here", -0.2)), SHOT("shrink_btn", W("then", -0.2), snd=P)], 0.3),
 ], n=2, b1="STEP 2", name="Make space")
 seg("f3", [
  ("t", "Step three: find your free space.", [SHOT("unalloc", B(-0.3))], 0.2),

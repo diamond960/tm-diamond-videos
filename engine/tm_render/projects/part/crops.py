@@ -15,6 +15,7 @@ J = [  # name, source, crop box (16:9), rings [(x, y, w, h)] in screen pixels
  ('querying', A + '008_querying.png', (240, 150, 1040, 600), []),
  ('shrink_avail', A + '010_shrink_typed.png', (330, 150, 950, 499), [(420, 246, 442, 30)]),
  ('shrink_amt', A + '010_shrink_typed.png', (330, 150, 950, 499), [(420, 275, 442, 34)]),
+ ('shrink_all', A + '010_shrink_typed.png', (330, 150, 950, 499), [(420, 275, 442, 34)]),
  ('shrink_btn', A + '010_shrink_typed.png', (330, 150, 950, 499), [(680, 448, 98, 31)]),
  ('unalloc', A + '011_dm_unalloc.png', ZR, [(846, 334, 396, 96)]),
  ('ctx_nsv', A + '014_ctx_un_hover.png', ZR, [(1043, 369, 225, 30)]),
