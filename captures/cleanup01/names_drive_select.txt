@@ -1,0 +1,11 @@
+﻿ControlType.Button | OK | 555,370,75,23
+ControlType.Button | Exit | 649,370,75,23
+ControlType.Text | Select the drive you want to clean up. | 508,294,264,13
+ControlType.Text | Drives: | 508,315,74,13
+ControlType.ComboBox | Drives: | 507,333,261,24
+ControlType.List | Drives: | 0,24,261,90
+ControlType.ListItem | Windows (C:) | 1,25,259,16
+ControlType.ListItem | Temp (D:) | 1,41,259,16
+ControlType.Button | Drop Down Button | 752,334,15,22
+ControlType.TitleBar | Disk Cleanup : Drive Selection | 487,258,306,23
+ControlType.Button | Close | 760,251,34,30

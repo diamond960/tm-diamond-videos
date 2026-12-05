@@ -1,0 +1,148 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "desk",
+        "file":  "001_desk.png"
+    },
+    {
+        "fg":  {
+                   "y":  432,
+                   "w":  427,
+                   "h":  236,
+                   "title":  "Run",
+                   "x":  8
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "run_open",
+        "file":  "002_run_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  432,
+                   "w":  427,
+                   "h":  236,
+                   "title":  "Run",
+                   "x":  8
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "run_typed",
+        "file":  "003_run_typed.png"
+    },
+    {
+        "fg":  {
+                   "y":  250,
+                   "w":  322,
+                   "h":  172,
+                   "title":  "Disk Cleanup : Drive Selection",
+                   "x":  479
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "drive_select",
+        "file":  "004_drive_select.png"
+    },
+    {
+        "fg":  {
+                   "y":  156,
+                   "w":  389,
+                   "h":  461,
+                   "title":  "Disk Cleanup for Windows (C:)",
+                   "x":  156
+               },
+        "i":  5,
+        "rects":  {
+                      "list":  {
+                                   "y":  266,
+                                   "w":  332,
+                                   "h":  16,
+                                   "name":  "Files to delete:",
+                                   "x":  185
+                               }
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "list: {\"y\":266,\"w\":332,\"h\":16,\"name\":\"Files to delete:\",\"x\":185}",
+        "label":  "cleanup_list",
+        "file":  "005_cleanup_list.png"
+    },
+    {
+        "fg":  {
+                   "y":  156,
+                   "w":  389,
+                   "h":  461,
+                   "title":  "Disk Cleanup for Windows (C:)",
+                   "x":  156
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "cleanup_list_end",
+        "file":  "006_cleanup_list_end.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       494,
+                       590
+                   ],
+        "note":  "",
+        "label":  "after_cancel",
+        "file":  "007_after_cancel.png"
+    }
+]

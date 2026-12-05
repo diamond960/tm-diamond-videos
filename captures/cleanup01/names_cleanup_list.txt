@@ -1,0 +1,60 @@
+﻿ControlType.Button | OK | 375,579,75,23
+ControlType.Button | Cancel | 456,579,75,23
+ControlType.TabItem | Disk Cleanup | 172,196,75,18
+ControlType.Text | You can use Disk Cleanup to free up to 20.3 MB of disk space on Windows (C:). | 227,227,290,34
+ControlType.Text | Files to delete: | 185,266,332,16
+ControlType.DataGrid | Files to delete: | 185,286,332,93
+ControlType.ScrollBar | Vertical Scroll Bar | 498,288,17,89
+ControlType.Button | Back by small amount | 498,288,17,17
+ControlType.Thumb | Thumb | 498,305,17,28
+ControlType.Button | Forward by large amount | 498,333,17,27
+ControlType.Button | Forward by small amount | 498,360,17,17
+ControlType.DataItem | Microsoft Defender Antivirus | 187,288,311,17
+ControlType.CheckBox | Microsoft Defender Antivirus | 185,288,22,17
+ControlType.Text | Microsoft Defender Antivirus | 209,288,211,17
+ControlType.Text | 11.6 MB | 420,288,78,17
+ControlType.DataItem | Downloaded Program Files | 187,305,311,17
+ControlType.CheckBox | Downloaded Program Files | 185,305,22,17
+ControlType.Text | Downloaded Program Files | 209,305,211,17
+ControlType.Text | 0 bytes | 420,305,78,17
+ControlType.DataItem | Temporary Internet Files | 187,322,311,17
+ControlType.CheckBox | Temporary Internet Files | 185,322,22,17
+ControlType.Text | Temporary Internet Files | 209,322,211,17
+ControlType.Text | 0 bytes | 420,322,78,17
+ControlType.DataItem | DirectX Shader Cache | 187,339,311,17
+ControlType.CheckBox | DirectX Shader Cache | 185,339,22,17
+ControlType.Text | DirectX Shader Cache | 209,339,211,17
+ControlType.Text | 8.00 KB | 420,339,78,17
+ControlType.DataItem | Delivery Optimization Files | 187,356,311,17
+ControlType.CheckBox | Delivery Optimization Files | 185,356,22,17
+ControlType.Text | Delivery Optimization Files | 209,356,211,17
+ControlType.Text | 0 bytes | 420,356,78,17
+ControlType.DataItem | Device driver packages | 187,373,311,17
+ControlType.CheckBox | Device driver packages | 185,373,22,17
+ControlType.Text | Device driver packages | 209,373,211,17
+ControlType.Text | 0 bytes | 420,373,78,17
+ControlType.DataItem | Language Resource Files | 187,390,311,17
+ControlType.CheckBox | Language Resource Files | 185,390,22,17
+ControlType.Text | Language Resource Files | 209,390,211,17
+ControlType.Text | 0 bytes | 420,390,78,17
+ControlType.DataItem | Recycle Bin | 187,407,311,17
+ControlType.CheckBox | Recycle Bin | 185,407,22,17
+ControlType.Text | Recycle Bin | 209,407,211,17
+ControlType.Text | 0 bytes | 420,407,78,17
+ControlType.DataItem | Temporary files | 187,424,311,17
+ControlType.CheckBox | Temporary files | 185,424,22,17
+ControlType.Text | Temporary files | 209,424,211,17
+ControlType.Text | 4.65 MB | 420,424,78,17
+ControlType.DataItem | Thumbnails | 187,441,311,17
+ControlType.CheckBox | Thumbnails | 185,441,22,17
+ControlType.Text | Thumbnails | 209,441,211,17
+ControlType.Text | 4.01 MB | 420,441,78,17
+ControlType.Group | Description | 185,406,332,153
+ControlType.Text | Non critical files used by Microsoft Defender Antivirus | 194,426,311,98
+ControlType.Text | Total amount of disk space you gain: | 185,387,222,16
+ControlType.Text | 4.01 MB | 396,387,113,15
+ControlType.TabItem | More Options | 247,196,75,18
+ControlType.TitleBar | Disk Cleanup for Windows (C:) | 164,164,373,23
+ControlType.MenuBar | System Menu Bar | 164,164,22,22
+ControlType.MenuItem | System | 164,164,22,22
+ControlType.Button | Close | 504,157,34,30
