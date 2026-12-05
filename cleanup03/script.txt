@@ -1,0 +1,4 @@
+Free up space on your C drive in seconds.
+Press Windows and R. Type cleanmgr. Press Enter.
+Tick what you want to delete.
+Follow TM Diamond for more.
