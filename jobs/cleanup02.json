@@ -1,9 +1,0 @@
-{
- "out": "cleanup02/voice",
- "tts": {
-  "engine": "kokoro",
-  "voice": "am_michael",
-  "speed": 1.0,
-  "text": "Is your C drive almost full? Windows has a free cleanup tool built in, and it's been there for years.\nPress Windows and R together. Type cleanmgr, then press Enter.\nDisk Cleanup opens and asks which drive to clean. Your C drive is already selected, so press Enter.\nWindows checks the drive. This takes a few seconds.\nNow you see the list. Each line is a type of file Windows can remove, and its size is on the right.\nTick the box next to each type you want to remove. Click a line, and the description box explains what it is.\nLook at the total at the bottom. That's how much space you get back.\nOnly tick a box when you know what it is. Never tick Recycle Bin unless you're sure you don't need what's in it.\nI'm pressing Cancel in this video, so nothing gets deleted.\nWhen you're ready on your own PC, click OK, then confirm the delete.\nKnow someone whose PC is always full? Send them this video.\nSave this, and follow T M Diamond."
- }
-}
