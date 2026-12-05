@@ -1,0 +1,4 @@
+Is your C drive full? Press Windows and R, type cleanmgr, and press Enter.
+Temporary files: safe to delete. Windows and your apps make new ones when they need them.
+Recycle Bin: this erases those files for good, so only tick it if you don't need them.
+Click OK. Follow for more videos.
