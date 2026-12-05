@@ -5,6 +5,10 @@ Add-Type @"
 using System; using System.Runtime.InteropServices;
 public class W3 { [DllImport("user32.dll")] public static extern bool ShowWindow(IntPtr h, int c); }
 "@
+function Wait-For([string]$Pattern, [int]$Secs = 120) {
+  for ($i = 0; $i -lt $Secs; $i += 2) { $r = Find-Anywhere $Pattern; if ($r) { return $r }; Start-Sleep -Seconds 2 }
+  return $null
+}
 function Hide-Agent2 {
   Get-Process | Where-Object { $_.MainWindowHandle -ne 0 -and $_.MainWindowTitle -match 'hosted-compute-agent|runner|actions' } |
     ForEach-Object { [void][W3]::ShowWindow($_.MainWindowHandle, 0); Write-Host "hid $($_.ProcessName)" }
