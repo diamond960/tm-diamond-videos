@@ -1,0 +1,9 @@
+{
+ "out": "cleanup04/voice",
+ "tts": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 1.05,
+  "text": "Press Windows and R, type cleanmgr, press Enter.\nTemporary files: safe to delete. Windows makes new ones when it needs them.\nRecycle Bin: erases files for good, so only tick it if you don't need them.\nClick OK. Follow for more videos."
+ }
+}
