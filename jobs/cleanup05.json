@@ -1,9 +1,0 @@
-{
- "out": "cleanup05/voice",
- "tts": {
-  "engine": "kokoro",
-  "voice": "am_michael",
-  "speed": 1.0,
-  "text": "Is your C drive full? Press Windows and R, type cleanmgr, and press Enter.\nTemporary files: safe to delete. Windows and your apps make new ones when they need them.\nThumbnails: small preview pictures of your files. Windows rebuilds them automatically.\nRecycle Bin: deleting it erases those files for good, so only tick it if you don't need what's in it.\nTick what you want, click OK, and that's it. Follow for more videos."
- }
-}
