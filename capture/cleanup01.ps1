@@ -14,7 +14,7 @@ function Hide-Agent2 {
     ForEach-Object { [void][W3]::ShowWindow($_.MainWindowHandle, 0); Write-Host "hid $($_.ProcessName)" }
 }
 
-Init-Capture 'cleanup01' 1280 720
+Init-Capture 'cleanup02' 1920 1080
 Set-DarkMode
 Hide-Agent2
 Shot 'desk'
