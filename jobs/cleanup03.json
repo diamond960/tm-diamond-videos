@@ -1,9 +1,0 @@
-{
- "out": "cleanup03/voice",
- "tts": {
-  "engine": "kokoro",
-  "voice": "am_michael",
-  "speed": 1.05,
-  "text": "Free up space on your C drive in seconds.\nPress Windows and R. Type cleanmgr. Press Enter.\nTick what you want to delete.\nFollow TM Diamond for more."
- }
-}
