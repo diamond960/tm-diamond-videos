@@ -1,0 +1,9 @@
+{
+ "out": "cleanup06/voice",
+ "tts": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "speed": 0.93,
+  "text": "Is your C drive full? Windows has a free tool that can clean it. Press Windows and R together. Type cleanmgr, then press Enter. Choose the C drive and press Enter. Windows checks the drive for a few seconds.\nNow you see the list. Each line is a type of file, and its size is on the right.\nTemporary files: scratch files left behind by apps. Safe to delete.\nThumbnails: small preview pictures of your files. Windows rebuilds them automatically.\nTemporary Internet Files: your browser's cache. Websites load again when you visit them.\nDelivery Optimization Files: update pieces Windows shared from your PC. Safe to delete.\nRecycle Bin: deleting it erases those files for good. Only tick it if you don't need what's in it.\nIf you're not sure what a line is, leave it unticked. Click OK, and your drive gets space back. Follow TM Diamond for more videos."
+ }
+}
