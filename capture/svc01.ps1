@@ -4,11 +4,20 @@
 # description and startup type, then Cancel. Nothing is changed.
 Add-Type @"
 using System; using System.Runtime.InteropServices;
-public class W2 { [DllImport("user32.dll")] public static extern bool ShowWindow(IntPtr h, int c); }
+public class W2 {
+  [DllImport("user32.dll")] public static extern bool ShowWindow(IntPtr h, int c);
+  [DllImport("user32.dll")] public static extern bool MoveWindow(IntPtr h, int x, int y, int w, int hh, bool r);
+}
 "@
+$SW_MAXIMIZE = 3
 function Hide-Agent {
   Get-Process | Where-Object { $_.MainWindowHandle -ne 0 -and $_.MainWindowTitle -match 'hosted-compute-agent|runner|actions' } |
     ForEach-Object { [void][W2]::ShowWindow($_.MainWindowHandle, 0); Write-Host "hid $($_.ProcessName)" }
+}
+function Maximize-Services {
+  # the Services console (mmc) window: make it fill the screen so the text is readable
+  Get-Process mmc -ErrorAction SilentlyContinue | Where-Object { $_.MainWindowHandle -ne 0 -and $_.MainWindowTitle -match 'Services' } |
+    ForEach-Object { [void][W2]::ShowWindow($_.MainWindowHandle, $SW_MAXIMIZE); Write-Host "maximized $($_.MainWindowTitle)" }
 }
 function Click-Btn([string]$Pattern) {
   $b = Find-RectLike $Pattern 'Button'
@@ -16,8 +25,15 @@ function Click-Btn([string]$Pattern) {
   if ($b) { $c = Center $b; Click $c[0] $c[1]; Start-Sleep -Seconds 2 } else { Write-Host "no button $Pattern" }
   return $b
 }
-function Wait-For([string]$Pattern, [int]$Secs = 60) {
-  for ($i = 0; $i -lt $Secs; $i += 2) { $r = Find-Anywhere $Pattern; if ($r) { return $r }; Start-Sleep -Seconds 2 }
+# bounded wait: give up after $Secs so one stuck search cannot hold the runner
+function Wait-For([string]$Pattern, [int]$Secs = 30) {
+  $sw = [System.Diagnostics.Stopwatch]::StartNew()
+  while ($sw.Elapsed.TotalSeconds -lt $Secs) {
+    $r = Find-RectLike $Pattern
+    if ($r) { return $r }
+    Start-Sleep -Seconds 2
+  }
+  Write-Host "gave up waiting for $Pattern"
   return $null
 }
 
@@ -32,11 +48,12 @@ Shot 'run_dialog'
 [System.Windows.Forms.SendKeys]::SendWait('services.msc{ENTER}')
 Start-Sleep -Seconds 6
 Hide-Agent
-Dump-Names 'services_open'
+Maximize-Services
+Start-Sleep -Seconds 2
 Shot 'services_open'
 
-# 2) find Print Spooler in the list and select it
-$ps = Wait-For 'Print Spooler' 40
+# 2) find Print Spooler in the list and select it (bounded search, no full name dump)
+$ps = Wait-For 'Print Spooler' 30
 Shot 'services_find' @{ ps = $ps } ("spooler: " + ($ps | ConvertTo-Json -Compress))
 if ($ps) { $c = Center $ps; Click $c[0] $c[1]; Start-Sleep -Seconds 2 }
 Shot 'services_selected' @{ ps = $ps }
@@ -46,17 +63,14 @@ if ($ps) {
   $c = Center $ps; Move-To $c[0] $c[1]; [W]::mouse_event(0x0008, 0, 0, 0, [IntPtr]::Zero); Start-Sleep -Milliseconds 60; [W]::mouse_event(0x0010, 0, 0, 0, [IntPtr]::Zero)
   Start-Sleep -Milliseconds 1200
 }
-$pr = Find-Anywhere '^Properties'
-if (-not $pr) { [System.Windows.Forms.SendKeys]::SendWait('+{F10}'); Start-Sleep -Milliseconds 800; $pr = Find-Anywhere '^Properties' }
+$pr = Find-RectLike '^Properties'
+if (-not $pr) { [System.Windows.Forms.SendKeys]::SendWait('+{F10}'); Start-Sleep -Milliseconds 800; $pr = Find-RectLike '^Properties' }
 Shot 'ctx_service' @{ pr = $pr }
 if ($pr) { $c = Center $pr; Move-To $c[0] $c[1]; Start-Sleep -Milliseconds 600; Click $c[0] $c[1] }
 Start-Sleep -Seconds 3
 
 # 4) the Properties window: name, description, startup type
-Dump-Names 'svc_props'
 Shot 'svc_props'
-$dl = Find-Anywhere 'Startup type'
-Shot 'svc_startup' @{ dl = $dl }
 
 # 5) Cancel, so nothing is changed
 Click-Btn '^Cancel$' | Out-Null
