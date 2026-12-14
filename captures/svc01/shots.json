@@ -41,11 +41,11 @@
     },
     {
         "fg":  {
-                   "y":  60,
-                   "w":  820,
-                   "h":  600,
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
                    "title":  "Services",
-                   "x":  80
+                   "x":  -8
                },
         "i":  3,
         "rects":  {
@@ -61,102 +61,62 @@
     },
     {
         "fg":  {
-                   "y":  60,
-                   "w":  820,
-                   "h":  600,
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
                    "title":  "Services",
-                   "x":  80
+                   "x":  -8
                },
         "i":  4,
         "rects":  {
-                      "ps":  null
+
                   },
         "cursor":  [
-                       640,
-                       360
+                       589,
+                       136
                    ],
-        "note":  "spooler: ",
+        "note":  "",
         "label":  "services_find",
         "file":  "004_services_find.png"
     },
     {
         "fg":  {
-                   "y":  60,
-                   "w":  820,
-                   "h":  600,
-                   "title":  "Services",
-                   "x":  80
+                   "y":  99,
+                   "w":  420,
+                   "h":  475,
+                   "title":  "Print Spooler Properties (Local Computer)",
+                   "x":  430
                },
         "i":  5,
         "rects":  {
-                      "ps":  null
-                  },
-        "cursor":  [
-                       640,
-                       360
-                   ],
-        "note":  "",
-        "label":  "services_selected",
-        "file":  "005_services_selected.png"
-    },
-    {
-        "fg":  {
-                   "y":  60,
-                   "w":  820,
-                   "h":  600,
-                   "title":  "Services",
-                   "x":  80
-               },
-        "i":  6,
-        "rects":  {
-                      "pr":  null
-                  },
-        "cursor":  [
-                       640,
-                       360
-                   ],
-        "note":  "",
-        "label":  "ctx_service",
-        "file":  "006_ctx_service.png"
-    },
-    {
-        "fg":  {
-                   "y":  60,
-                   "w":  820,
-                   "h":  600,
-                   "title":  "Services",
-                   "x":  80
-               },
-        "i":  7,
-        "rects":  {
 
                   },
         "cursor":  [
-                       640,
-                       360
+                       589,
+                       136
                    ],
         "note":  "",
         "label":  "svc_props",
-        "file":  "007_svc_props.png"
+        "file":  "005_svc_props.png"
     },
     {
         "fg":  {
-                   "y":  60,
-                   "w":  820,
-                   "h":  600,
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
                    "title":  "Services",
-                   "x":  80
+                   "x":  -8
                },
-        "i":  8,
+        "i":  6,
         "rects":  {
 
                   },
         "cursor":  [
-                       640,
-                       360
+                       589,
+                       136
                    ],
         "note":  "",
         "label":  "services_end",
-        "file":  "008_services_end.png"
+        "file":  "006_services_end.png"
     }
 ]
