@@ -25,16 +25,16 @@ Get-Process SystemSettings -ErrorAction SilentlyContinue | Stop-Process -Force; 
 
 # 2. Start > Power (the menu is only opened, never clicked)
 [System.Windows.Forms.SendKeys]::SendWait('^{ESC}'); Start-Sleep -Seconds 4
-$p = Find-Anywhere '^Power$'; Shot 'start' @{ power = $p }
+$p = Find-Anywhere '^Power'; if (-not $p) { $p = @{ x = 872; y = 611; w = 32; h = 32; name = 'Power icon' } }; Shot 'start' @{ power = $p }
 if ($p) { $c = Center $p; Click $c[0] $c[1]; Start-Sleep -Seconds 2 }
-$s = Find-Anywhere '^Shut down$'; Shot 'power_menu' @{ power = $p; shut = $s }
+Shot 'power_menu0'; $s = Find-Anywhere '^Shut down'; Shot 'power_menu' @{ power = $p; shut = $s }
 [System.Windows.Forms.SendKeys]::SendWait('{ESC}'); Start-Sleep -Milliseconds 600; [System.Windows.Forms.SendKeys]::SendWait('{ESC}'); Start-Sleep -Seconds 1
 
 # 3. Device Manager > Network adapters
 Start-Process devmgmt.msc; Start-Sleep -Seconds 5
 $h = [W]::GetForegroundWindow(); [void][W2]::ShowWindow($h, 3); Start-Sleep -Seconds 1
-$n = Find-RectLike '^Network adapters$'; if ($n) { $c = Center $n; Click $c[0] $c[1]; Start-Sleep -Milliseconds 500; [System.Windows.Forms.SendKeys]::SendWait('{RIGHT}'); Start-Sleep -Seconds 1 }
-$n = Find-RectLike '^Network adapters$'; Shot 'devmgr' @{ net = $n }
+$netr = Find-RectLike '^Network adapters$'; if ($netr) { $c = Center $netr; Click $c[0] $c[1]; Start-Sleep -Milliseconds 500; [System.Windows.Forms.SendKeys]::SendWait('{RIGHT}'); Start-Sleep -Seconds 1 }
+$netr = Find-RectLike '^Network adapters$'; Shot 'devmgr' @{ net = $netr }
 Get-Process mmc -ErrorAction SilentlyContinue | Stop-Process -Force; Start-Sleep -Seconds 1
 
 # 4. Windows + R > msinfo32 > System Model
