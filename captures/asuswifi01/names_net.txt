@@ -1,0 +1,47 @@
+﻿ControlType.Window | Settings | 660,1,188,32
+ControlType.Button | Minimize Settings | 710,1,46,32
+ControlType.Button | Maximize Settings | 756,1,46,32
+ControlType.Button | Close Settings | 802,1,46,32
+ControlType.Window | Settings | 48,1,800,632
+ControlType.Text | Settings | 98,17,562,16
+ControlType.Edit | Search box, Find a setting | 236,9,424,32
+ControlType.Button | Back | 52,7,40,36
+ControlType.Button | runneradmin Local Account | 53,50,290,75
+ControlType.Image | User profile picture | 64,58,60,60
+ControlType.Text | runneradmin | 136,71,83,19
+ControlType.Text | Local Account | 136,90,83,16
+ControlType.ListItem | System | 64,144,280,36
+ControlType.ListItem | Bluetooth & devices | 64,184,280,36
+ControlType.ListItem | Network & internet | 64,224,280,36
+ControlType.ListItem | Personalization | 64,264,280,36
+ControlType.ListItem | Apps | 64,304,280,36
+ControlType.ListItem | Accounts | 64,344,280,36
+ControlType.ListItem | Time & language | 64,384,280,36
+ControlType.ListItem | Accessibility | 64,424,280,36
+ControlType.ListItem | Privacy & security | 64,464,280,36
+ControlType.ListItem | Windows Update | 64,504,280,36
+ControlType.Button | Network & internet | 373,55,246,38
+ControlType.Text | Network & internet | 373,55,246,38
+ControlType.ListItem | Ethernet | 369,130,458,71
+ControlType.Group | Ethernet | 372,131,452,69
+ControlType.Text | Ethernet | 431,148,52,19
+ControlType.Text | Authentication, IP and DNS settings, metered network | 431,167,293,16
+ControlType.ListItem | VPN | 369,202,458,71
+ControlType.Group | VPN | 372,203,452,69
+ControlType.Text | VPN | 431,220,28,19
+ControlType.Text | Add, connect, manage | 431,239,122,16
+ControlType.ListItem | Proxy | 369,274,458,71
+ControlType.Group | Proxy | 372,275,452,69
+ControlType.Text | Proxy | 431,292,35,19
+ControlType.Text | Proxy server for Wi-Fi and Ethernet connections | 431,311,258,16
+ControlType.ListItem | Dial-up | 369,346,458,71
+ControlType.Group | Dial-up | 372,347,452,69
+ControlType.Text | Dial-up | 431,364,46,19
+ControlType.Text | Set up a dial-up internet connection | 431,383,196,16
+ControlType.ListItem | Advanced network settings | 369,418,458,71
+ControlType.Group | Advanced network settings | 372,419,452,69
+ControlType.Text | Advanced network settings | 431,436,168,19
+ControlType.Text | View all network adapters, network reset | 431,455,220,16
+ControlType.TitleBar | Settings | 48,8,800,23
+ControlType.MenuBar | System Menu Bar | 48,8,22,22
+ControlType.MenuItem | System | 48,8,22,22
