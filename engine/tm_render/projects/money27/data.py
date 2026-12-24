@@ -14,7 +14,7 @@ def TX(page, at): return [CL("gp", at), OP("tx", at), S("tx", page, at)]
 def C(k, n, at): return S(k, str(n), at, snd="pop")
 def DONE(n, at): return S("done", str(n), at, snd="ding")
 def TK(n): return [*TX(f"q{n}", B(-0.35))]
-HK = [{"y": 34, "h": '<span class="anton wh" style="font-size:108px">8 WEBSITES THAT SAY THEY PAY</span>', "t": 0},
+HK = [{"y": 34, "h": '<span class="anton wh" style="font-size:92px">8 WEBSITES THAT SAY THEY PAY</span>', "t": 0},
       {"y": 158, "h": '<span class="anton yel" style="font-size:176px">ONE IS A TRAP</span>', "t": 0.35}]
 seg("hook", [
  ("i", "Eight websites. All of them say they'll pay you to work online. Seven are real. One will take your money.", [S("tx", "wall", B(0.0))]),
