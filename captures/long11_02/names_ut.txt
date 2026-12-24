@@ -1,0 +1,302 @@
+﻿ControlType.Pane | Get Paid to Test | Make Money Online | Side Hustle Ideas - Microsoft Edge | 0,0,1280,672
+ControlType.Button | Minimize | 1142,0,46,40
+ControlType.Button | Restore | 1188,0,46,40
+ControlType.Button | Close | 1234,0,46,40
+ControlType.ToolBar | App bar | 0,40,1280,40
+ControlType.Button | Back | 0,44,36,32
+ControlType.Button | Refresh | 40,44,32,32
+ControlType.Button | View site information | 80,48,24,24
+ControlType.Edit | Address and search bar | 104,48,929,24
+ControlType.Button | Enter Reading mode (F9) | 1037,48,24,24
+ControlType.Button | Add this page to favorites (Ctrl+D) | 1065,48,24,24
+ControlType.Button | Favorites | 1097,44,32,32
+ControlType.Button | Profile 1 Profile, Please sign in | 1133,44,32,32
+ControlType.Button | Settings and more (Alt+F) | 1169,44,36,32
+ControlType.Button | Chat | 1205,44,71,32
+ControlType.Text | For quick access, place your favorites here on the favorites bar. | 197,66,386,28
+ControlType.Hyperlink | Manage favorites now | 587,66,122,28
+ControlType.Document | Get Paid to Test | Make Money Online | Side Hustle Ideas | 4,80,1272,588
+ControlType.Group | Toggle | 160,89,247,30
+ControlType.Text | Toggle | 159,88,2,1
+ControlType.ListItem | GET INSIGHTS | 162,91,111,26
+ControlType.Hyperlink | GET INSIGHTS | 162,91,111,26
+ControlType.ListItem | GET PAID TO TEST | 272,91,133,26
+ControlType.Hyperlink | GET PAID TO TEST | 272,91,133,26
+ControlType.Group | Utility GPTT | 810,89,217,30
+ControlType.Text | Utility GPTT | 809,88,2,2
+ControlType.ListItem | UserTesting for businesses | 822,89,205,30
+ControlType.Hyperlink | UserTesting for businesses | 822,89,205,30
+ControlType.Image | Icons for top navigation use ONLY | 826,93,21,22
+ControlType.ListItem | Select LanguageEN | 1026,88,79,32
+ControlType.Button | Select Language EN  | 1042,88,63,32
+ControlType.Hyperlink | Home | 160,136,157,58
+ControlType.Image | Home | 160,136,157,58
+ControlType.Group | Main navigation GPTT | 403,129,530,65
+ControlType.Text | Main navigation GPTT | 402,128,2,2
+ControlType.ListItem | How it worksHow it works | 403,129,114,65
+ControlType.Hyperlink | How it works How it works | 403,129,98,65
+ControlType.ListItem | FAQsFAQs | 516,129,74,65
+ControlType.Hyperlink | FAQs FAQs | 532,129,42,65
+ControlType.ListItem | SupportSupport | 589,129,79,65
+ControlType.Hyperlink | Support Support | 605,129,63,65
+ControlType.Group | GPTT - CTA | 1019,141,86,41
+ControlType.Text | GPTT - CTA | 1018,140,2,2
+ControlType.ListItem | Sign In | 1019,141,86,41
+ControlType.Hyperlink | Sign In  | 1019,141,86,41
+ControlType.Text | GET PAID TO TEST | 160,270,147,22
+ControlType.Text | Boost your monthly income in your free time | 160,321,433,309
+ControlType.Text | Try the ultimate side hustle. It’s easy, fast, and simple. Share your perspective on products and experiences and make money online from the comfort of your home. | 160,656,396,106
+ControlType.Text | Email  | 180,790,41,17
+ControlType.Text | * | 220,790,6,17
+ControlType.Edit | Email address | 160,799,393,45
+ControlType.Text | I have read and agree with the  | 184,858,256,22
+ControlType.Hyperlink | Terms of Use | 184,858,328,50
+ControlType.Text |  and our  | 216,886,73,22
+ControlType.Hyperlink | Privacy Policy. | 288,886,120,22
+ControlType.CheckBox | I have read and agree with the Terms of Use and our Privacy Policy. | 160,860,17,17
+ControlType.Button | Get started  | 424,804,124,35
+ControlType.Image | Hero image for Get paid to test page | 672,273,433,306
+ControlType.Text | How it works | 496,1045,273,59
+ControlType.Text | Influence the biggest brands, latest technologies, and innovative companies while earning money online in your spare time. | 171,1130,923,50
+ControlType.TabItem | Apply  | 160,1215,473,81
+ControlType.Image | perception icon | 188,1251,33,33
+ControlType.Group | perception icon Apply  | 228,1303,405,169
+ControlType.Text | Submit your email and take a quick practice test to join our global network of trusted contributors | 244,1322,366,78
+ControlType.Hyperlink | Learn more  | 244,1403,111,45
+ControlType.Pane | perception icon Apply  | 738,1215,367,597
+ControlType.Image | Images for GPTT page, How it works Section, Vertical Tab Component | 738,1395,367,237
+ControlType.TabItem | Browse  | 160,1472,473,105
+ControlType.Image | search icon | 188,1508,33,33
+ControlType.TabItem | Test  | 160,1585,473,105
+ControlType.Image | Monitor 3 - User icon | 188,1621,33,33
+ControlType.TabItem | Make money online  | 160,1698,473,105
+ControlType.Image | Charitable Giving icon | 188,1734,33,33
+ControlType.Text | Earning opportunities | 160,1891,945,59
+ControlType.Text | Join our network to access multiple ways to make money and contribute to better products and experiences. | 234,1975,797,20
+ControlType.Image | ICON-light-objectives-256x256.png | 227,2046,89,89
+ControlType.Text | Surveys | 227,2154,88,29
+ControlType.Text | Simply answer a set of questions without screen, audio, or video recordings. Complete on any device for a flexible way to earn! | 227,2197,369,78
+ControlType.Image | Monitor + phone icon | 661,2046,89,89
+ControlType.Text | Recorded tests | 661,2154,163,29
+ControlType.Text | Complete tasks while speaking your thoughts aloud, with screen, audio, and sometimes video recordings. Tests are taken on mobile or desktop devices on your own time. | 661,2197,370,134
+ControlType.Image | chat icon | 444,2408,89,89
+ControlType.Text | Live Conversations | 444,2516,201,29
+ControlType.Text | Chat with a UserTesting customer via video call. During this designated time, share your thoughts about products or experiences. | 444,2559,367,78
+ControlType.Text | Test for world-class organizations | 274,2737,717,59
+ControlType.Group | Logo Bar List | 80,2875,1105,41
+ControlType.Image | UserTesting customer logo | 180,2878,151,35
+ControlType.Image | UserTesting customer logo | 362,2878,151,35
+ControlType.Image | Canva logo | 558,2875,124,41
+ControlType.Image | UserTesting customer logo | 726,2878,151,35
+ControlType.Image | HP | 963,2875,41,41
+ControlType.Button | Participant Reviews | 160,2995,945,77
+ControlType.Text | 4.5/5 | 238,3146,160,76
+ControlType.Text |  | 250,3235,25,26
+ControlType.Text |   | 274,3243,4,20
+ControlType.Text |  | 277,3235,25,26
+ControlType.Text |   | 301,3243,5,20
+ControlType.Text |  | 305,3235,25,26
+ControlType.Text |   | 329,3243,5,20
+ControlType.Text |  | 333,3235,25,26
+ControlType.Text |  | 361,3235,25,26
+ControlType.Text |  | 361,3235,25,26
+ControlType.Text | Based on 4181 reviews from | 215,3283,206,20
+ControlType.Image | Trustpilot logo | 254,3305,128,33
+ControlType.Text | 5 star | 209,3361,44,20
+ControlType.Text | 2955 | 397,3361,41,20
+ControlType.Text |      | 437,3361,17,20
+ControlType.Text | 4 star | 209,3397,44,20
+ControlType.Text | 636 | 397,3397,31,20
+ControlType.Text |    | 427,3397,9,20
+ControlType.Text | 3 star | 209,3433,44,20
+ControlType.Text | 173 | 397,3433,27,20
+ControlType.Text |    | 423,3433,9,20
+ControlType.Text | 2 star | 209,3469,44,20
+ControlType.Text | 87 | 397,3469,20,20
+ControlType.Text |      | 416,3469,17,20
+ControlType.Text | 1 star | 210,3505,41,20
+ControlType.Text | 330 | 396,3505,31,20
+ControlType.Text |    | 426,3505,8,20
+ControlType.Text | FEATURED REVIEW | 559,3113,152,20
+ControlType.Image | TrustPilot logo | 543,3163,74,74
+ControlType.Text | Chaplain NC | 635,3187,121,25
+ControlType.Text |  | 543,3257,21,21
+ControlType.Text |  | 575,3257,21,21
+ControlType.Text |  | 607,3257,21,21
+ControlType.Text |  | 639,3257,21,21
+ControlType.Text |  | 671,3257,21,21
+ControlType.Text | May 6, 2025 | 707,3257,92,20
+ControlType.Text | UserTesting is not complicated to learn… | 543,3297,526,90
+ControlType.Hyperlink | See more | 543,3402,89,26
+ControlType.Hyperlink | Posted on TrustPilot logo | 895,3403,174,25
+ControlType.Image | TrustPilot logo | 973,3403,96,25
+ControlType.Text | 72 of 4181 Total Reviews | 507,3502,186,20
+ControlType.Text | Sort by | 902,3505,55,20
+ControlType.Button | Most Recent | 960,3500,145,33
+ControlType.Text | Graciel McNair | 632,3627,144,25
+ControlType.Text |  | 540,3696,21,21
+ControlType.Text |  | 572,3696,21,21
+ControlType.Text |  | 604,3696,21,21
+ControlType.Text |  | 636,3696,21,21
+ControlType.Text |  | 668,3696,21,21
+ControlType.Text | December 16, 2026 | 704,3696,144,20
+ControlType.Text | This is legit! | 540,3736,532,46
+ControlType.Hyperlink | See more | 540,3797,89,26
+ControlType.Hyperlink | Posted on  | 898,3798,174,25
+ControlType.Text | B | 561,3911,36,62
+ControlType.Text | Benjamin Halfon | 632,3930,160,25
+ControlType.Text |  | 540,4002,21,21
+ControlType.Text |  | 572,4002,21,21
+ControlType.Text |  | 604,4002,21,21
+ControlType.Text |  | 636,4002,21,21
+ControlType.Text |  | 668,4002,21,21
+ControlType.Text | December 15, 2026 | 704,4002,144,20
+ControlType.Text | Clear simple and easy to work with and… | 540,4042,532,90
+ControlType.Hyperlink | See more | 540,4147,89,26
+ControlType.Hyperlink | Posted on  | 898,4148,174,25
+ControlType.Text | Karina Garcia Millan | 632,4278,195,25
+ControlType.Text |  | 540,4348,21,21
+ControlType.Text |  | 572,4348,21,21
+ControlType.Text |  | 604,4348,21,21
+ControlType.Text |  | 636,4348,21,21
+ControlType.Text |  | 668,4348,21,21
+ControlType.Text | December 15, 2026 | 704,4348,144,20
+ControlType.Text | So far so good | 540,4388,532,46
+ControlType.Hyperlink | See more | 540,4449,89,26
+ControlType.Hyperlink | Posted on  | 898,4450,174,25
+ControlType.Text | Shubh Gupta | 632,4580,126,25
+ControlType.Text |  | 540,4650,21,21
+ControlType.Text |  | 572,4650,21,21
+ControlType.Text |  | 604,4650,21,21
+ControlType.Text |  | 636,4650,21,21
+ControlType.Text |  | 668,4650,21,21
+ControlType.Text | December 15, 2026 | 704,4650,144,20
+ControlType.Text | the website works fine and is good to… | 540,4690,532,90
+ControlType.Hyperlink | See more | 540,4796,89,25
+ControlType.Hyperlink | Posted on  | 898,4796,174,25
+ControlType.Text | Bongani Ntshangase | 632,4927,199,25
+ControlType.Text |  | 540,4996,21,21
+ControlType.Text |  | 572,4996,21,21
+ControlType.Text |  | 604,4996,21,21
+ControlType.Text |  | 636,4996,21,21
+ControlType.Text |  | 668,4996,21,21
+ControlType.Text | December 15, 2026 | 704,4996,144,20
+ControlType.Text | Your questions align very well with my… | 540,5036,532,91
+ControlType.Hyperlink | See more | 540,5142,89,26
+ControlType.Hyperlink | Posted on  | 898,5143,174,25
+ControlType.Text | P | 561,5256,35,62
+ControlType.Text | Pazia | 632,5275,52,25
+ControlType.Text |  | 540,5347,21,21
+ControlType.Text |  | 572,5347,21,21
+ControlType.Text |  | 604,5347,21,21
+ControlType.Text |  | 636,5347,21,21
+ControlType.Text |  | 668,5347,21,21
+ControlType.Text | December 15, 2026 | 704,5347,144,20
+ControlType.Text | Am still exploring the app,mais do… | 540,5387,532,45
+ControlType.Hyperlink | See more | 540,5447,89,26
+ControlType.Hyperlink | Posted on  | 898,5448,174,25
+ControlType.Text | I | 570,5561,17,62
+ControlType.Text | Iszrael bey | 632,5580,105,25
+ControlType.Text |  | 540,5652,21,21
+ControlType.Text |  | 572,5652,21,21
+ControlType.Text |  | 604,5652,21,21
+ControlType.Text |  | 636,5652,21,21
+ControlType.Text |  | 668,5652,21,21
+ControlType.Text | December 15, 2026 | 704,5652,144,20
+ControlType.Text | It's okay I'll try five or six times… | 540,5692,532,46
+ControlType.Hyperlink | See more | 540,5753,89,26
+ControlType.Hyperlink | Posted on  | 898,5754,174,25
+ControlType.Text | L | 563,5867,31,62
+ControlType.Text | LUZINELIA LIMA | 632,5886,162,25
+ControlType.Text |  | 540,5958,21,21
+ControlType.Text |  | 572,5958,21,21
+ControlType.Text |  | 604,5958,21,21
+ControlType.Text |  | 636,5958,21,21
+ControlType.Text |  | 668,5958,21,21
+ControlType.Text | December 15, 2026 | 704,5958,144,20
+ControlType.Text | ate agora tem sido facil de usar | 540,5998,532,45
+ControlType.Hyperlink | See more | 540,6058,89,26
+ControlType.Hyperlink | Posted on  | 898,6059,174,25
+ControlType.Group | Pagination | 507,6132,598,31
+ControlType.Text | Pagination | 506,6131,2,2
+ControlType.ListItem | Current page1 | 594,6132,40,31
+ControlType.Hyperlink | Current page 1 | 610,6137,8,20
+ControlType.ListItem | Page2 | 633,6132,42,29
+ControlType.Hyperlink | Page 2 | 649,6137,10,20
+ControlType.ListItem | Page3 | 674,6132,43,29
+ControlType.Hyperlink | Page 3 | 690,6137,11,20
+ControlType.ListItem | Page4 | 716,6132,43,29
+ControlType.Hyperlink | Page 4 | 732,6137,11,20
+ControlType.ListItem | Page5 | 758,6132,44,29
+ControlType.Hyperlink | Page 5 | 774,6137,12,20
+ControlType.ListItem | Page6 | 801,6132,43,29
+ControlType.Hyperlink | Page 6 | 817,6137,11,20
+ControlType.ListItem | Page7 | 843,6132,42,29
+ControlType.Hyperlink | Page 7 | 859,6137,10,20
+ControlType.ListItem | Page8 | 884,6132,44,29
+ControlType.Hyperlink | Page 8 | 900,6137,12,20
+ControlType.ListItem | Page9 | 927,6132,43,29
+ControlType.Hyperlink | Page 9 | 943,6137,11,20
+ControlType.ListItem | Next page | 969,6132,49,29
+ControlType.Hyperlink | Next page  | 985,6137,17,20
+ControlType.Text | Get paid for your perspectives | 160,6242,433,116
+ControlType.Text | Best-in-class companies rely on UserTesting to gain valuable insights into their products from people like you! New surveys and recorded test opportunities are posted every day from companies around the world. | 160,6392,432,135
+ControlType.Hyperlink | Learn more  | 160,6578,139,53
+ControlType.Hyperlink | Apply now  | 314,6578,133,53
+ControlType.Image | Woman giving feedback on speaker | 672,6296,433,281
+ControlType.Text | Frequently Asked Questions | 330,6710,605,58
+ControlType.Button | Do I have to pay to be a contributor?  | 160,6847,945,85
+ControlType.Text | Do I have to pay to be a contributor? | 176,6871,399,37
+ControlType.Group | Do I have to pay to be a contributor?  | 176,6931,913,29
+ControlType.Text | No | 176,6934,25,22
+ControlType.Button | How much do I get paid and when I do get paid?  | 160,6985,945,84
+ControlType.Text | How much do I get paid and when I do get paid? | 176,7009,528,36
+ControlType.Button | What kind of device do I need?  | 160,7070,945,84
+ControlType.Text | What kind of device do I need? | 176,7094,339,36
+ControlType.Button | Do I need a microphone to become a contributor?  | 160,7155,945,84
+ControlType.Text | Do I need a microphone to become a contributor? | 176,7179,545,36
+ControlType.Button | Do I need to download anything?  | 160,7240,945,84
+ControlType.Text | Do I need to download anything? | 176,7264,363,36
+ControlType.Button | Is PayPal the only way to get paid?  | 160,7325,945,84
+ControlType.Text | Is PayPal the only way to get paid? | 176,7349,384,36
+ControlType.Button | Are my payments taxed?  | 160,7410,945,84
+ControlType.Text | Are my payments taxed? | 176,7434,276,36
+ControlType.Button | How do I apply to be a contributor?  | 160,7495,945,84
+ControlType.Text | How do I apply to be a contributor? | 176,7519,388,36
+ControlType.Text | GET PAID TO TEST | 303,7737,147,21
+ControlType.Text | Join today! | 264,7788,225,59
+ControlType.Text | Email  | 732,7765,41,16
+ControlType.Text | * | 772,7765,6,16
+ControlType.Edit | Email address | 712,7774,353,44
+ControlType.Text | I have read and agree with the  | 736,7833,256,21
+ControlType.Hyperlink | Terms of Use | 736,7833,328,50
+ControlType.Text |  and our  | 768,7861,73,22
+ControlType.Hyperlink | Privacy Policy. | 840,7861,120,22
+ControlType.CheckBox | I have read and agree with the Terms of Use and our Privacy Policy. | 712,7835,17,16
+ControlType.Button | Get started  | 936,7779,124,34
+ControlType.Hyperlink | UserTesting logo Human understanding. Human experiences. | 20,8060,613,84
+ControlType.Image | UserTesting logo | 20,8060,191,56
+ControlType.Group | Social | 632,8119,613,21
+ControlType.Text | Social | 1245,8118,1,2
+ControlType.ListItem | Facebook | 1141,8119,20,21
+ControlType.Hyperlink | Facebook | 1141,8119,20,21
+ControlType.ListItem | Instagram | 1169,8119,20,21
+ControlType.Hyperlink | Instagram | 1169,8119,20,21
+ControlType.ListItem | LinkedIn | 1197,8119,20,21
+ControlType.Hyperlink | LinkedIn | 1197,8119,20,21
+ControlType.ListItem | Twitter | 1225,8119,20,21
+ControlType.Hyperlink | Twitter | 1225,8119,20,21
+ControlType.Text | © UserTesting 2026  |   | 451,8221,170,20
+ControlType.Hyperlink | Your Privacy Choices Cookie Consent Banner Icon | 620,8221,194,20
+ControlType.Image | Cookie Consent Banner Icon | 783,8223,31,15
+ControlType.Window | We value your privacy | 20,391,400,277
+ControlType.Text | We value your privacy | 45,424,190,22
+ControlType.Button | Close | 376,416,24,29
+ControlType.ComboBox | Language: English. Open language selector | 45,470,95,20
+ControlType.Text | We and our business partners may use cookies and similar technologies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising. | 45,507,339,77
+ControlType.Hyperlink | Cookie Policy | 45,602,97,20
+ControlType.Tab | Tab bar | 2,0,1140,41
+ControlType.Button | Search tabs | 4,0,32,36
+ControlType.TabItem | Get Paid to Test | Make Money Online | Side Hustle Ideas - Memory usage - 174 MB | 32,0,256,41
+ControlType.Button | Close tab | 256,12,16,16
+ControlType.Button | New Tab | 284,0,32,41

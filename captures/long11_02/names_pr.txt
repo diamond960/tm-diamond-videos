@@ -1,0 +1,278 @@
+﻿ControlType.Pane | Teach online: Become an online tutor at Preply - Microsoft Edge | 0,0,1280,672
+ControlType.Button | Minimize | 1142,0,46,40
+ControlType.Button | Restore | 1188,0,46,40
+ControlType.Button | Close | 1234,0,46,40
+ControlType.ToolBar | App bar | 0,40,1280,40
+ControlType.Button | Back | 0,44,36,32
+ControlType.Button | Refresh | 40,44,32,32
+ControlType.Button | View site information | 80,48,24,24
+ControlType.Edit | Address and search bar | 104,48,765,24
+ControlType.Button | Shopping in Microsoft Edge | 873,48,160,24
+ControlType.Button | Enter Reading mode (F9) | 1037,48,24,24
+ControlType.Button | Add this page to favorites (Ctrl+D) | 1065,48,24,24
+ControlType.Button | Favorites | 1097,44,32,32
+ControlType.Button | Profile 1 Profile, Please sign in | 1133,44,32,32
+ControlType.Button | Settings and more (Alt+F) | 1169,44,36,32
+ControlType.Button | Chat | 1205,44,71,32
+ControlType.Text | For quick access, place your favorites here on the favorites bar. | 197,66,386,28
+ControlType.Hyperlink | Manage favorites now | 587,66,122,28
+ControlType.Document | Teach online: Become an online tutor at Preply | 4,80,1272,588
+ControlType.Group | Notifications (F8) | 1229,636,32,32
+ControlType.Hyperlink | Preply | 28,100,97,32
+ControlType.Image | Preply | 28,100,97,28
+ControlType.Hyperlink | Find tutors | 149,104,80,24
+ControlType.Hyperlink | For business | 244,104,91,24
+ControlType.Hyperlink | Become a tutor | 350,104,113,24
+ControlType.Hyperlink | Proven Progress | 478,104,119,24
+ControlType.Button | Select language and currency | 921,96,160,40
+ControlType.Hyperlink | Help | 1096,104,25,24
+ControlType.Button | Log In | 1136,96,101,40
+ControlType.Text | Make a living by teaching the largest community of learners worldwide | 100,216,639,156
+ControlType.Text | 1 | 120,428,8,32
+ControlType.Text | Sign up | 100,484,169,32
+ControlType.Text | to create your tutor profile | 100,517,169,17
+ControlType.Text | 2 | 346,428,14,32
+ControlType.Text | Get approved | 329,484,181,32
+ControlType.Text | by our team in 3 business days | 329,517,161,37
+ControlType.Text | 3 | 575,428,14,32
+ControlType.Text | Start earning | 558,484,181,32
+ControlType.Text | by teaching students all over the world! | 558,517,151,37
+ControlType.Button | Create a tutor profile now | 100,604,275,56
+ControlType.Text | Set your own rate | 100,788,323,36
+ControlType.Text | Choose your hourly rate and change it anytime. On average, English tutors charge $15-25 per hour. | 100,838,306,67
+ControlType.Text | Teach anytime, anywhere | 471,788,323,72
+ControlType.Text | Decide when and how many hours you want to teach. No minimum time commitment or fixed schedule. Be your own boss! | 471,874,315,67
+ControlType.Text | Grow professionally | 842,788,323,36
+ControlType.Text | Once you sign up and complete your application, you can be approved and start teaching in as little as three days. | 842,838,305,67
+ControlType.Text | Teach students from over 180 countries | 100,1104,382,156
+ControlType.Text | Preply tutors teach millions of students globally. Join us and you’ll have everything you need to teach successfully. | 100,1278,377,67
+ControlType.ListItem | Steady stream of new students | 100,1380,309,28
+ControlType.Text | Steady stream of new students | 132,1382,277,24
+ControlType.ListItem | Smart calendar | 100,1424,166,28
+ControlType.Text | Smart calendar | 132,1426,134,24
+ControlType.ListItem | Interactive classroom | 100,1468,222,28
+ControlType.Text | Interactive classroom | 132,1470,190,24
+ControlType.ListItem | Convenient payment methods | 100,1512,302,28
+ControlType.Text | Convenient payment methods | 132,1514,270,24
+ControlType.ListItem | Professional development webinars | 100,1556,346,28
+ControlType.Text | Professional development webinars | 132,1558,314,24
+ControlType.ListItem | Supportive tutor community | 100,1600,285,28
+ControlType.Text | Supportive tutor community | 132,1602,253,24
+ControlType.Button | Create a tutor profile now | 100,1708,267,48
+ControlType.Text | “Preply allowed me to make a living without leaving home!” | 724,1893,361,209
+ControlType.Text | Krista A. | 724,2119,76,25
+ControlType.Text |  ・ English tutor | 799,2119,143,25
+ControlType.Button | Create a tutor profile now | 724,2193,267,49
+ControlType.Text | Frequently asked questions | 329,2379,607,53
+ControlType.Button | What kind of tutors does Preply look for? | 329,2463,607,57
+ControlType.Text | What kind of tutors does Preply look for? | 329,2481,298,20
+ControlType.Button | What subject can I teach? | 329,2520,607,57
+ControlType.Text | What subject can I teach? | 329,2538,189,20
+ControlType.Button | How do I become an online tutor at Preply? | 329,2577,607,57
+ControlType.Text | How do I become an online tutor at Preply? | 329,2595,315,20
+ControlType.Button | How can I get my profile approved quickly? | 329,2634,607,57
+ControlType.Text | How can I get my profile approved quickly? | 329,2652,316,20
+ControlType.Button | Why should I teach on Preply? | 329,2691,607,57
+ControlType.Text | Why should I teach on Preply? | 329,2709,220,20
+ControlType.Button | What computer equipment do I need to teach on Preply? | 329,2748,607,57
+ControlType.Text | What computer equipment do I need to teach on Preply? | 329,2766,413,20
+ControlType.Button | Is it free to create a tutor profile on Preply? | 329,2805,607,57
+ControlType.Text | Is it free to create a tutor profile on Preply? | 329,2823,314,20
+ControlType.Button | How much can I earn on Preply? | 329,2862,607,57
+ControlType.Text | How much can I earn on Preply? | 329,2880,234,20
+ControlType.Text | Have more questions?  | 329,2953,164,20
+ControlType.Hyperlink | Check our Help center | 492,2951,162,25
+ControlType.Text |  or  | 653,2953,24,20
+ControlType.Hyperlink | contact our support team | 676,2951,185,25
+ControlType.Text | Get paid to teach online | 728,3168,340,137
+ControlType.Text | Connect with thousands of learners around the world and teach from your living room | 728,3318,338,44
+ControlType.Button | Create a tutor profile now | 728,3408,340,49
+ControlType.Text | ABOUT US | 36,3645,267,25
+ControlType.ListItem | Who we are | 36,3693,267,29
+ControlType.Hyperlink | Who we are | 36,3693,85,29
+ControlType.ListItem | How it works | 36,3721,267,28
+ControlType.Hyperlink | How it works | 36,3721,94,28
+ControlType.ListItem | Preply reviews | 36,3748,267,29
+ControlType.Hyperlink | Preply reviews | 36,3748,104,29
+ControlType.ListItem | Preply app | 36,3776,267,28
+ControlType.Hyperlink | Preply app | 36,3776,76,28
+ControlType.ListItem | Proven progress platform | 36,3803,267,29
+ControlType.Hyperlink | Proven progress platform | 36,3803,182,29
+ControlType.ListItem | Preply community guidelines | 36,3831,267,28
+ControlType.Hyperlink | Preply community guidelines | 36,3831,207,28
+ControlType.ListItem | Work at Preply! | 36,3858,267,28
+ControlType.Hyperlink | Work at Preply! | 36,3858,109,28
+ControlType.ListItem | Status | 36,3885,267,29
+ControlType.Button | Status | 36,3885,47,29
+ControlType.ListItem | Preply's Learning Research | 36,3913,267,28
+ControlType.Hyperlink | Preply's Learning Research | 36,3913,191,28
+ControlType.ListItem | We stand with Ukraine | 36,3940,267,29
+ControlType.Button | We stand with Ukraine | 36,3940,161,29
+ControlType.ListItem | Media kit | 36,3968,267,28
+ControlType.Hyperlink | Media kit | 36,3968,65,28
+ControlType.ListItem | Affiliate program | 36,3995,267,29
+ControlType.Button | Affiliate program | 36,3995,122,29
+ControlType.Text | FOR STUDENTS | 334,3645,267,25
+ControlType.ListItem | Preply Blog | 334,3693,267,29
+ControlType.Hyperlink | Preply Blog | 334,3693,81,29
+ControlType.ListItem | Questions and Answers | 334,3721,267,28
+ControlType.Hyperlink | Questions and Answers | 334,3721,169,28
+ControlType.ListItem | Student discount | 334,3748,267,29
+ControlType.Hyperlink | Student discount | 334,3748,125,29
+ControlType.ListItem | Refer a friend | 334,3776,267,28
+ControlType.Hyperlink | Refer a friend | 334,3776,98,28
+ControlType.ListItem | Test your English for free | 334,3803,267,29
+ControlType.Hyperlink | Test your English for free | 334,3803,179,29
+ControlType.ListItem | Test your vocab | 334,3831,267,28
+ControlType.Hyperlink | Test your vocab | 334,3831,114,28
+ControlType.ListItem | Preply discounts | 334,3858,267,28
+ControlType.Hyperlink | Preply discounts | 334,3858,119,28
+ControlType.ListItem | Preply Subscription | 334,3885,267,29
+ControlType.Hyperlink | Preply Subscription | 334,3885,140,29
+ControlType.Text | FOR TUTORS | 632,3645,267,25
+ControlType.ListItem | Become an online tutor | 632,3693,267,29
+ControlType.Hyperlink | Become an online tutor | 632,3693,168,29
+ControlType.ListItem | Teach English online | 632,3721,267,28
+ControlType.Hyperlink | Teach English online | 632,3721,146,28
+ControlType.ListItem | Teach French online | 632,3748,267,29
+ControlType.Hyperlink | Teach French online | 632,3748,144,29
+ControlType.ListItem | Teach Spanish online | 632,3776,267,28
+ControlType.Hyperlink | Teach Spanish online | 632,3776,151,28
+ControlType.ListItem | Teach German online | 632,3803,267,29
+ControlType.Hyperlink | Teach German online | 632,3803,151,29
+ControlType.ListItem | See all online tutoring jobs | 632,3831,267,28
+ControlType.Hyperlink | See all online tutoring jobs | 632,3831,191,28
+ControlType.Text | FOR COMPANIES | 930,3645,267,25
+ControlType.ListItem | Corporate language training | 930,3693,267,29
+ControlType.Hyperlink | Corporate language training | 930,3693,202,29
+ControlType.ListItem | Corporate English training | 930,3721,267,28
+ControlType.Hyperlink | Corporate English training | 930,3721,188,28
+ControlType.ListItem | Corporate Spanish training | 930,3748,267,29
+ControlType.Hyperlink | Corporate Spanish training | 930,3748,193,29
+ControlType.ListItem | Corporate training blog | 930,3776,267,28
+ControlType.Hyperlink | Corporate training blog | 930,3776,168,28
+ControlType.ListItem | Resource center | 930,3803,267,29
+ControlType.Hyperlink | Resource center | 930,3803,119,29
+ControlType.ListItem | English level test for companies | 930,3831,267,28
+ControlType.Hyperlink | English level test for companies | 930,3831,228,28
+ControlType.ListItem | Francization for businesses program | 930,3858,267,28
+ControlType.Hyperlink | Francization for businesses program | 930,3858,260,28
+ControlType.ListItem | Language training for employee relocation | 930,3885,267,56
+ControlType.Hyperlink | Language training for employee relocation | 930,3885,267,56
+ControlType.Text | Support | 36,4071,267,25
+ControlType.Button | Need any help? | 36,4107,112,28
+ControlType.Text | Contacts | 334,4071,267,25
+ControlType.Text | USA | 356,4108,29,18
+ControlType.Text | 1309 Beacon Street, Suite 300, Brookline, MA, 02446 | 334,4128,263,38
+ControlType.Text | Preply social | 632,4071,267,25
+ControlType.Hyperlink | Facebook | 632,4107,93,28
+ControlType.Hyperlink | Instagram | 632,4134,94,28
+ControlType.Hyperlink | Youtube | 632,4161,83,29
+ControlType.Hyperlink | LinkedIn | 632,4189,83,28
+ControlType.Hyperlink | TikTok | 632,4216,68,29
+ControlType.Text | Apps | 930,4071,267,25
+ControlType.Text | LEARN | 36,4292,267,25
+ControlType.ListItem | Learn English online | 36,4340,267,28
+ControlType.Hyperlink | Learn English online | 36,4340,142,28
+ControlType.ListItem | Learn Spanish online | 36,4367,267,28
+ControlType.Hyperlink | Learn Spanish online | 36,4367,148,28
+ControlType.ListItem | Learn French online | 36,4394,267,29
+ControlType.Hyperlink | Learn French online | 36,4394,140,29
+ControlType.ListItem | Learn German online | 36,4422,267,28
+ControlType.Hyperlink | Learn German online | 36,4422,148,28
+ControlType.ListItem | Learn Japanese online | 36,4449,267,29
+ControlType.Hyperlink | Learn Japanese online | 36,4449,159,29
+ControlType.ListItem | Learn Italian online | 36,4477,267,28
+ControlType.Hyperlink | Learn Italian online | 36,4477,134,28
+ControlType.ListItem | Learn another language | 36,4504,267,29
+ControlType.Hyperlink | Learn another language | 36,4504,169,29
+ControlType.Text | ONLINE LANGUAGE CLASSES AND COURSES | 334,4292,267,49
+ControlType.ListItem | Online English Classes | 334,4364,267,28
+ControlType.Hyperlink | Online English Classes | 334,4364,161,28
+ControlType.ListItem | Business English courses | 334,4391,267,28
+ControlType.Hyperlink | Business English courses | 334,4391,178,28
+ControlType.ListItem | Online Spanish classes | 334,4418,267,29
+ControlType.Hyperlink | Online Spanish classes | 334,4418,163,29
+ControlType.ListItem | Online French classes | 334,4446,267,28
+ControlType.Hyperlink | Online French classes | 334,4446,156,28
+ControlType.ListItem | Online German classes | 334,4473,267,29
+ControlType.Hyperlink | Online German classes | 334,4473,163,29
+ControlType.ListItem | Online Chinese classes | 334,4501,267,28
+ControlType.Hyperlink | Online Chinese classes | 334,4501,164,28
+ControlType.ListItem | Online Japanese classes | 334,4528,267,29
+ControlType.Hyperlink | Online Japanese classes | 334,4528,174,29
+ControlType.ListItem | Online Turkish classes | 334,4556,267,28
+ControlType.Hyperlink | Online Turkish classes | 334,4556,157,28
+ControlType.ListItem | Online Portuguese classes | 334,4583,267,28
+ControlType.Hyperlink | Online Portuguese classes | 334,4583,188,28
+ControlType.Text | 1-ON-1 TUTORS | 632,4292,267,25
+ControlType.ListItem | English Tutors | 632,4340,267,28
+ControlType.Hyperlink | English Tutors | 632,4340,102,28
+ControlType.ListItem | Spanish Tutors | 632,4367,267,28
+ControlType.Hyperlink | Spanish Tutors | 632,4367,107,28
+ControlType.ListItem | French Tutors | 632,4394,267,29
+ControlType.Hyperlink | French Tutors | 632,4394,99,29
+ControlType.ListItem | German Tutors | 632,4422,267,28
+ControlType.Hyperlink | German Tutors | 632,4422,107,28
+ControlType.ListItem | Arabic Tutors | 632,4449,267,29
+ControlType.Hyperlink | Arabic Tutors | 632,4449,96,29
+ControlType.ListItem | Japanese tutors | 632,4477,267,28
+ControlType.Hyperlink | Japanese tutors | 632,4477,116,28
+ControlType.ListItem | Chinese tutors | 632,4504,267,29
+ControlType.Hyperlink | Chinese tutors | 632,4504,106,29
+ControlType.ListItem | Portuguese tutors | 632,4532,267,28
+ControlType.Hyperlink | Portuguese tutors | 632,4532,130,28
+ControlType.ListItem | Math Tutors | 632,4559,267,28
+ControlType.Hyperlink | Math Tutors | 632,4559,87,28
+ControlType.Text | TUTORS NEAR YOU | 930,4292,267,25
+ControlType.ListItem | Tutors in NYC | 930,4340,267,28
+ControlType.Hyperlink | Tutors in NYC | 930,4340,101,28
+ControlType.ListItem | Tutors in Los Angeles | 930,4367,267,28
+ControlType.Hyperlink | Tutors in Los Angeles | 930,4367,154,28
+ControlType.ListItem | Tutors in Toronto | 930,4394,267,29
+ControlType.Hyperlink | Tutors in Toronto | 930,4394,123,29
+ControlType.ListItem | Tutors in London | 930,4422,267,28
+ControlType.Hyperlink | Tutors in London | 930,4422,121,28
+ControlType.ListItem | Tutors in Singapore | 930,4449,267,29
+ControlType.Hyperlink | Tutors in Singapore | 930,4449,140,29
+ControlType.ListItem | Tutors abroad | 930,4477,267,28
+ControlType.Hyperlink | Tutors abroad | 930,4477,100,28
+ControlType.ListItem | Tutors by city | 930,4504,267,29
+ControlType.Hyperlink | Tutors by city | 930,4504,99,29
+ControlType.ListItem | Spanish tutors near me in the USA | 930,4532,267,28
+ControlType.Hyperlink | Spanish tutors near me in the USA | 930,4532,246,28
+ControlType.ListItem | Spanish tutors near me in the United Kingdom | 930,4559,267,56
+ControlType.Hyperlink | Spanish tutors near me in the United Kingdom | 930,4559,267,56
+ControlType.ListItem | French tutors near me in Canada | 930,4614,267,28
+ControlType.Hyperlink | French tutors near me in Canada | 930,4614,234,28
+ControlType.Text | © 2012-2026 Preply Inc. | 36,4674,154,18
+ControlType.Hyperlink | Legal Center | 334,4673,92,20
+ControlType.Text | · | 433,4673,5,20
+ControlType.Hyperlink | Privacy Policy | 445,4673,99,20
+ControlType.Text | · | 551,4673,5,20
+ControlType.Hyperlink | Cookie Policy | 563,4673,98,20
+ControlType.Text | · | 668,4673,5,20
+ControlType.Hyperlink | Legal Notice | 680,4673,92,20
+ControlType.Button | Scroll to the top | 1163,3557,56,57
+ControlType.Group | Consent Management Platform Interface | 4,80,1257,588
+ControlType.Window | A smoother, more personalized experience | 20,362,1225,290
+ControlType.Image | Preply-logo | 44,386,116,48
+ControlType.Text | A smoother, more personalized experience | 44,458,1177,28
+ControlType.Text | Like a good tutor, we tailor things to you. That includes cookies. Essential cookies keep Preply running smoothly, while others help us improve your experience. | 44,499,1120,21
+ControlType.Text | By clicking "Accept all", you agree to the use of these additional cookies. You can manage your preferences anytime. See Cookie Policy | 44,524,960,19
+ControlType.Text |   | 1003,524,5,19
+ControlType.Hyperlink | here | 1007,524,34,19
+ControlType.Text | . | 1040,524,4,19
+ControlType.Button | Choose your preferences | 44,590,382,50
+ControlType.Button | Only use essential cookies | 441,590,383,50
+ControlType.Button | Accept all | 839,590,382,50
+ControlType.Image |    | 4,4740,1,2
+ControlType.Button | × | 1221,623,20,20
+ControlType.Text | We're seeing big demand for  | 277,614,185,17
+ControlType.Text | maths, music, business, and painting. | 461,614,239,17
+ControlType.Text |  Teach the subjects students want to learn, and start earning sooner 🔥 | 562,614,435,39
+ControlType.Tab | Tab bar | 2,0,1140,41
+ControlType.Button | Search tabs | 4,0,32,36
+ControlType.TabItem | Teach online: Become an online tutor at Preply - Memory usage - 232 MB | 32,0,256,41
+ControlType.Button | Close tab | 256,12,16,16
+ControlType.Button | New Tab | 284,0,32,41
