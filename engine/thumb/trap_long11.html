@@ -1,0 +1,17 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(fonts/Anton.ttf)}@font-face{font-family:Mont;src:url(fonts/Montserrat.ttf);font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1280px;height:720px;overflow:hidden;position:relative;font-family:Mont;background:radial-gradient(circle at 78% 45%,#e0101f 0%,#8f0412 48%,#3a0208 100%)}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.16) 3px,transparent 3px),linear-gradient(90deg,rgba(255,255,255,.16) 3px,transparent 3px);background-size:128px 128px}
+#sh{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.72) 0%,rgba(0,0,0,.35) 52%,rgba(0,0,0,0) 72%)}
+#pres{position:absolute;right:-14px;bottom:0;height:700px;filter:drop-shadow(0 0 26px rgba(0,0,0,.75))}
+.t{position:absolute;left:40px;font-family:Anton;letter-spacing:2px;paint-order:stroke fill;white-space:nowrap}
+#t1{top:16px;font-size:172px;line-height:1.05;color:#fff;-webkit-text-stroke:5px #000;text-shadow:0 9px 0 #000}
+#t2{top:202px;font-size:206px;line-height:1.05;color:#FFD60A;-webkit-text-stroke:6px #000;text-shadow:0 10px 0 #000}
+#b{position:absolute;left:40px;top:452px;width:700px;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+#b div{height:112px;border-radius:16px;background:#fff;display:flex;align-items:center;justify-content:center;font:400 70px/1 "Noto Color Emoji",Anton;box-shadow:0 8px 18px rgba(0,0,0,.55)}
+#ring{position:absolute;left:386px;top:560px;width:190px;height:146px;border:12px solid #ff2020;outline:5px solid #fff;border-radius:50%;box-shadow:0 0 26px rgba(255,0,0,.9)}
+</style></head><body><div id="grid"></div><div id="sh"></div><img id="pres" src="pres.png">
+<div class="t" id="t1">8 WEBSITES</div><div class="t" id="t2">1 IS A TRAP</div>
+<div id="b"><div>🧠</div><div>🎧</div><div>🗣️</div><div>👩‍🏫</div><div>📸</div><div>🛠️</div><div>⭐</div><div>💼</div></div>
+</body></html>
