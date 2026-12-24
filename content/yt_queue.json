@@ -787,6 +787,35 @@
      "url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/2595c21e-2891-408f-893c-401dfeaf7414.mp4"
     }
    ]
+  },
+  {
+   "n": 33,
+   "title": "ASUS TUF A15 Wi-Fi Disappeared? 4 Fixes to Try First #shorts",
+   "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/07327915-f360-4c4b-b499-448c8be065d6.mp4",
+   "thumbnail_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/d6980f8b-eea9-4ec3-8964-caf4c47d7114.jpg",
+   "status": "upload_pending (Windsor 1 upload a day; long videos first)",
+   "date": "2027-01-03",
+   "video_id": null,
+   "url": null,
+   "project": "engine/tm_render/projects/asuswifi",
+   "captures": [
+    "captures/asuswifi01",
+    "captures/asuswifi03"
+   ],
+   "length_s": 118.2,
+   "description": "ASUS TUF A15 Wi-Fi disappeared? No Wi-Fi button, no networks? Try these 4 fixes before you pay a technician.\n\n1. Real shutdown: Start → Power → hold Shift and click Shut down. Wait one minute, then turn it on\n2. 40-second reset: save your work, unplug the charger, hold the power button for 40 seconds, let go and wait about 90 seconds\n3. MyASUS → System Diagnosis → Wireless connectivity problems → Checkup (not on every model)\n4. Right driver: connect your phone by USB and turn on USB tethering. Windows + R → msinfo32 → System Model. Open the ASUS support page for that model → Networking → See All Downloads → wireless driver (MediaTek WLAN on many A15 laptops) → install and restart\n\nIf the Wi-Fi comes back and disappears again, the Wi-Fi card itself may be faulty.\n\nSource: ASUS Support, Wireless Network (Wi-Fi) Issues: https://www.asus.com/us/support/faq/1015073/\n\nMore Windows fixes every day on TM_Diamond.\n\n#asus #tufgaming #wififix",
+   "tags": [
+    "asus tuf a15 wifi not working",
+    "asus tuf a15 wifi disappeared",
+    "asus tuf wifi option missing",
+    "asus laptop wifi not showing",
+    "mediatek mt7921 not working",
+    "asus hard reset wifi",
+    "asus tuf gaming a15",
+    "myasus wifi",
+    "wifi missing windows 11",
+    "asus wifi driver"
+   ]
   }
  ]
 }
