@@ -9,7 +9,7 @@ for n, k in HOME.items(): Image.open(F(k)).convert('RGB').crop((0, 0, 1280, 720)
 Z = {'s1_rate_z': ('2/of_f1', 760), 's1_pay_z': ('1/ofpay_f1', 800), 's2_fri_z': ('2/gty_fri', 860), 's2_rate_z': ('2/gty_q1', 860), 's2_aud_z': ('1/gt_f2', 760), 's2_lang_z': ('1/gt_f2', 760),
  's3_apply': ('2/utjoin_f1', 860), 's3_14_z': ('2/utfaq_f1', 860), 's3_ng_z': ('2/utc_f1', 860), 's4_reg_z': ('1/prreg_f1', 760), 's4_com_z': ('1/prcom_f1', 760), 's5_age_z': ('1/sshow_f1', 700), 's5_pct_z': ('1/ssfaq_f1', 700),
  's5_min_z': ('1/sspay_f1', 700), 's6_join': ('2/fvhow_f3', 800), 's7_ftc_z': ('1/ftc_f2', 800), 's8_con_z': ('1/upcon_f1', 860), 's8_fee_z': ('1/up_f1', 860)}
-RING = {'s2_aud_z': (680, 306, 1140, 374), 's2_lang_z': (100, 248, 596, 394)}
+RING = {'s2_aud_z': (680, 334, 1140, 402), 's2_lang_z': (100, 248, 596, 394)}
 LEFT = {'s1_rate_z': 500, 's1_pay_z': 420, 's2_fri_z': 230, 's2_rate_z': 230, 's3_14_z': 260, 's3_apply': 260, 's3_ng_z': 10, 's5_min_z': 160, 's5_pct_z': 130, 's4_com_z': 130, 's6_join': 400, 's8_con_z': 420, 's8_fee_z': 420, 's7_ftc_z': 80, 's4_reg_z': 140, 's5_age_z': 130, 's2_lang_z': 60, 's2_aud_z': 500}
 for n, (k, w) in Z.items():
     im = Image.open(F(k)).convert('RGB'); a = np.asarray(im).astype(int)
