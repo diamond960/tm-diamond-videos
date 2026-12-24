@@ -1,7 +1,7 @@
 const TL=TLD,SEN=TL.sentences,DUR=TL.duration,TAIL=8.5,END=DUR+TAIL;
 const $=s=>document.querySelector(s),cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),lp=(a,b,x)=>a+(b-a)*x;
 const eo=x=>1-Math.pow(1-cl(x),3),eio=x=>{x=cl(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2},eb=x=>{x=cl(x);const c=1.7;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
-const T=s=>{if(typeof s==='number')return s;const m=/^(\w+?)([+-][\d.]+)?$/.exec(s);const q=CUED[m[1]];if(!q){console.log('NOCUE',s);return 0}const c=SEN[q[0]].caps[q[1]];if(!c){console.log('NOCAP',s);return 0}return c.start+(m[2]?parseFloat(m[2]):0)};
+const T=s=>{if(!isNaN(s))return +s;const m=/^(\w+?)([+-][\d.]+)?$/.exec(s);const q=CUED[m[1]];if(!q){console.log('NOCUE',s);return 0}const c=SEN[q[0]].caps[q[1]];if(!c){console.log('NOCAP',s);return 0}return c.start+(m[2]?parseFloat(m[2]):0)};
 const SFX=[],sfx=(t,k,g=1)=>{if(t>=0&&t<END)SFX.push({t:+t.toFixed(3),k,g})};
 const SHOTS=[];
 function A(c,fx,style,html,cls='',ex=''){return `<div class="a ${cls}" data-c="${c}" data-fx="${fx}" style="${style}" ${ex}>${html}</div>`}
