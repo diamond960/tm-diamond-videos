@@ -1,0 +1,24 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(fonts/Anton.ttf)}@font-face{font-family:Mont;src:url(fonts/Montserrat.ttf);font-weight:100 900}@font-face{font-family:Mono;src:url(fonts/Mono.ttf);font-weight:100 800}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1280px;height:720px;overflow:hidden;background:#07090f;position:relative;font-family:Mont}
+#glow{position:absolute;left:660px;top:0;width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,rgba(255,60,40,.5) 0%,rgba(255,90,0,.2) 42%,rgba(0,0,0,0) 70%)}
+#g2{position:absolute;left:-200px;top:-160px;width:800px;height:800px;border-radius:50%;background:radial-gradient(circle,rgba(40,110,255,.4),rgba(0,0,0,0) 68%)}
+#pres{position:absolute;right:-20px;bottom:0;height:690px;filter:drop-shadow(0 0 30px rgba(0,0,0,.7))}
+#t1{position:absolute;left:40px;top:22px;font:400 176px/1 Anton;color:#fff;letter-spacing:2px;text-shadow:0 9px 0 #000;-webkit-text-stroke:4px #000;paint-order:stroke fill}
+#t2{position:absolute;left:38px;top:212px;font:400 226px/1 Anton;color:#FFD60A;letter-spacing:2px;text-shadow:0 10px 0 #000,0 0 60px rgba(255,214,10,.4);-webkit-text-stroke:5px #000;paint-order:stroke fill;white-space:nowrap}
+#cmd{position:absolute;left:42px;top:462px;width:590px;border-radius:14px;overflow:hidden;border:3px solid #596070;box-shadow:0 20px 50px rgba(0,0,0,.8);transform:rotate(-1.5deg)}
+#cmd i{display:block;background:#e9ebf0;color:#111;font:800 21px Mont;font-style:normal;padding:7px 16px}
+#cmd div{background:#0c0c0c;color:#f2f2f2;font:800 47px/1.25 Mono;padding:20px 20px 24px;white-space:nowrap}
+#cmd em{font-style:normal;color:#ff4d4d}
+#ring{position:absolute;left:428px;top:498px;width:172px;height:112px;border:10px solid #ff2d2d;border-radius:50%;transform:rotate(-6deg);box-shadow:0 0 24px rgba(255,45,45,.8)}
+.n{position:absolute;white-space:nowrap;display:flex;align-items:center;gap:12px;padding:12px 20px 12px 12px;border-radius:18px;background:#fff;box-shadow:0 12px 30px rgba(0,0,0,.65);font:900 29px Mont;color:#111}
+.n i{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;font:900 32px Mont;color:#fff;font-style:normal;background:#e11d2e}
+#n1{left:838px;top:26px;transform:rotate(3deg)}
+#p{position:absolute;left:44px;top:638px;font:900 32px Mont;color:#fff;background:#dc2626;padding:9px 22px;border-radius:12px}
+</style></head><body><div id="g2"></div><div id="glow"></div><img id="pres" src="pres.png">
+<div id="t1">DAY 1 IN IT</div><div id="t2">12 TICKETS</div>
+<div id="cmd"><i>Command Prompt</i><div>&gt;robocopy A B <em>/MIR</em></div></div><div id="ring"></div>
+<div class="n" id="n1"><i>!</i>WEBSITE IS DOWN!!</div>
+<div id="p">DON'T TYPE THIS ONE</div>
+</body></html>

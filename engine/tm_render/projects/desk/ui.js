@@ -40,6 +40,7 @@ const B2 = { // slides: kicker, title, items [emoji, line, small]
 };
 const SPD = [["\u{1F5A8}\uFE0F", "Printer jammed?", "net stop / start spooler"], ["\u{1F4C4}", "Lost file?", "dir *name* /s /b"], ["\u{1F310}", "Site down?", "curl -I"], ["\u{1F6AA}", "Port in use?", "netstat -ano"], ["\u{1F4DC}", "Giant log?", "findstr /n /i"], ["\u{1F504}", "Really restarted?", "systeminfo | find"]];
 const RC = [["systeminfo | find", "Last restart"], ["hostname · whoami", "Which PC, who"], ["net stop spooler", "Printer"], ["net user", "Accounts"], ["curl -I", "Site up?"], ["nslookup", "DNS"], ["dir /s /b", "Find files"], ["netstat -ano", "Ports"], ["icacls", "File access"], ["where", "PATH"], ["findstr /n /i", "Logs"], ["robocopy /E", "Copy"]];
+const WALL = ["I restarted it!", "The black one", "Printed 14 times", "Can't sign in", "SITE IS DOWN!!", "One site fails", "File is GONE", "Port in use", "Access denied", "Not recognized", "Backup failed", "Move my files"];
 const LI = (id, ic, a, b) => `<div class="li" id="${id}"><div class="lic">${ic === "|" ? "<b class='pip'>|</b>" : E(ic)}</div><div><b>${a}</b><i>${b}</i></div></div>`;
 const TITLE = "IT HELP DESK · DAY 1";
 const CMD = { t1: 'systeminfo | find "Boot Time"', t2a: "hostname", t2b: "whoami", t3a: "net stop spooler", t3b: "net start spooler", t4a: "net user sarah | more", t4b: "net user sarah /active:yes", t4c: 'net user sarah | find "active"',
@@ -52,14 +53,16 @@ function txWin() {
   TK.map(([t, w, d, f, q, tag], i) => pg(`q${i + 1}`, `<div class="tkc${i === 11 ? " dng" : ""}"><div class="tkh"><b>TICKET #${i + 1}</b><span class="tkt">${tag}</span><i>${t}</i></div>` +
    `<div class="tkm"><div class="tka">${E(f)}</div><div><b>${w}</b><i>${d}</i></div><div class="tks">OPEN</div></div><div class="tkq">“${q}”</div></div>`)).join("") +
   Object.entries(B2).map(([k, [kick, big, items]]) => pg(k, `<div class="kick${k === "b12" || k === "b4" ? " red" : ""}">${kick}</div><div class="big">${big}</div><div class="lis">${items.map(([e, a, b], j) => LI(`${k}_${j + 1}`, e, a, b)).join("")}</div>`)).join("") +
+  pg("wall", `<div class="wall">${TK.map(([t, w, d, f, q, tag], i) => `<div class="wl${i === 11 ? " wd" : ""}" id="wl_${i + 1}"><div class="wlh"><b>#${i + 1}</b><span>${tag}</span></div><div class="wlb">${E(f)}<i>${WALL[i]}</i></div></div>`).join("")}</div>`) +
   pg("score", `<div class="kick">LUNCH BREAK</div><div class="big">HOW MANY DID ${Y("YOU GET?")}</div><div class="scr"><b>6</b><i>closed</i><span>/</span><b class="y">12</b><i>tickets</i></div><div class="scn">Write your score in the comments \u{1F447}</div>`) +
   pg("speed", `<div class="kick">5:00 PM</div><div class="big">SPEED ${Y("ROUND")}</div><div class="spd">${SPD.map(([e, a, b], j) => `<div class="sp"><div class="spq" id="speed_${2 * j + 1}">${E(e)}<b>${a}</b></div><div class="spa" id="speed_${2 * j + 2}">${b}</div></div>`).join("")}</div>`) +
   pg("recap", `<div class="kick">DAY 1 COMPLETE</div><div class="big">12 TICKETS ${Y("CLOSED")}</div><div class="rcg">${RC.map(([a, b], j) => `<div class="rci" id="rc_${j + 1}"><b>${a}</b><i>${b}</i></div>`).join("")}</div>` +
    `<div class="nxt" id="rc_bonus"><span>BONUS</span> any command | clip</div><div class="nxt n2" id="rc_next"><span>NEXT</span> How to get a remote job</div>`) + `</div>`;
 }
+const GPN = [...new Set(SC.sents.flatMap(s => s.act.filter(a => a.k === "set" && a.el === "gpx").map(a => a.v)))];
 function gpWin() {
  return `<div class="win sl" id="w_gp" style="left:0;top:0;width:1600px;height:1000px"><div class="gpk"><div class="kick" id="gp_kick">TICKET 1</div><div class="cmdl" id="gp_head"></div></div>` +
-  `<div class="gpf" id="gp_frame"><img id="gp_img" src="gp/t8c_r.jpg"></div></div>`;
+  `<div class="gpf" id="gp_frame">${GPN.map(n => `<img class="gi" id="gi_${n}" src="gp/${n}.jpg">`).join("")}</div></div>`;
 }
 function side() {
  return `<div id="side"><div class="sdh"><span class="sdl">TM</span><div><b>TM DIAMOND</b><i>${TITLE}</i></div></div>` +
@@ -78,9 +81,9 @@ function buildUI() {
  const pw = document.createElement("div"); pw.id = "presw"; $("stage").insertBefore(pw, $("pres")); pw.appendChild($("pres"));
 }
 const VIS = (id, on) => { $(id).style.visibility = on ? "inherit" : "hidden"; };
-const TXP = [...TK.map((_, i) => `q${i + 1}`), ...Object.keys(B2), "score", "speed", "recap"];
+const TXP = [...TK.map((_, i) => `q${i + 1}`), ...Object.keys(B2), "wall", "score", "speed", "recap"];
 const REV = { speed: 12, rc: 12 }; Object.entries(B2).forEach(([k, v]) => REV[k] = v[2].length);
-const SET0 = { tx: "q1", rcn: "0", gpx: "t8c_r", done: "0", quiz: "0" }; Object.keys(REV).forEach(k => SET0[k] = "0");
+const SET0 = { tx: "q1", rcn: "0", gpx: GPN[0], done: "0", quiz: "0" }; Object.keys(REV).forEach(k => SET0[k] = "0");
 const SETF = {
  tx: v => TXP.forEach(k => VIS("tp_" + k, k === v)),
  rcn: v => { $("rc_bonus").classList.toggle("on", +v >= 1); $("rc_next").classList.toggle("on", +v >= 2); },
@@ -89,16 +92,17 @@ const SETF = {
 };
 Object.entries(REV).forEach(([k, n]) => { SETF[k] = v => { for (let i = 1; i <= n; i++) $(`${k}_${i}`).classList.toggle("on", i <= +v); }; });
 function evAt(k, t) { const L2 = EV.set[k] || []; let c = null; for (const e of L2) { if (e.t <= t) c = e; else break; } return c; }
-let lastImg = "";
+let lastImg = null;
 function CUSTOM(t) {
  $("tb").style.visibility = "hidden";
  { const hk = S.findIndex(s2 => s2.seg !== "hook"), inHook = hk > 0 && t < S[hk].start - 0.3, q = inHook ? 1 : clamp(1 - (t - S[hk].start + 0.3) / 0.4);
    $("gp_frame").style.transformOrigin = "50% 50%";
    const e = evAt("gpx", t), age = e ? t - e.t : 0, z = 1 + 0.035 * clamp(age / 7);
    $("gp_frame").style.transform = q > 0 ? `scale(${1 + 0.12 * q})` : (e && /_z$/.test(e.v) && age < 0.3 ? `scale(${lerp(0.97, 1, eo(age / 0.3))})` : "none");
-   $("gp_img").style.transformOrigin = "20% 25%"; $("gp_img").style.transform = q > 0 ? "none" : `scale(${z})`;
    document.querySelector(".gpk").style.opacity = 1 - q;
-   const src = `gp/${e ? e.v : "t8c_r"}.jpg`; if (src !== lastImg) { $("gp_img").src = src; lastImg = src; } }
+   const nm = e ? e.v : GPN[0]; if (nm !== lastImg) { if (lastImg) $("gi_" + lastImg).style.visibility = "hidden"; $("gi_" + nm).style.visibility = "inherit"; lastImg = nm; }
+   $("gi_" + nm).style.transform = `scale(${z})`; }
+ if (t < 24) TK.forEach((_, i) => { const a = clamp((t - 0.9 - i * 0.42) / 0.3), el = $("wl_" + (i + 1)); el.style.opacity = clamp(a * 2); const hot = i === 11 && t > 9 ? 1 + 0.05 * Math.sin(t * 7) : 1; el.style.transform = `scale(${lerp(0.5, 1, eback(a)) * hot})`; })
  { const e = evAt("done", t), a = e ? t - e.t : 99, q = a < 1.7 ? Math.min(clamp(a / 0.14), 1 - clamp((a - 1.45) / 0.25)) : 0; $("stp").style.opacity = q; $("stp").style.transform = `rotate(-7deg) scale(${lerp(1.7, 1, eo(clamp(a / 0.2)))})`;
    $("sd_n").style.transform = `scale(${1 + 0.35 * Math.max(0, 1 - a / 0.4)})`; }
  { const e = evAt("quiz", t), on = e && e.v !== "0", a = on ? t - e.t : 0; $("qz").style.opacity = on ? clamp(a / 0.15) : 0; if (on) { const nx = (EV.set.quiz || []).find(x => x.t > e.t), d = nx ? nx.t - e.t : 2.4, k = Math.min(2, Math.floor(3 * a / d)); $("qz_n").textContent = 3 - k; $("qz_n").style.transform = `scale(${1.25 - 0.25 * eo(((3 * a / d) % 1) / 0.4)})`; } }

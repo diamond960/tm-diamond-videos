@@ -15,16 +15,14 @@ def TX(page, at): return [CL("gp", at), OP("tx", at), S("tx", page, at)]
 def C(k, n, at): return S(k, str(n), at, snd="pop")
 def DONE(n, at): return S("done", str(n), at, snd="ding")
 def TK(n): return [*TX(f"q{n}", B(-0.35))]
-HK = [{"y": 70, "h": '<span class="anton wh" style="font-size:120px">YOUR FIRST DAY</span>', "t": 0},
-      {"y": 205, "h": '<span class="anton yel" style="font-size:190px">IT HELP DESK</span>', "t": 0.35},
-      {"y": 440, "h": '<span class="anton wh" style="font-size:92px">12 TICKETS.</span> <span class="anton yel" style="font-size:92px">0 TRAINING.</span>', "w": "twelve", "si": 0, "o": -0.05},
-      {"y": 580, "h": '<span class="serif" style="font-size:60px">one of them deletes files…</span>', "w": "delete", "si": 1, "o": -0.1}]
+HK = [{"y": 34, "h": '<span class="anton wh" style="font-size:112px">YOUR FIRST DAY ON THE</span>', "t": 0},
+      {"y": 158, "h": '<span class="anton yel" style="font-size:176px">IT HELP DESK</span>', "t": 0.35}]
 seg("hook", [
- ("i", "It's your first day on the IT help desk. Nobody trained you, and twelve people are already waiting.", [S("gpx", "t8c_r", B(0.0))]),
+ ("i", "It's your first day on the IT help desk. Nobody trained you, and twelve people are already waiting.", [S("tx", "wall", B(0.0))]),
  ("i", "One of them isn't telling you the truth. And one command can delete someone's files, if you add the wrong four characters.", [], 0.35),
  ("i", "All you have is Command Prompt. Let's see how many tickets you can solve before I do.", [], 0.5),
-], hw="gp", hc={"x": 800, "y": 500, "z": 0.8175, "z2": 0.86}, hbg=0.62, hk=HK,
-   chips=["Slow PC", "Who", "Printer", "Login", "Site", "DNS", "Lost", "Port", "Denied", "PATH", "Log", "Copy"])
+], hw="tx", hc={"x": 800, "y": 500, "z": 0.8175, "z2": 0.8175}, hbg=0.0, hk=HK,
+   chips=["Slow", "Who", "Print", "Login", "Site", "DNS", "Lost", "Port", "Deny", "PATH", "Log", "Copy"])
 seg("f1", [
  ("t", "Nine o'clock. Ticket one.", TK(1), 0.25),
  ("x", "David from Sales says his computer is crawling. And yes, he already restarted it.", [], 0.5),
