@@ -1,0 +1,36 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(fonts/Anton.ttf)}@font-face{font-family:Mont;src:url(fonts/Montserrat.ttf);font-weight:100 900}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1920px;overflow:hidden;background:#06080f;position:relative;font-family:Mont}
+#grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:72px 72px}
+.glow{position:absolute;border-radius:50%}
+#g1{left:-200px;top:-80px;width:1100px;height:1100px;background:radial-gradient(circle,rgba(30,120,255,.5) 0%,rgba(30,120,255,.15) 42%,rgba(0,0,0,0) 70%)}
+#g2{right:-260px;top:600px;width:1100px;height:1100px;background:radial-gradient(circle,rgba(255,200,0,.42) 0%,rgba(255,160,0,.12) 42%,rgba(0,0,0,0) 70%)}
+.pill{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font:900 46px Mont;letter-spacing:1px;padding:14px 34px;border-radius:18px;color:#fff}
+#p1{top:112px;background:#e11d2e;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+.big{position:absolute;left:0;width:1080px;text-align:center;font:400 300px/1 Anton;letter-spacing:6px;-webkit-text-stroke:7px #000;paint-order:stroke fill}
+#t1{top:215px;font-size:200px;white-space:nowrap;letter-spacing:2px;color:#fff;text-shadow:0 12px 0 #000,0 0 70px rgba(40,130,255,.9)}
+#t2{top:470px;font-size:240px;color:#FFD60A;text-shadow:0 10px 0 #000,0 0 60px rgba(255,180,0,.7)}
+#w{position:absolute;left:300px;top:760px;width:480px;height:380px}
+#x{position:absolute;left:610px;top:905px;width:210px;height:210px;border-radius:50%;background:#ff1f1f;border:12px solid #fff;display:flex;align-items:center;justify-content:center;font:900 150px/1 Mont;color:#fff;box-shadow:0 14px 34px rgba(0,0,0,.7)}
+#p2{top:1165px;background:#16a34a;font-size:52px}
+#pres{position:absolute;right:-40px;bottom:0;height:780px;filter:drop-shadow(0 0 40px rgba(0,0,0,.7))}
+.tip{position:absolute;left:44px;white-space:nowrap;display:flex;align-items:center;gap:16px;padding:16px 26px 16px 16px;border-radius:22px;background:#fff;box-shadow:0 14px 34px rgba(0,0,0,.6);font:900 44px Mont;color:#111}
+.tip span{width:62px;height:62px;border-radius:16px;display:flex;align-items:center;justify-content:center;font:900 40px Mont;color:#fff;background:#16a34a}
+#k1{top:1330px;transform:rotate(-2deg)}#k2{top:1470px;transform:rotate(1.5deg)}#k3{top:1610px;transform:rotate(-1.5deg)}
+svg#arr{position:absolute;left:600px;top:1020px}
+#t2{font-size:270px}
+#doc{position:absolute;left:150px;top:800px;width:260px;height:320px;background:#fff;border-radius:14px;transform:rotate(-9deg);padding:46px 34px;box-shadow:0 18px 40px rgba(0,0,0,.6)}#doc b{display:block;height:20px;border-radius:10px;background:#a9b3c6;margin-bottom:30px}
+#ar{position:absolute;left:478px;top:890px;font:400 120px/1 "Noto Color Emoji",Mont;color:#FFD60A}
+#pdf{position:absolute;left:660px;top:800px;width:270px;height:320px;border-radius:22px;background:#e11d2e;border:9px solid #fff;color:#fff;font:400 130px/300px Anton;text-align:center;letter-spacing:4px;box-shadow:0 18px 40px rgba(0,0,0,.6)}
+</style></head><body>
+<div id="grid"></div><div class="glow" id="g1"></div><div class="glow" id="g2"></div>
+<div class="pill" id="p1">NO APP TO INSTALL</div>
+<div class="big" id="t1">IPHONE HAS A</div><div class="big" id="t2">SCANNER</div>
+<div id="doc"><b></b><b></b><b></b><b style="width:55%"></b></div><div id="ar">&#10145;</div><div id="pdf">PDF</div>
+<div class="pill" id="p2">ALREADY ON YOUR PHONE</div>
+<img id="pres" src="pres.png">
+<div class="tip" id="k1"><span>1</span>Open Files</div>
+<div class="tip" id="k2"><span>2</span>Scan the paper</div>
+<div class="tip" id="k3"><span>3</span>Save as PDF</div>
+</body></html>
