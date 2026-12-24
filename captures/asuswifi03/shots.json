@@ -1,0 +1,122 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "2021 ASUS TUF Gaming A15 - Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "top",
+        "file":  "001_top.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "all",
+        "file":  "002_all.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "2021 ASUS TUF Gaming A15 - Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "all_clean",
+        "file":  "003_all_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "2021 ASUS TUF Gaming A15 - Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       634,
+                       374
+                   ],
+        "note":  "",
+        "label":  "after",
+        "file":  "004_after.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       634,
+                       374
+                   ],
+        "note":  "find:MediaTek WLAN",
+        "label":  "mtk",
+        "file":  "005_mtk.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "2021 ASUS TUF Gaming A15 - Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       634,
+                       374
+                   ],
+        "note":  "",
+        "label":  "mtk_clean",
+        "file":  "006_mtk_clean.png"
+    }
+]
