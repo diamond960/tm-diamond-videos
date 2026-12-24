@@ -1,0 +1,1862 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How OneForma Works | From Profile to Projects - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "of_100",
+        "file":  "001_of_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How OneForma Works | From Profile to Projects - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "of_pg1",
+        "file":  "002_of_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How OneForma Works | From Profile to Projects - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "of_pg2",
+        "file":  "003_of_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:Fixed rates",
+        "label":  "of_f1",
+        "file":  "004_of_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How OneForma Works | From Profile to Projects - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "of_f1_clean",
+        "file":  "005_of_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:No platform fees",
+        "label":  "of_f2",
+        "file":  "006_of_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How OneForma Works | From Profile to Projects - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "of_f2_clean",
+        "file":  "007_of_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Payments Work | OneForma Help - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ofpay_100",
+        "file":  "008_ofpay_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Payments Work | OneForma Help - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ofpay_pg1",
+        "file":  "009_ofpay_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  10,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:Payoneer",
+        "label":  "ofpay_f1",
+        "file":  "010_ofpay_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Payments Work | OneForma Help - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ofpay_f1_clean",
+        "file":  "011_ofpay_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:Pay cycle",
+        "label":  "ofpay_f2",
+        "file":  "012_ofpay_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Payments Work | OneForma Help - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  13,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ofpay_f2_clean",
+        "file":  "013_ofpay_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Online Transcription Jobs | Apply Today! | GoTranscript - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "gt_100",
+        "file":  "014_gt_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Online Transcription Jobs | Apply Today! | GoTranscript - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  15,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "gt_pg1",
+        "file":  "015_gt_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Online Transcription Jobs | Apply Today! | GoTranscript - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  16,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "gt_pg2",
+        "file":  "016_gt_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:waitlist",
+        "label":  "gt_f1",
+        "file":  "017_gt_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Online Transcription Jobs | Apply Today! | GoTranscript - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  18,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "gt_f1_clean",
+        "file":  "018_gt_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  19,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:not accepting",
+        "label":  "gt_f2",
+        "file":  "019_gt_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Online Transcription Jobs | Apply Today! | GoTranscript - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  20,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "gt_f2_clean",
+        "file":  "020_gt_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Yoruba Transcription Job, Hiring Now! | GoTranscript - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  21,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "gty_100",
+        "file":  "021_gty_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Yoruba Transcription Job, Hiring Now! | GoTranscript - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  22,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "gty_pg1",
+        "file":  "022_gty_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Yoruba Transcription Job, Hiring Now! | GoTranscript - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  23,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "gty_pg2",
+        "file":  "023_gty_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  24,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:every Friday",
+        "label":  "gty_f1",
+        "file":  "024_gty_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Yoruba Transcription Job, Hiring Now! | GoTranscript - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  25,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "gty_f1_clean",
+        "file":  "025_gty_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  26,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:anywhere",
+        "label":  "gty_f2",
+        "file":  "026_gty_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Yoruba Transcription Job, Hiring Now! | GoTranscript - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  27,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "gty_f2_clean",
+        "file":  "027_gty_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Get Paid to Test | Make Money Online | Side Hustle Ideas - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  28,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ut_100",
+        "file":  "028_ut_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Get Paid to Test | Make Money Online | Side Hustle Ideas - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  29,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ut_pg1",
+        "file":  "029_ut_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Get Paid to Test | Make Money Online | Side Hustle Ideas - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  30,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ut_pg2",
+        "file":  "030_ut_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  31,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:PayPal",
+        "label":  "ut_f1",
+        "file":  "031_ut_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Get Paid to Test | Make Money Online | Side Hustle Ideas - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  32,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ut_f1_clean",
+        "file":  "032_ut_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "testersupport.usertesting.com - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  33,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "utpay_100",
+        "file":  "033_utpay_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  34,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:10 USD",
+        "label":  "utpay_f1",
+        "file":  "034_utpay_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "testersupport.usertesting.com - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  35,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "utpay_f1_clean",
+        "file":  "035_utpay_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Which countries can I test in? – UserTesting Knowledge Base - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  36,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "utc_100",
+        "file":  "036_utc_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  37,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:Nigeria",
+        "label":  "utc_f1",
+        "file":  "037_utc_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Which countries can I test in? – UserTesting Knowledge Base - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  38,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "utc_f1_clean",
+        "file":  "038_utc_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Teach online: Become an online tutor at Preply - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  39,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "pr_100",
+        "file":  "039_pr_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Teach online: Become an online tutor at Preply - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  40,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "pr_pg1",
+        "file":  "040_pr_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Teach online: Become an online tutor at Preply - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  41,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "pr_pg2",
+        "file":  "041_pr_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Register to teach on Preply | Preply Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  42,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "prreg_100",
+        "file":  "042_prreg_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Register to teach on Preply | Preply Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  43,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "prreg_pg1",
+        "file":  "043_prreg_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  44,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:Become a tutor",
+        "label":  "prreg_f1",
+        "file":  "044_prreg_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Register to teach on Preply | Preply Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  45,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "prreg_f1_clean",
+        "file":  "045_prreg_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  46,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:18",
+        "label":  "prreg_f2",
+        "file":  "046_prreg_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Register to teach on Preply | Preply Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  47,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "prreg_f2_clean",
+        "file":  "047_prreg_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Preply commission model | Preply Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  48,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "prcom_100",
+        "file":  "048_prcom_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Preply commission model | Preply Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  49,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "prcom_pg1",
+        "file":  "049_prcom_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  50,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:33%",
+        "label":  "prcom_f1",
+        "file":  "050_prcom_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Preply commission model | Preply Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  51,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "prcom_f1_clean",
+        "file":  "051_prcom_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Sell photos, footage clips, illustrations \u0026 vectors | Shutterstock - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  52,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ss_100",
+        "file":  "052_ss_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Sell photos, footage clips, illustrations \u0026 vectors | Shutterstock - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  53,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ss_pg1",
+        "file":  "053_ss_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Sell photos, footage clips, illustrations \u0026 vectors | Shutterstock - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  54,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ss_pg2",
+        "file":  "054_ss_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How do I sell my work on Shutterstock? | Shutterstock Contributor - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  55,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "sshow_100",
+        "file":  "055_sshow_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How do I sell my work on Shutterstock? | Shutterstock Contributor - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  56,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "sshow_pg1",
+        "file":  "056_sshow_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  57,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:18 years old",
+        "label":  "sshow_f1",
+        "file":  "057_sshow_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How do I sell my work on Shutterstock? | Shutterstock Contributor - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  58,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "sshow_f1_clean",
+        "file":  "058_sshow_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Contributor Earnings Structure FAQ | Shutterstock Contributor - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  59,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ssfaq_100",
+        "file":  "059_ssfaq_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  60,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:15%",
+        "label":  "ssfaq_f1",
+        "file":  "060_ssfaq_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Contributor Earnings Structure FAQ | Shutterstock Contributor - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  61,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ssfaq_f1_clean",
+        "file":  "061_ssfaq_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How do I change my payment settings? | Shutterstock Contributor - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  62,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "sspay_100",
+        "file":  "062_sspay_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  63,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:$25",
+        "label":  "sspay_f1",
+        "file":  "063_sspay_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How do I change my payment settings? | Shutterstock Contributor - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  64,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "sspay_f1_clean",
+        "file":  "064_sspay_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Start Selling on Fiverr - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  65,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "fv_100",
+        "file":  "065_fv_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Start Selling on Fiverr - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  66,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "fv_pg1",
+        "file":  "066_fv_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Start Selling on Fiverr - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  67,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "fv_pg2",
+        "file":  "067_fv_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Fiverr works for freelancers – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  68,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "fvhow_100",
+        "file":  "068_fvhow_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  69,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:80%",
+        "label":  "fvhow_f1",
+        "file":  "069_fvhow_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Fiverr works for freelancers – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  70,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "fvhow_f1_clean",
+        "file":  "070_fvhow_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  71,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:14-day",
+        "label":  "fvhow_f2",
+        "file":  "071_fvhow_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Fiverr works for freelancers – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  72,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "fvhow_f2_clean",
+        "file":  "072_fvhow_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Withdrawing your earnings \u0026 managing payout methods – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  73,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "fvpay_100",
+        "file":  "073_fvpay_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  74,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:Bank Transfer",
+        "label":  "fvpay_f1",
+        "file":  "074_fvpay_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Withdrawing your earnings \u0026 managing payout methods – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  75,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "fvpay_f1_clean",
+        "file":  "075_fvpay_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to Use Upwork as a Freelancer | Upwork - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  76,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "up_100",
+        "file":  "076_up_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to Use Upwork as a Freelancer | Upwork - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  77,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "up_pg1",
+        "file":  "077_up_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to Use Upwork as a Freelancer | Upwork - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  78,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "up_pg2",
+        "file":  "078_up_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  79,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:0%-15%",
+        "label":  "up_f1",
+        "file":  "079_up_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to Use Upwork as a Freelancer | Upwork - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  80,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "up_f1_clean",
+        "file":  "080_up_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How To Get Free Connects on Upwork in 2026 - Upwork - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  81,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "upcon_100",
+        "file":  "081_upcon_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  82,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:10 free Connects",
+        "label":  "upcon_f1",
+        "file":  "082_upcon_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How To Get Free Connects on Upwork in 2026 - Upwork - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  83,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "upcon_f1_clean",
+        "file":  "083_upcon_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to spot and avoid task scams | Consumer Advice - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  84,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ftc_100",
+        "file":  "084_ftc_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to spot and avoid task scams | Consumer Advice - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  85,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ftc_pg1",
+        "file":  "085_ftc_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  86,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:product boosting",
+        "label":  "ftc_f1",
+        "file":  "086_ftc_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to spot and avoid task scams | Consumer Advice - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  87,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ftc_f1_clean",
+        "file":  "087_ftc_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  88,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:Never pay anyone",
+        "label":  "ftc_f2",
+        "file":  "088_ftc_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to spot and avoid task scams | Consumer Advice - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  89,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "ftc_f2_clean",
+        "file":  "089_ftc_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Payment Solution for Freelancers | Payoneer - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  90,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "pay_100",
+        "file":  "090_pay_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Payment Solution for Freelancers | Payoneer - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  91,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "pay_pg1",
+        "file":  "091_pay_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  92,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:local bank",
+        "label":  "pay_f1",
+        "file":  "092_pay_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Payment Solution for Freelancers | Payoneer - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  93,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "pay_f1_clean",
+        "file":  "093_pay_f1_clean.png"
+    }
+]
