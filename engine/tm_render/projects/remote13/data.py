@@ -18,11 +18,11 @@ HK = [{"y": 34, "h": '<span class="anton wh" style="font-size:92px">3 REMOTE JOB
       {"y": 158, "h": '<span class="anton yel" style="font-size:176px">ONE IS A SCAM</span>', "t": 0.35}]
 seg("hook", [
  ("i", "Three remote job offers just landed in your inbox. All three say you can work from home. One of them is a scam.", [S("tx", "wall", B(0.0))]),
+ ("i", "Quick note before we start. This video is for education only. I'm not paid by any of these websites, and nobody can promise you a job. It depends on your country, your skills, and the work available.", [], 0.45),
  ("i", "Offer A. Customer support, anywhere in the world, and you apply on the company's own website.", [C("of", 1, W("offer", 0.0))], 0.3),
  ("i", "Offer B. Virtual assistant. You're hired after one chat interview, and they'll send you a cheque to buy your laptop.", [C("of", 2, W("offer", 0.0))], 0.3),
  ("i", "Offer C. Social media assistant, good pay, United States only.", [C("of", 3, W("offer", 0.0))], 0.4),
  ("i", "So which one is the scam? And which one can you really apply for from Nigeria? Pick your answer now. I'll show you near the end.", [], 0.5),
- ("i", "Quick note before we start. This video is for education only. I'm not paid by any of these websites, and nobody can promise you a job. It depends on your country, your skills, and the work available.", [], 0.45),
  ("i", "By the end, you'll know where to search, how to write a CV that gets replies, how to pass the interview, and the one rule that keeps your money safe. Eight steps. And you never pay anyone.", [], 0.45),
 ], hw="tx", hc={"x": 800, "y": 500, "z": 0.8175, "z2": 0.8175}, hbg=0.0, hk=HK,
    chips=["Location", "WWR", "Himalayas", "Remotive", "Your CV", "Message", "Interview", "The scam", "7 days"])
