@@ -1,0 +1,788 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How OneForma Works | From Profile to Projects - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       890,
+                       600
+                   ],
+        "note":  "",
+        "label":  "of_100",
+        "file":  "001_of_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How OneForma Works | From Profile to Projects - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       890,
+                       600
+                   ],
+        "note":  "",
+        "label":  "of_pg1",
+        "file":  "002_of_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       890,
+                       600
+                   ],
+        "note":  "find:Fixed rates",
+        "label":  "of_f1",
+        "file":  "003_of_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How OneForma Works | From Profile to Projects - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       890,
+                       600
+                   ],
+        "note":  "",
+        "label":  "of_f1_clean",
+        "file":  "004_of_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Payments Work | OneForma Help - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       890,
+                       600
+                   ],
+        "note":  "",
+        "label":  "ofpay_100",
+        "file":  "005_ofpay_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       890,
+                       600
+                   ],
+        "note":  "find:Settlement Rules",
+        "label":  "ofpay_f1",
+        "file":  "006_ofpay_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Payments Work | OneForma Help - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       890,
+                       600
+                   ],
+        "note":  "",
+        "label":  "ofpay_f1_clean",
+        "file":  "007_ofpay_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Get Paid to Test | Make Money Online | Side Hustle Ideas - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       890,
+                       600
+                   ],
+        "note":  "",
+        "label":  "ut_100",
+        "file":  "008_ut_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Get Paid to Test | Make Money Online | Side Hustle Ideas - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       392,
+                       367
+                   ],
+        "note":  "",
+        "label":  "ut_x",
+        "file":  "009_ut_x.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How much do tests pay? – Participant Support Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  10,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       392,
+                       367
+                   ],
+        "note":  "",
+        "label":  "utpay_100",
+        "file":  "010_utpay_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       392,
+                       367
+                   ],
+        "note":  "find:exactly how much",
+        "label":  "utpay_f1",
+        "file":  "011_utpay_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How much do tests pay? – Participant Support Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       392,
+                       367
+                   ],
+        "note":  "",
+        "label":  "utpay_f1_clean",
+        "file":  "012_utpay_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "FAQ: Payments – Participant Support Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  13,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       392,
+                       367
+                   ],
+        "note":  "",
+        "label":  "utfaq_100",
+        "file":  "013_utfaq_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       392,
+                       367
+                   ],
+        "note":  "find:14 days",
+        "label":  "utfaq_f1",
+        "file":  "014_utfaq_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "FAQ: Payments – Participant Support Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  15,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       392,
+                       367
+                   ],
+        "note":  "",
+        "label":  "utfaq_f1_clean",
+        "file":  "015_utfaq_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How can I join the UserTesting Network? – Participant Support Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  16,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       392,
+                       367
+                   ],
+        "note":  "",
+        "label":  "utjoin_100",
+        "file":  "016_utjoin_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       392,
+                       367
+                   ],
+        "note":  "find:practice test",
+        "label":  "utjoin_f1",
+        "file":  "017_utjoin_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How can I join the UserTesting Network? – Participant Support Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  18,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       392,
+                       367
+                   ],
+        "note":  "",
+        "label":  "utjoin_f1_clean",
+        "file":  "018_utjoin_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Which countries can I test in? – UserTesting Knowledge Base - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  19,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       328,
+                       421
+                   ],
+        "note":  "",
+        "label":  "utc_100",
+        "file":  "019_utc_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  20,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       328,
+                       421
+                   ],
+        "note":  "find:Nigeria",
+        "label":  "utc_f1",
+        "file":  "020_utc_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Which countries can I test in? – UserTesting Knowledge Base - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  21,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       328,
+                       421
+                   ],
+        "note":  "",
+        "label":  "utc_f1_clean",
+        "file":  "021_utc_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Teach online: Become an online tutor at Preply - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  22,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       328,
+                       421
+                   ],
+        "note":  "",
+        "label":  "pr_100",
+        "file":  "022_pr_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Teach online: Become an online tutor at Preply - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  23,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       328,
+                       421
+                   ],
+        "note":  "",
+        "label":  "pr_pg1",
+        "file":  "023_pr_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Yoruba Transcription Job, Hiring Now! | GoTranscript - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  24,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       328,
+                       421
+                   ],
+        "note":  "",
+        "label":  "gty_100",
+        "file":  "024_gty_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  25,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       328,
+                       421
+                   ],
+        "note":  "find:How much do Yoruba #1",
+        "label":  "gty_q1",
+        "file":  "025_gty_q1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Yoruba Transcription Job, Hiring Now! | GoTranscript - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  26,
+        "rects":  {
+                      "click":  {
+                                    "y":  372,
+                                    "x":  406
+                                }
+                  },
+        "cursor":  [
+                       406,
+                       372
+                   ],
+        "note":  "",
+        "label":  "gty_q1_open",
+        "file":  "026_gty_q1_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  27,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       406,
+                       372
+                   ],
+        "note":  "find:audio minute",
+        "label":  "gty_rate",
+        "file":  "027_gty_rate.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Yoruba Transcription Job, Hiring Now! | GoTranscript - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  28,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       406,
+                       372
+                   ],
+        "note":  "",
+        "label":  "gty_rate_clean",
+        "file":  "028_gty_rate_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  29,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       406,
+                       372
+                   ],
+        "note":  "find:when do I get paid #1",
+        "label":  "gty_q2",
+        "file":  "029_gty_q2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Yoruba Transcription Job, Hiring Now! | GoTranscript - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  30,
+        "rects":  {
+                      "click":  {
+                                    "y":  373,
+                                    "x":  496
+                                }
+                  },
+        "cursor":  [
+                       496,
+                       373
+                   ],
+        "note":  "",
+        "label":  "gty_q2_open",
+        "file":  "030_gty_q2_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  31,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       496,
+                       373
+                   ],
+        "note":  "find:every Friday",
+        "label":  "gty_fri",
+        "file":  "031_gty_fri.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Yoruba Transcription Job, Hiring Now! | GoTranscript - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  32,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       496,
+                       373
+                   ],
+        "note":  "",
+        "label":  "gty_fri_clean",
+        "file":  "032_gty_fri_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Fiverr works for freelancers – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  33,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       496,
+                       373
+                   ],
+        "note":  "",
+        "label":  "fvhow_100",
+        "file":  "033_fvhow_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  34,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       496,
+                       373
+                   ],
+        "note":  "find:80",
+        "label":  "fvhow_f1",
+        "file":  "034_fvhow_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Fiverr works for freelancers – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  35,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       496,
+                       373
+                   ],
+        "note":  "",
+        "label":  "fvhow_f1_clean",
+        "file":  "035_fvhow_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  36,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       496,
+                       373
+                   ],
+        "note":  "find:clearing",
+        "label":  "fvhow_f2",
+        "file":  "036_fvhow_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Fiverr works for freelancers – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  37,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       496,
+                       373
+                   ],
+        "note":  "",
+        "label":  "fvhow_f2_clean",
+        "file":  "037_fvhow_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  38,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       496,
+                       373
+                   ],
+        "note":  "find:Gigs",
+        "label":  "fvhow_f3",
+        "file":  "038_fvhow_f3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Fiverr works for freelancers – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  39,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       496,
+                       373
+                   ],
+        "note":  "",
+        "label":  "fvhow_f3_clean",
+        "file":  "039_fvhow_f3_clean.png"
+    }
+]
