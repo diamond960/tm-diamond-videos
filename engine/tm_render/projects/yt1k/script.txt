@@ -33,6 +33,9 @@
 1.05|0.50|<e2>So let's do one together. Same food, same pot. <e3>Title one. My one pot recipe. <e4>Be honest. Do you care?
 1.03|0.45|<e5>Title two. <e6>Five dinners. <e7>One pot. <e8>Ten dollars.
 1.05|0.35|<e9>What changed? There's a number. <e10>There's a limit. <e11>And there's a small doubt in your head: can you really *do* that?
+1.03|0.30|<e30>Try it on yours. <e31>How to save money? <e32>No. <e33>I stopped buying these *four* things.
+1.03|0.30|<e34>My home workout? <e35>No. <e36>Ten minutes. No gym. *Sleeping* *baby.*
+1.03|0.40|<e37>Learn Excel? <e38>No. <e39>Three buttons, and I leave work by *five.* <e40>Same videos. But now there's a *person* inside.
 1.05|0.35|<e12>Now the picture. This is what beginners make. The whole title, four photos, a logo, an arrow. <e13>And on a phone, it's *this* big. <e14>Can you read it?
 1.05|0.35|<e15>So take things *out.* <e16>One pot. <e17>One price. <e18>That's it. The title tells them what it is. The picture makes them *ask.*
 1.05|0.35|<e19>Then do the one second test. Show it to a friend, small, for *one* second, and take it away. <e20>If they can't tell you what the video is, fix it now. Today it's free. After you film, it's expensive.
@@ -45,6 +48,8 @@
 1.05|0.35|<f8>One. Start in the *middle.* <f9>Not, hi guys, welcome back to my channel. <f10>The pot is already boiling.
 1.05|0.35|<f11>Two. Say what they'll get, and what could go *wrong.* <f12>Five dinners, ten dollars, and one of them is terrible.
 1.05|0.35|<f13>Three. Leave one question *open.* <f14>Which one is terrible? You'll have to stay.
+1.03|0.30|<f20>Hear the difference. The slow way. <f21>Hello everybody, today we're going to talk about cooking, but before we start, please like and subscribe.
+1.00|0.45|<f22>And the fast way. <f23>There are five dinners in this pot. <f24>I paid ten dollars. <f25>And tonight... I have to eat number *three.*
 1.05|0.45|<f15>Did you notice? I've been doing it to *you.* <f16>I still haven't told you how many views a thousand subscribers takes.
 1.05|0.35|<f17>And you don't need a camera. A phone, a window, a quiet room. Film that opening two ways, and keep the one that starts *faster.*
 1.05|0.45|<f18>Now you have a real video. So how do people find it, when nobody knows your name?
