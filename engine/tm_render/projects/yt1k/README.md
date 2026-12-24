@@ -1,0 +1,1 @@
+long/12: cinematic long-video engine (full-frame scenes, real YouTube captures, Mixkit stock clips, word-timed captions, music and sounds from the owner's library on branch yt1k-audio). script.txt -> gen.py -> tts.py am_michael 0.97 -> align.py -> feat.py -> build.py -> sheet.sh (previews) -> mix.py -> part.sh K 5 -> join. Workspace /home/user/yk.
