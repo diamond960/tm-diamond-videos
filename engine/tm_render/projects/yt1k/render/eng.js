@@ -23,7 +23,8 @@ SHOTS.forEach((s,i)=>{s.e=i<SHOTS.length-1?SHOTS[i+1].t:END+1;if(s.e<s.t)console
 SFX.sort((a,b)=>a.t-b.t);window.SFX=SFX.filter(x=>x.k!=='none');
 // captions
 const LINES=[];SEN.forEach((q,si)=>{let cur=[],n=0;const fl=()=>{if(cur.length)LINES.push({w:cur,a:cur[0].start,b:cur[cur.length-1].end});cur=[];n=0};
- q.caps.forEach((c,j)=>{const w={...c,y:YD[si][j]};if(n+c.text.length>38)fl();cur.push(w);n+=c.text.length+1;if(/[.?!]$/.test(c.text)&&n>10||/[,:]$/.test(c.text)&&n>20)fl()});fl()});
+ q.caps.forEach((c,j)=>{cur.push({...c,y:YD[si][j]});n+=c.text.length+1;if(/[.?!]$/.test(c.text)&&n>10||/[,:]$/.test(c.text)&&n>22)fl()});fl()});
+{const O=[];LINES.forEach(l=>{const L=l.w.reduce((s,w)=>s+w.text.length+1,0),k=Math.ceil(L/38);let w=l.w,i=0;for(let q=0;q<k;q++){const g=[];let n=0;while(i<w.length&&(q===k-1||n+w[i].text.length/2<L*(q+1)/k-L*q/k)){n+=w[i].text.length+1;g.push(w[i++])}if(g.length)O.push({w:g,a:g[0].start,b:g[g.length-1].end})}});LINES.length=0;LINES.push(...O)}
 LINES.forEach((l,i)=>{const nx=LINES[i+1];l.e=nx?Math.min(nx.a-.02,l.b+.6):l.b+.6});let lastL=-1;
 // presenter
 CH.build($('#pres'));
@@ -67,7 +68,7 @@ window.render=async t=>{let i=0;while(i<SHOTS.length-1&&SHOTS[i+1].t<=t)i++;cons
  if(!pip){Z*=1+.018*cl((t-s.t)/6);(s.o.punch||[]).forEach(c=>{const g=t-T(c);if(g>0)Z*=1+.07*eo(g/.3)})}
  w.style.transform=pip&&P&&P.pres!=='pip'?`scale(${eb((t-s.t)/.35)})`:'';
  const hide=t>DUR+.5;w.style.opacity=hide?1-cl((t-DUR-.5)/.3):1;
- $('#pres').style.transform=`translate(${X-540*Z}px,${Y-1140*Z}px) scale(${Z})`;CH.update(pst(t));
+ $('#pres').style.transform=`translate(${X-540*Z}px,${Y-1140*Z}px) scale(${Z})`;{const ps=pst(t);if(s.pres==='C'||s.pres==='CU'||s.pres==='L'){const M=x=>/point|thumb|one|two|three|four|five|open_hi/.test(x)?'explain':x;ps.pose=M(ps.pose);ps.prev=M(ps.prev)}CH.update(ps)};
  // captions
  let l=-1;for(let j=0;j<LINES.length;j++)if(t>=LINES[j].a-.03&&t<LINES[j].e){l=j}const c=$('#cap');if(l<0||s.o.nocap){c.style.opacity=0}else{c.style.opacity=1;if(l!==lastL){c.innerHTML='<span class="l">'+LINES[l].w.map(w=>`<u class="${w.y?'y':''}">${w.text}</u>`).join('')+'</span>';lastL=l}
   [...c.querySelectorAll('u')].forEach((u,j)=>{const on=t>=LINES[l].w[j].start-.04;u.className=(LINES[l].w[j].y?'y ':'')+(on?'on':'')});c.style.transform=`translateY(${(1-eo((t-LINES[l].a+.03)/.15))*14}px)`}
