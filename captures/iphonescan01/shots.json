@@ -1,0 +1,822 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to scan documents on your iPhone or iPad - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "main_100",
+        "file":  "001_main_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to scan documents on your iPhone or iPad - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "main_pg1",
+        "file":  "002_main_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to scan documents on your iPhone or iPad - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "main_pg2",
+        "file":  "003_main_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to scan documents on your iPhone or iPad - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "main_pg3",
+        "file":  "004_main_pg3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to scan documents on your iPhone or iPad - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "main_pg4",
+        "file":  "005_main_pg4.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to scan documents on your iPhone or iPad - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "main_pg5",
+        "file":  "006_main_pg5.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to scan documents on your iPhone or iPad - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "main_pg6",
+        "file":  "007_main_pg6.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to scan documents on your iPhone or iPad - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "main_pg7",
+        "file":  "008_main_pg7.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:Use Files to scan",
+        "label":  "main_f1",
+        "file":  "009_main_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to scan documents on your iPhone or iPad - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  10,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "main_f1_clean",
+        "file":  "010_main_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:In the Files app",
+        "label":  "main_f2",
+        "file":  "011_main_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to scan documents on your iPhone or iPad - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "main_f2_clean",
+        "file":  "012_main_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  13,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:Auto mode",
+        "label":  "main_f3",
+        "file":  "013_main_f3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to scan documents on your iPhone or iPad - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "main_f3_clean",
+        "file":  "014_main_f3_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  15,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:Keep Scan",
+        "label":  "main_f4",
+        "file":  "015_main_f4.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to scan documents on your iPhone or iPad - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  16,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "main_f4_clean",
+        "file":  "016_main_f4_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:Choose a location",
+        "label":  "main_f5",
+        "file":  "017_main_f5.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to scan documents on your iPhone or iPad - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  18,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "main_f5_clean",
+        "file":  "018_main_f5_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  19,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:Attachment button",
+        "label":  "main_f6",
+        "file":  "019_main_f6.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How to scan documents on your iPhone or iPad - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  20,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "main_f6_clean",
+        "file":  "020_main_f6_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Scan text and documents in Preview on iPhone - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  21,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "prev_100",
+        "file":  "021_prev_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Scan text and documents in Preview on iPhone - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  22,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "prev_pg1",
+        "file":  "022_prev_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Scan text and documents in Preview on iPhone - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  23,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "prev_pg2",
+        "file":  "023_prev_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  24,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:Tap Scan Documents",
+        "label":  "prev_f1",
+        "file":  "024_prev_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Scan text and documents in Preview on iPhone - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  25,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "prev_f1_clean",
+        "file":  "025_prev_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  26,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:as a PDF",
+        "label":  "prev_f2",
+        "file":  "026_prev_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Scan text and documents in Preview on iPhone - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  27,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "prev_f2_clean",
+        "file":  "027_prev_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  28,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:additional pages",
+        "label":  "prev_f3",
+        "file":  "028_prev_f3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Scan text and documents in Preview on iPhone - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  29,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "prev_f3_clean",
+        "file":  "029_prev_f3_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Scan text and documents in Notes using the iPhone camera - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  30,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "notes_100",
+        "file":  "030_notes_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Scan text and documents in Notes using the iPhone camera - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  31,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "notes_pg1",
+        "file":  "031_notes_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Scan text and documents in Notes using the iPhone camera - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  32,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "notes_pg2",
+        "file":  "032_notes_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Scan text and documents in Notes using the iPhone camera - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  33,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "notes_pg3",
+        "file":  "033_notes_pg3.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  34,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:Scan a document into a note",
+        "label":  "notes_f1",
+        "file":  "034_notes_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Scan text and documents in Notes using the iPhone camera - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  35,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "notes_f1_clean",
+        "file":  "035_notes_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  36,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:saved as a PDF",
+        "label":  "notes_f2",
+        "file":  "036_notes_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Scan text and documents in Notes using the iPhone camera - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  37,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "notes_f2_clean",
+        "file":  "037_notes_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "iPhone User Guide - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  38,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "share_100",
+        "file":  "038_share_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "iPhone User Guide - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  39,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "share_pg1",
+        "file":  "039_share_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  40,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:touch and hold",
+        "label":  "share_f1",
+        "file":  "040_share_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "iPhone User Guide - Apple Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  41,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "share_f1_clean",
+        "file":  "041_share_f1_clean.png"
+    }
+]
