@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="ui.css"><style>
+html,body{width:1280px;height:720px}#s{position:absolute;inset:0;overflow:hidden;background:radial-gradient(ellipse 60% 90% at 82% 60%,rgba(255,214,10,.38),transparent 70%),#0B1020;font-family:Mont;color:#fff}
+#p{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;filter:drop-shadow(0 0 26px rgba(0,0,0,.7))}
+.t{position:absolute;font-family:Anton;line-height:1;white-space:nowrap;text-shadow:0 10px 26px rgba(0,0,0,.7)}</style></head><body><div id="s"><div id="A" style="display:none">
+<div class="t" style="left:44px;top:36px;font-size:150px;color:#8d96ab">0</div><svg style="position:absolute;left:135px;top:66px" width="190" height="100"><path d="M10 50H140" stroke="#FF3B3F" stroke-width="22" stroke-linecap="round"/><path d="M110 12L166 50L110 88Z" fill="#FF3B3F" stroke="#FF3B3F" stroke-width="10" stroke-linejoin="round"/></svg>
+<div class="t" style="left:36px;top:196px;font-size:330px;color:#FFD60A">1,000</div><div class="t" style="left:44px;top:560px;font-size:112px;background:#E1262C;padding:8px 30px 14px;border-radius:20px;text-shadow:none">IN 7 DAYS?</div></div>
+<div id="B" style="display:none"><div class="t" style="left:44px;top:40px;font-size:175px;color:#8d96ab">1,600 VIEWS</div><div class="t" style="left:44px;top:222px;font-size:118px;color:#FF4B4F">+2 SUBS</div><div class="t" style="left:44px;top:385px;font-size:175px">97 VIEWS</div><div class="t" style="left:44px;top:566px;font-size:118px;color:#0b1020;background:#FFD60A;padding:4px 26px 10px;border-radius:18px;text-shadow:none">+9 SUBS</div></div>
+<div id="p"></div></div><script src="char.js"></script><script>
+const v=location.hash.slice(1)||'A';document.getElementById(v).style.display='block';CH.build(document.getElementById('p'));CH.update({t:.8,pose:v=='A'?'thumbs':'shrug',prev:'rest',k:1,face:v=='A'?'excited':'confused',m:v=='A'?.35:.2});
+const z=v=='A'?.68:.62,x=v=='A'?1010:1020,y=v=='A'?300:330;document.getElementById('p').style.transform=`translate(${x-540*z}px,${y-1140*z}px) scale(${z})`;document.title='ok'</script></body></html>
