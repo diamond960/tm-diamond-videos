@@ -1,0 +1,159 @@
+﻿ControlType.Tree | Tree1 | 3,47,419,556
+ControlType.TreeItem | System Summary | 8,49,103,20
+ControlType.TreeItem | Hardware Resources | 27,69,125,20
+ControlType.TreeItem | Components | 27,89,78,20
+ControlType.TreeItem | Software Environment | 27,109,131,20
+ControlType.DataGrid | System Summary | 425,47,852,556
+ControlType.Header | Header | 427,49,831,24
+ControlType.HeaderItem | Item | 427,49,192,24
+ControlType.HeaderItem | Value | 635,49,459,24
+ControlType.ScrollBar | Vertical Scroll Bar | 1258,49,17,552
+ControlType.Button | Back by small amount | 1258,49,17,17
+ControlType.Thumb | Thumb | 1258,66,17,294
+ControlType.Button | Forward by large amount | 1258,360,17,224
+ControlType.Button | Forward by small amount | 1258,584,17,17
+ControlType.DataItem | OS Name | 427,73,675,21
+ControlType.Text | OS Name | 427,73,200,21
+ControlType.Text | Microsoft Windows Server 2025 Datacenter | 627,73,475,21
+ControlType.DataItem | Version | 427,94,675,21
+ControlType.Text | Version | 427,94,200,21
+ControlType.Text | 10.0.26100 Build 26100 | 627,94,475,21
+ControlType.DataItem | Other OS Description  | 427,115,675,21
+ControlType.Text | Other OS Description  | 427,115,200,21
+ControlType.Text | Not Available | 627,115,475,21
+ControlType.DataItem | OS Manufacturer | 427,136,675,21
+ControlType.Text | OS Manufacturer | 427,136,200,21
+ControlType.Text | Microsoft Corporation | 627,136,475,21
+ControlType.DataItem | System Name | 427,157,675,21
+ControlType.Text | System Name | 427,157,200,21
+ControlType.Text | runnervm8z2it | 627,157,475,21
+ControlType.DataItem | System Manufacturer | 427,178,675,21
+ControlType.Text | System Manufacturer | 427,178,200,21
+ControlType.Text | Microsoft Corporation | 627,178,475,21
+ControlType.DataItem | System Model | 427,199,675,21
+ControlType.Text | System Model | 427,199,200,21
+ControlType.Text | Virtual Machine | 627,199,475,21
+ControlType.DataItem | System Type | 427,220,675,21
+ControlType.Text | System Type | 427,220,200,21
+ControlType.Text | x64-based PC | 627,220,475,21
+ControlType.DataItem | System SKU | 427,241,675,21
+ControlType.Text | System SKU | 427,241,200,21
+ControlType.Text | None | 627,241,475,21
+ControlType.DataItem | Processor | 427,262,675,21
+ControlType.Text | Processor | 427,262,200,21
+ControlType.Text | AMD EPYC 9V45 96-Core Processor, 2596 Mhz, 2 Core(s), 4 Logical Processor(s) | 627,262,475,21
+ControlType.DataItem | BIOS Version/Date | 427,283,675,21
+ControlType.Text | BIOS Version/Date | 427,283,200,21
+ControlType.Text | Microsoft Corporation Hyper-V UEFI Release v4.1, 4/22/2026 | 627,283,475,21
+ControlType.DataItem | SMBIOS Version | 427,304,675,21
+ControlType.Text | SMBIOS Version | 427,304,200,21
+ControlType.Text | 3.1 | 627,304,475,21
+ControlType.DataItem | Embedded Controller Version | 427,325,675,21
+ControlType.Text | Embedded Controller Version | 427,325,200,21
+ControlType.Text | 255.255 | 627,325,475,21
+ControlType.DataItem | BIOS Mode | 427,346,675,21
+ControlType.Text | BIOS Mode | 427,346,200,21
+ControlType.Text | UEFI | 627,346,475,21
+ControlType.DataItem | BaseBoard Manufacturer | 427,367,675,21
+ControlType.Text | BaseBoard Manufacturer | 427,367,200,21
+ControlType.Text | Microsoft Corporation | 627,367,475,21
+ControlType.DataItem | BaseBoard Product | 427,388,675,21
+ControlType.Text | BaseBoard Product | 427,388,200,21
+ControlType.Text | Virtual Machine | 627,388,475,21
+ControlType.DataItem | BaseBoard Version | 427,409,675,21
+ControlType.Text | BaseBoard Version | 427,409,200,21
+ControlType.Text | Hyper-V UEFI Release v4.1 | 627,409,475,21
+ControlType.DataItem | Platform Role | 427,430,675,21
+ControlType.Text | Platform Role | 427,430,200,21
+ControlType.Text | Desktop | 627,430,475,21
+ControlType.DataItem | Secure Boot State | 427,451,675,21
+ControlType.Text | Secure Boot State | 427,451,200,21
+ControlType.Text | Off | 627,451,475,21
+ControlType.DataItem | PCR7 Configuration | 427,472,675,21
+ControlType.Text | PCR7 Configuration | 427,472,200,21
+ControlType.Text | Binding Not Possible | 627,472,475,21
+ControlType.DataItem | Windows Directory | 427,493,675,21
+ControlType.Text | Windows Directory | 427,493,200,21
+ControlType.Text | C:\Windows | 627,493,475,21
+ControlType.DataItem | System Directory | 427,514,675,21
+ControlType.Text | System Directory | 427,514,200,21
+ControlType.Text | C:\Windows\system32 | 627,514,475,21
+ControlType.DataItem | Boot Device | 427,535,675,21
+ControlType.Text | Boot Device | 427,535,200,21
+ControlType.Text | \Device\HarddiskVolume2 | 627,535,475,21
+ControlType.DataItem | Locale | 427,556,675,21
+ControlType.Text | Locale | 427,556,200,21
+ControlType.Text | United States | 627,556,475,21
+ControlType.DataItem | Hardware Abstraction Layer | 427,577,675,21
+ControlType.Text | Hardware Abstraction Layer | 427,577,200,21
+ControlType.Text | Version = "10.0.26100.32860" | 627,577,475,21
+ControlType.DataItem | User Name | 427,598,675,21
+ControlType.Text | User Name | 427,598,200,21
+ControlType.Text | runnervm8z2it\runneradmin | 627,598,475,21
+ControlType.DataItem | Time Zone | 427,619,675,21
+ControlType.Text | Time Zone | 427,619,200,21
+ControlType.Text | Coordinated Universal Time | 627,619,475,21
+ControlType.DataItem | Installed Physical Memory (RAM) | 427,640,675,21
+ControlType.Text | Installed Physical Memory (RAM) | 427,640,200,21
+ControlType.Text | 16.0 GB | 627,640,475,21
+ControlType.DataItem | Total Physical Memory | 427,661,675,21
+ControlType.Text | Total Physical Memory | 427,661,200,21
+ControlType.Text | 16.0 GB | 627,661,475,21
+ControlType.DataItem | Available Physical Memory | 427,682,675,21
+ControlType.Text | Available Physical Memory | 427,682,200,21
+ControlType.Text | 13.1 GB | 627,682,475,21
+ControlType.DataItem | Total Virtual Memory | 427,703,675,21
+ControlType.Text | Total Virtual Memory | 427,703,200,21
+ControlType.Text | 18.9 GB | 627,703,475,21
+ControlType.DataItem | Available Virtual Memory | 427,724,675,21
+ControlType.Text | Available Virtual Memory | 427,724,200,21
+ControlType.Text | 16.2 GB | 627,724,475,21
+ControlType.DataItem | Page File Space | 427,745,675,21
+ControlType.Text | Page File Space | 427,745,200,21
+ControlType.Text | 2.88 GB | 627,745,475,21
+ControlType.DataItem | Page File | 427,766,675,21
+ControlType.Text | Page File | 427,766,200,21
+ControlType.Text | C:\pagefile.sys | 627,766,475,21
+ControlType.DataItem | Kernel DMA Protection | 427,787,675,21
+ControlType.Text | Kernel DMA Protection | 427,787,200,21
+ControlType.Text | Off | 627,787,475,21
+ControlType.DataItem | Virtualization-based security | 427,808,675,21
+ControlType.Text | Virtualization-based security | 427,808,200,21
+ControlType.Text | Running | 627,808,475,21
+ControlType.DataItem | Virtualization-based security Required Security Properties | 427,829,675,21
+ControlType.Text | Virtualization-based security Required Security Properties | 427,829,200,21
+ControlType.DataItem | Virtualization-based security Available Security Properties | 427,850,675,21
+ControlType.Text | Virtualization-based security Available Security Properties | 427,850,200,21
+ControlType.Text | Base Virtualization Support, UEFI Code Readonly, Mode Based Execution Control | 627,850,475,21
+ControlType.DataItem | Virtualization-based security Services Configured | 427,871,675,21
+ControlType.Text | Virtualization-based security Services Configured | 427,871,200,21
+ControlType.DataItem | Virtualization-based security Services Running | 427,892,675,21
+ControlType.Text | Virtualization-based security Services Running | 427,892,200,21
+ControlType.DataItem | App Control for Business policy | 427,913,675,21
+ControlType.Text | App Control for Business policy | 427,913,200,21
+ControlType.Text | Enforced | 627,913,475,21
+ControlType.DataItem | App Control for Business user mode policy | 427,934,675,21
+ControlType.Text | App Control for Business user mode policy | 427,934,200,21
+ControlType.Text | Off | 627,934,475,21
+ControlType.DataItem | Automatic Device Encryption Support | 427,955,675,21
+ControlType.Text | Automatic Device Encryption Support | 427,955,200,21
+ControlType.Text | Reasons for failed automatic device encryption: Feature is not available, TPM is not usable, PCR7 binding is not supported, Hardware Security Test Interface failed and device is not Modern Standby, Un-allowed DMA capable bus/device(s) detected, WinRE is not configured, TPM is not usable | 627,955,475,21
+ControlType.DataItem | A hypervisor has been detected. Features required for Hyper-V will not be displayed. | 427,976,675,21
+ControlType.Text | A hypervisor has been detected. Features required for Hyper-V will not be displayed. | 427,976,200,21
+ControlType.Text | Find what: | 145,610,90,25
+ControlType.Edit | Find what: | 240,608,635,29
+ControlType.Button | Find | 880,608,125,25
+ControlType.Button | Close Find | 1010,608,125,25
+ControlType.CheckBox | Search selected category only | 145,642,312,25
+ControlType.CheckBox | Search category names only | 462,642,312,25
+ControlType.TitleBar | System Information | 0,0,1280,23
+ControlType.MenuBar | System Menu Bar | 0,0,22,22
+ControlType.MenuItem | System | 0,0,22,22
+ControlType.Button | Minimize | 1139,0,47,22
+ControlType.Button | Restore | 1186,0,46,22
+ControlType.Button | Close | 1232,0,48,22
+ControlType.MenuBar | Application | 0,23,1280,19
+ControlType.MenuItem | File | 0,23,32,19
+ControlType.MenuItem | Edit | 32,23,34,19
+ControlType.MenuItem | View | 66,23,39,19
+ControlType.MenuItem | Help | 105,23,39,19

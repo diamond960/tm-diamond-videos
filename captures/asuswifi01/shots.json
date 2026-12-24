@@ -1,0 +1,587 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  816,
+                   "h":  641,
+                   "title":  "Settings",
+                   "x":  40
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "net_nowifi",
+        "file":  "001_net_nowifi.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  2,
+        "rects":  {
+                      "power":  {
+                                    "y":  611,
+                                    "w":  32,
+                                    "h":  32,
+                                    "name":  "Power icon",
+                                    "x":  872
+                                }
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "start",
+        "file":  "002_start.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  672,
+                   "title":  "Start",
+                   "x":  0
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       888,
+                       627
+                   ],
+        "note":  "",
+        "label":  "power_menu0",
+        "file":  "003_power_menu0.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  672,
+                   "title":  "Start",
+                   "x":  0
+               },
+        "i":  4,
+        "rects":  {
+                      "power":  {
+                                    "y":  611,
+                                    "w":  32,
+                                    "h":  32,
+                                    "name":  "Power icon",
+                                    "x":  872
+                                },
+                      "shut":  null
+                  },
+        "cursor":  [
+                       888,
+                       627
+                   ],
+        "note":  "",
+        "label":  "power_menu",
+        "file":  "004_power_menu.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Device Manager",
+                   "x":  -8
+               },
+        "i":  5,
+        "rects":  {
+                      "net":  {
+                                  "y":  221,
+                                  "w":  97,
+                                  "h":  18,
+                                  "name":  "Network adapters",
+                                  "x":  62
+                              }
+                  },
+        "cursor":  [
+                       110,
+                       230
+                   ],
+        "note":  "",
+        "label":  "devmgr",
+        "file":  "005_devmgr.png"
+    },
+    {
+        "fg":  {
+                   "y":  432,
+                   "w":  427,
+                   "h":  236,
+                   "title":  "Run",
+                   "x":  8
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       110,
+                       230
+                   ],
+        "note":  "",
+        "label":  "run_msinfo",
+        "file":  "006_run_msinfo.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "System Information",
+                   "x":  -8
+               },
+        "i":  7,
+        "rects":  {
+                      "model":  {
+                                    "y":  199,
+                                    "w":  675,
+                                    "h":  21,
+                                    "name":  "System Model",
+                                    "x":  427
+                                }
+                  },
+        "cursor":  [
+                       110,
+                       230
+                   ],
+        "note":  "",
+        "label":  "msinfo",
+        "file":  "007_msinfo.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "[Windows 11/10] Troubleshooting - Wireless Network (Wi-Fi) Issues | Official Support | ASUS USA - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "",
+        "label":  "faq_100",
+        "file":  "008_faq_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "[Windows 11/10] Troubleshooting - Wireless Network (Wi-Fi) Issues | Official Support | ASUS USA - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "",
+        "label":  "faq_pg1",
+        "file":  "009_faq_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "[Windows 11/10] Troubleshooting - Wireless Network (Wi-Fi) Issues | Official Support | ASUS USA - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  10,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "",
+        "label":  "faq_pg2",
+        "file":  "010_faq_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "find:40 seconds",
+        "label":  "faq_40",
+        "file":  "011_faq_40.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "[Windows 11/10] Troubleshooting - Wireless Network (Wi-Fi) Issues | Official Support | ASUS USA - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "",
+        "label":  "faq_40_clean",
+        "file":  "012_faq_40_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  13,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "find:Shut down",
+        "label":  "faq_shut",
+        "file":  "013_faq_shut.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "[Windows 11/10] Troubleshooting - Wireless Network (Wi-Fi) Issues | Official Support | ASUS USA - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "",
+        "label":  "faq_shut_clean",
+        "file":  "014_faq_shut_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  15,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "find:Wireless connectivity problems",
+        "label":  "faq_wcp",
+        "file":  "015_faq_wcp.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "[Windows 11/10] Troubleshooting - Wireless Network (Wi-Fi) Issues | Official Support | ASUS USA - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  16,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "",
+        "label":  "faq_wcp_clean",
+        "file":  "016_faq_wcp_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "find:System Diagnosis",
+        "label":  "faq_sd",
+        "file":  "017_faq_sd.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "[Windows 11/10] Troubleshooting - Wireless Network (Wi-Fi) Issues | Official Support | ASUS USA - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  18,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "",
+        "label":  "faq_sd_clean",
+        "file":  "018_faq_sd_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  19,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "find:Checkup",
+        "label":  "faq_chk",
+        "file":  "019_faq_chk.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "[Windows 11/10] Troubleshooting - Wireless Network (Wi-Fi) Issues | Official Support | ASUS USA - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  20,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "",
+        "label":  "faq_chk_clean",
+        "file":  "020_faq_chk_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "2021 ASUS TUF Gaming A15 - Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  21,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "",
+        "label":  "drv_100",
+        "file":  "021_drv_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "2021 ASUS TUF Gaming A15 - Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  22,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "",
+        "label":  "drv_pg1",
+        "file":  "022_drv_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "2021 ASUS TUF Gaming A15 - Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  23,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "",
+        "label":  "drv_pg2",
+        "file":  "023_drv_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "2021 ASUS TUF Gaming A15 - Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  24,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "",
+        "label":  "drv_pg3",
+        "file":  "024_drv_pg3.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  25,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "find:MediaTek WLAN",
+        "label":  "drv_mtk",
+        "file":  "025_drv_mtk.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "2021 ASUS TUF Gaming A15 - Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  26,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "",
+        "label":  "drv_mtk_clean",
+        "file":  "026_drv_mtk_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  27,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "find:Networking",
+        "label":  "drv_net",
+        "file":  "027_drv_net.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "2021 ASUS TUF Gaming A15 - Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  28,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       600
+                   ],
+        "note":  "",
+        "label":  "drv_net_clean",
+        "file":  "028_drv_net_clean.png"
+    }
+]

@@ -1,0 +1,354 @@
+﻿ControlType.Pane | 2021 ASUS TUF Gaming A15 - Support - Microsoft Edge | 0,0,1280,672
+ControlType.Button | Minimize | 1142,0,46,40
+ControlType.Button | Restore | 1188,0,46,40
+ControlType.Button | Close | 1234,0,46,40
+ControlType.ToolBar | App bar | 0,40,1280,40
+ControlType.Button | Back | 0,44,36,32
+ControlType.Button | Refresh | 40,44,32,32
+ControlType.Button | View site information | 80,48,24,24
+ControlType.Edit | Address and search bar | 104,48,772,24
+ControlType.Button | Shopping in Microsoft Edge | 880,48,153,24
+ControlType.Button | Enter Reading mode (F9) | 1037,48,24,24
+ControlType.Button | Add this page to favorites (Ctrl+D) | 1065,48,24,24
+ControlType.Button | Favorites | 1097,44,32,32
+ControlType.Button | Profile 1 Profile, Please sign in | 1133,44,32,32
+ControlType.Button | Settings and more (Alt+F) | 1169,44,36,32
+ControlType.Button | Chat | 1205,44,71,32
+ControlType.Text | For quick access, place your favorites here on the favorites bar. | 197,66,386,28
+ControlType.Hyperlink | Manage favorites now | 587,66,122,28
+ControlType.Document | 2021 ASUS TUF Gaming A15 - Support | 4,80,1272,588
+ControlType.Button | Skip to content | 17,137,16,6
+ControlType.Hyperlink | Accessibility help | 17,137,84,38
+ControlType.Hyperlink | ROG | 17,88,31,21
+ControlType.Image | ROG | 17,88,31,17
+ControlType.Hyperlink | Creators | 97,88,45,21
+ControlType.Image | Creators | 97,88,45,17
+ControlType.Hyperlink | AIoT | 191,88,70,21
+ControlType.Image | AIoT | 191,88,70,17
+ControlType.Hyperlink | Powered by ASUS | 935,89,107,16
+ControlType.Button | Gaming | 1059,80,47,34
+ControlType.Button | Business | 1123,80,53,34
+ControlType.Button | Education | 1193,80,60,34
+ControlType.Hyperlink | ASUS Official Site Homepage | 17,132,69,14
+ControlType.Group | Navigation | 116,114,814,48
+ControlType.Hyperlink | ASUS Store | 116,130,31,16
+ControlType.Hyperlink | ASUS Store | 164,114,22,48
+ControlType.Button | Laptops | 203,114,49,48
+ControlType.Button | Handhelds | 269,114,64,48
+ControlType.Button | Displays / Desktops | 350,114,115,48
+ControlType.Button | Motherboards / Components | 482,114,172,48
+ControlType.Button | Networking / IoT / Servers | 671,114,154,48
+ControlType.Button | Accessories | 842,114,70,48
+ControlType.Button | Offers | 975,114,38,48
+ControlType.Button | Support | 1030,114,49,48
+ControlType.Hyperlink | Register | 1096,129,49,18
+ControlType.Button | Search | 1163,129,18,18
+ControlType.Button | Cart, 0 item(s) | 1199,129,18,18
+ControlType.Button | Member Account | 1235,129,18,18
+ControlType.Image | To get missing image descriptions, open the context menu. | 17,199,164,170
+ControlType.Text | Product support for | 246,220,149,22
+ControlType.Text | 2021 ASUS TUF Gaming A15 | 246,250,406,41
+ControlType.Hyperlink | Find another model | 246,306,406,18
+ControlType.Text | By registering your device, you can easily manage your product warranty, get technical support and keep track of your repair status. | 908,219,326,95
+ControlType.Hyperlink | false | 908,331,275,42
+ControlType.TabItem | Driver & Tools | 155,414,189,66
+ControlType.TabItem | FAQ | 343,414,189,66
+ControlType.TabItem | Manual & Document | 531,414,208,66
+ControlType.TabItem | Warranty | 738,414,189,66
+ControlType.TabItem | More Service | 926,414,189,66
+ControlType.Text | DRIVER & TOOLS | 17,531,1236,42
+ControlType.Text | One-click driver download and install | 473,597,298,24
+ControlType.ListItem | Driver & Tools | 452,677,127,48
+ControlType.ListItem | BIOS & FIRMWARE | 640,677,178,48
+ControlType.Text | NEED HELP? | 17,3891,1236,47
+ControlType.ListItem | Find service locations | 17,3953,187,37
+ControlType.Hyperlink | Find service locations | 49,3961,155,21
+ControlType.Group | Please select your CPU or BIOS model name | 17,792,318,20
+ControlType.Text | Please select your CPU or BIOS model name | 17,792,318,20
+ControlType.ComboBox | FA506IC | 17,824,1206,34
+ControlType.Text | FA506IC | 34,831,60,19
+ControlType.Group | Please select OS | 17,876,119,20
+ControlType.Text | Please select OS | 17,876,119,20
+ControlType.ComboBox | 52 | 17,908,1236,34
+ControlType.Text | Windows 11 64-bit | 34,915,132,19
+ControlType.Text | EXPAND ALL | 970,992,99,20
+ControlType.Text | COLLAPSE ALL | 1114,992,117,20
+ControlType.Text | Networking | 17,1012,126,31
+ControlType.Text | Realtek LAN Driver | 42,1080,156,23
+ControlType.Text | Version V1168.002.0909.2021 | 42,1111,188,18
+ControlType.Text | 4.78 MB | 249,1111,53,18
+ControlType.Text | 2022/03/10 | 321,1111,76,18
+ControlType.Text | SHA-256 ：F644918D9B31BD7FAB816461601C5029E6145CDD98B871419D103FBC5EDDA91C | 42,1136,603,18
+ControlType.Text | Severity :  | 42,1152,61,19
+ControlType.Text | RECOMMENDED | 129,1153,110,17
+ControlType.Text | Description : | 42,1208,80,19
+ControlType.Text | Realtek LAN Driver | 42,1226,122,19
+ControlType.Text | Minimum OS Version : | 42,1262,140,19
+ControlType.Text | 
+ | 181,1262,11,19
+ControlType.Text | Windows 11 64-bit 21H2 | 42,1280,149,19
+ControlType.Text | Device List : | 42,1316,76,19
+ControlType.Text | RTL8111H | 42,1334,60,19
+ControlType.Button | false | 1048,1080,180,35
+ControlType.Text | SHOW MORE DESCRIPTION | 42,1303,190,19
+ControlType.Text | See All Downloads | 568,1374,134,21
+ControlType.Text | Chipset | 17,1429,84,32
+ControlType.Text | AMD Chipset | 42,1497,111,24
+ControlType.Text | Version V1.2.0.118 | 42,1528,110,19
+ControlType.Text | 5.22 MB | 171,1528,53,19
+ControlType.Text | 2022/03/10 | 243,1528,76,19
+ControlType.Text | SHA-256 ：C59C91A9F26722469EEEE8FD2B040BD01018A07E32DC02720578CFEDAEA860C9 | 42,1553,627,19
+ControlType.Text | Severity :  | 42,1570,61,19
+ControlType.Text | RECOMMENDED | 129,1571,110,17
+ControlType.Text | Description : | 42,1626,80,19
+ControlType.Text | AMD Chipset Driver for AMD processor in modern, mainstream laptops delivering a powerful communicate serial updates to your laptop computing experiences. | 42,1644,1005,19
+ControlType.Text | Minimum OS Version : | 42,1680,140,19
+ControlType.Text | 
+ | 181,1680,11,19
+ControlType.Text | Windows 11 64-bit 21H2 | 42,1698,149,19
+ControlType.Button | false | 1048,1497,180,36
+ControlType.Text | SHOW MORE DESCRIPTION | 42,1721,190,19
+ControlType.Text | See All Downloads | 568,1792,134,21
+ControlType.Text | Audio | 17,1847,65,32
+ControlType.Text | Realtek Codec Console Application | 42,1915,287,24
+ControlType.Text | SHA-256 ：0E85292F30C19C951B344204EF93BBD08D9E7C50CE28903D3A9517FBDF1E74D8 | 42,1945,619,19
+ControlType.Text | Description : | 42,2000,80,19
+ControlType.Text | This package includes Realtek Codec Console, which provides a central location for making audio-related settings, including changing the volume and muting/unmuting sound. You can also find application and driver information here. | 42,2018,938,37
+ControlType.Hyperlink | DOWNLOAD Realtek Codec Console Application | 1048,1915,180,34
+ControlType.Text | See All Downloads | 568,2127,134,21
+ControlType.Text | Graphics | 17,2182,97,32
+ControlType.Text | NVIDIA Graphic | 42,2250,132,24
+ControlType.Text | Version V30.0.15.1278 | 42,2281,136,19
+ControlType.Text | 805.58 MB | 197,2281,72,19
+ControlType.Text | 2022/06/07 | 288,2281,78,19
+ControlType.Text | SHA-256 ：764B8CDB69EF04E7B43BC666FB427F0B4DF7507990E2786183C971FF6614B0BE | 42,2306,611,19
+ControlType.Text | Severity :  | 42,2323,61,19
+ControlType.Text | RECOMMENDED | 129,2324,110,17
+ControlType.Text | Description : | 42,2379,80,19
+ControlType.Text | NVIDIA Graphic Driver | 42,2397,145,19
+ControlType.Text | Minimum OS Version : | 42,2433,140,19
+ControlType.Text | 
+ | 181,2433,11,19
+ControlType.Text | Windows 11 64-bit 21H2 | 42,2451,149,19
+ControlType.Text | Device List : | 42,2487,76,19
+ControlType.Text | GN20-E3/GN20-P0 | 42,2505,131,19
+ControlType.Button | false | 1048,2250,180,36
+ControlType.Text | SHOW MORE DESCRIPTION | 42,2474,190,19
+ControlType.Text | See All Downloads | 568,2545,134,21
+ControlType.Text | Pointing Device | 17,2600,169,32
+ControlType.Text | ASUS Precision TouchPad Driver | 42,2668,265,24
+ControlType.Text | Version V16.0.0.27 | 42,2699,116,19
+ControlType.Text | 4.34 MB | 177,2699,54,19
+ControlType.Text | 2024/07/22 | 250,2699,76,19
+ControlType.Text | SHA-256 ：BFEC961457A82CF3C8DD202B92D6F06A07AE813C1EE03419492855C552C256ED | 42,2724,620,19
+ControlType.Text | Severity :  | 42,2741,61,19
+ControlType.Text | RECOMMENDED | 129,2742,110,17
+ControlType.Text | Description : | 42,2797,80,19
+ControlType.Text | This package includes ASUS' touchpad driver, which enables communication between the touchpad and the operating system, to provide super-smooth and precise fingertip control with multi-touch gesture support. | 42,2815,977,37
+ControlType.Text | 
+ | 42,2851,11,19
+ControlType.Text | Minimum OS Version : | 42,2869,140,19
+ControlType.Text | Windows 11 64-bit 21H2 | 42,2887,149,19
+ControlType.Text | Device List : | 42,2923,76,19
+ControlType.Text | ELAN/SA555D-2400 | 42,2941,137,19
+ControlType.Button | false | 1048,2668,180,36
+ControlType.Text | SHOW MORE DESCRIPTION | 42,2892,190,19
+ControlType.Text | See All Downloads | 568,2963,134,21
+ControlType.Text | Bluetooth | 17,3018,108,32
+ControlType.Text | MediaTek Bluetooth Driver | 42,3086,219,24
+ControlType.Text | Version V1.3.17.162 | 42,3117,113,19
+ControlType.Text | 5.54 MB | 174,3117,54,19
+ControlType.Text | 2024/06/19 | 247,3117,75,19
+ControlType.Text | SHA-256 ：94ED5059E6FF75A4AB51E5A63AC5D54C8BCAA88001EE8AEBD533D694CADD5A1B | 42,3142,639,19
+ControlType.Text | Severity :  | 42,3158,61,19
+ControlType.Text | RECOMMENDED | 129,3159,110,17
+ControlType.Text | Description : | 42,3214,80,19
+ControlType.Text | This package includes the MediaTek Bluetooth Driver, to support the system to connect to Bluetooth devices. | 42,3232,684,19
+ControlType.Text | Minimum OS Version : | 42,3268,140,19
+ControlType.Text | 
+ | 181,3268,11,19
+ControlType.Text | Windows 11 64-bit 21H2 | 42,3286,149,19
+ControlType.Text | Device List : | 42,3322,76,19
+ControlType.Text | MT7921 | 42,3340,50,19
+ControlType.Button | false | 1048,3086,180,36
+ControlType.Text | SHOW MORE DESCRIPTION | 42,3309,190,19
+ControlType.Text | See All Downloads | 568,3380,134,21
+ControlType.Text | Utilities | 17,3435,82,32
+ControlType.Text | Wireless radio control driver | 42,3503,228,24
+ControlType.Text | Version V1.0.0.14 | 42,3534,106,19
+ControlType.Text | 4.23 MB | 167,3534,53,19
+ControlType.Text | 2021/10/18 | 240,3534,69,19
+ControlType.Text | SHA-256 ：0871DD5076B1E9A47BA9A960E96E6C611FBC099722386EB6FD3624F8F8408279 | 42,3559,608,19
+ControlType.Text | Description : | 42,3615,80,19
+ControlType.Text | Switch to airplane mode via hotkey. | 42,3633,221,19
+ControlType.Text | Minimum OS Version : | 42,3669,140,19
+ControlType.Text | 
+ | 181,3669,11,19
+ControlType.Text | Windows 11 64-bit 21H2 | 42,3687,149,19
+ControlType.Button | false | 1048,3503,180,36
+ControlType.Text | SHOW MORE DESCRIPTION | 42,3710,190,19
+ControlType.Text | See All Downloads | 568,3781,134,21
+ControlType.ListItem | Products certified by the Federal Communications Commission and Industry Canada will be distributed in the United States and Canada. Please visit the ASUS USA and ASUS Canada websites for information about locally available products. | 49,4109,586,61
+ControlType.ListItem | All specifications are subject to change without notice. Please check with your supplier for exact offers. Products may not be available in all markets. | 49,4171,586,41
+ControlType.ListItem | Specifications and features vary by model, and all images are illustrative. Please refer to specification pages for full details. | 49,4213,586,41
+ControlType.ListItem | PCB color and bundled software versions are subject to change without notice. | 49,4255,586,21
+ControlType.ListItem | Brand and product names mentioned are trademarks of their respective companies. | 49,4277,586,41
+ControlType.ListItem | The terms HDMI, HDMI High-Definition Multimedia Interface, HDMI Trade dress and the HDMI Logos are trademarks or registered trademarks of HDMI Licensing Administrator, Inc.   | 49,4319,586,61
+ControlType.Text | Shop and Learn | 37,4469,100,19
+ControlType.ListItem | Laptops | 37,4500,279,17
+ControlType.Text | Laptops | 37,4500,48,17
+ControlType.Hyperlink | For Home | 37,4531,59,18
+ControlType.Hyperlink | For Work | 37,4561,54,18
+ControlType.Hyperlink | For Creators | 37,4591,73,18
+ControlType.Hyperlink | For Students | 37,4621,75,18
+ControlType.Hyperlink | For Gaming | 37,4651,69,18
+ControlType.Hyperlink | Accessories | 37,4681,70,18
+ControlType.ListItem | Handhelds | 37,4711,279,17
+ControlType.Text | Handhelds | 37,4711,64,17
+ControlType.Hyperlink | Wearable | 37,4742,56,18
+ControlType.Hyperlink | Accessories | 37,4772,70,18
+ControlType.ListItem | Displays / Desktops | 37,4802,279,17
+ControlType.Text | Displays / Desktops | 37,4802,116,17
+ControlType.Hyperlink | Monitors | 37,4833,53,18
+ControlType.Hyperlink | Gaming Desktops | 37,4863,105,18
+ControlType.Hyperlink | All-in-One PCs | 37,4893,89,18
+ControlType.Hyperlink | Tower PCs | 37,4923,62,18
+ControlType.Hyperlink | Mini PCs | 37,4953,53,18
+ControlType.Hyperlink | NUCs | 37,4983,36,18
+ControlType.Hyperlink | Workstations | 37,5013,78,18
+ControlType.Hyperlink | Projectors | 37,5043,61,18
+ControlType.Hyperlink | Accessories | 37,5073,70,18
+ControlType.Hyperlink | Glasses | 37,5103,45,18
+ControlType.ListItem | Motherboards / Components | 37,5133,279,17
+ControlType.Text | Motherboards / Components | 37,5133,172,17
+ControlType.Hyperlink | Motherboards | 37,5164,84,18
+ControlType.Hyperlink | Gaming Case | 332,4500,79,18
+ControlType.Hyperlink | Cooling | 332,4530,46,18
+ControlType.Hyperlink | Graphics Cards | 332,4560,90,18
+ControlType.Hyperlink | Power Supply Units | 332,4590,114,18
+ControlType.Hyperlink | Sound Cards | 332,4620,76,18
+ControlType.Hyperlink | Optical Drives | 332,4650,84,18
+ControlType.Hyperlink | Data Storage | 332,4680,77,18
+ControlType.ListItem | Networking / IoT / Servers | 332,4710,279,17
+ControlType.Text | Networking / IoT / Servers | 332,4710,155,17
+ControlType.Hyperlink | Routers | 332,4741,46,18
+ControlType.Hyperlink | Whole Home Mesh WiFi System | 332,4771,190,18
+ControlType.Hyperlink | Wireless Adapters | 332,4801,107,18
+ControlType.Hyperlink | Wired Solutions | 332,4831,94,18
+ControlType.Hyperlink | AIoT & Industrial Solution | 332,4861,148,18
+ControlType.Hyperlink | Desktop AI supercomputer | 332,4891,158,18
+ControlType.Hyperlink | Smart Home | 332,4921,74,18
+ControlType.ListItem | Accessories | 332,4951,279,17
+ControlType.Text | Accessories | 332,4951,71,17
+ControlType.Hyperlink | Keyboards | 332,4982,63,18
+ControlType.Hyperlink | Mice and Mouse Pads | 332,5012,129,18
+ControlType.Hyperlink | Headsets and Audio | 332,5042,118,18
+ControlType.Hyperlink | Streaming Kits | 332,5072,86,18
+ControlType.Hyperlink | Apparel, Bags & Gear | 332,5102,124,18
+ControlType.Hyperlink | Adapters and Chargers | 332,5132,136,18
+ControlType.Hyperlink | Docks, Dongles and Cable | 332,5162,154,18
+ControlType.Hyperlink | ROG SAGA | 332,5192,69,18
+ControlType.Text | About Us | 635,4469,60,19
+ControlType.ListItem | About ASUS | 635,4500,275,17
+ControlType.Hyperlink | About ASUS | 635,4500,74,18
+ControlType.ListItem | Careers | 635,4530,275,17
+ControlType.Hyperlink | Careers | 635,4530,46,18
+ControlType.ListItem | News | 635,4560,275,17
+ControlType.Hyperlink | News | 635,4560,33,18
+ControlType.ListItem | Press Room | 635,4590,275,17
+ControlType.Hyperlink | Press Room | 635,4590,70,18
+ControlType.ListItem | Where to Buy | 635,4620,275,17
+ControlType.Hyperlink | Where to Buy | 635,4620,81,18
+ControlType.ListItem | ASUSTOR Inc. | 635,4650,275,17
+ControlType.Hyperlink | ASUSTOR Inc. | 635,4650,86,18
+ControlType.Text | Learn More | 635,4680,74,19
+ControlType.ListItem | Accessibility Policy | 635,4711,275,17
+ControlType.Hyperlink | Accessibility Policy | 635,4711,111,18
+ControlType.ListItem | AI PC | 635,4741,275,17
+ControlType.Hyperlink | AI PC | 635,4741,34,18
+ControlType.ListItem | Advanced AI PCs | 635,4771,275,17
+ControlType.Hyperlink | Advanced AI PCs | 635,4771,102,18
+ControlType.ListItem | Asus Design Center | 635,4801,275,17
+ControlType.Hyperlink | Asus Design Center | 635,4801,116,18
+ControlType.ListItem | Become a Reseller | 635,4831,275,17
+ControlType.Hyperlink | Become a Reseller | 635,4831,109,18
+ControlType.ListItem | Partner Portal | 635,4861,275,17
+ControlType.Hyperlink | Partner Portal | 635,4861,81,18
+ControlType.ListItem | Aura | 635,4891,275,17
+ControlType.Hyperlink | Aura | 635,4891,28,18
+ControlType.ListItem | Rate Your Gear | 635,4921,275,17
+ControlType.Hyperlink | Rate Your Gear | 635,4921,89,18
+ControlType.ListItem | Powered by ASUS | 635,4951,275,17
+ControlType.Hyperlink | Powered by ASUS | 635,4951,106,18
+ControlType.Text | Support / Services | 934,4469,117,19
+ControlType.ListItem | ASUS Premium Care | 934,4500,275,17
+ControlType.Hyperlink | ASUS Premium Care | 934,4500,122,18
+ControlType.ListItem | ASUS Repair Services | 934,4530,275,17
+ControlType.Hyperlink | ASUS Repair Services | 934,4530,128,18
+ControlType.ListItem | ASUS Support Videos | 934,4560,275,17
+ControlType.Hyperlink | ASUS Support Videos | 934,4560,128,18
+ControlType.ListItem | Commercial Support | 934,4590,275,17
+ControlType.Hyperlink | Commercial Support | 934,4590,122,18
+ControlType.ListItem | Contact Us | 934,4620,275,17
+ControlType.Hyperlink | Contact Us | 934,4620,66,18
+ControlType.ListItem | Deal Registration | 934,4650,275,17
+ControlType.Hyperlink | Deal Registration | 934,4650,101,18
+ControlType.ListItem | Product Registration | 934,4680,275,17
+ControlType.Hyperlink | Product Registration | 934,4680,122,18
+ControlType.ListItem | Rebate Center | 934,4710,275,17
+ControlType.Hyperlink | Rebate Center | 934,4710,86,18
+ControlType.ListItem | Recalls | 934,4740,275,17
+ControlType.Hyperlink | Recalls | 934,4740,42,18
+ControlType.ListItem | Security Advisory | 934,4770,275,17
+ControlType.Hyperlink | Security Advisory | 934,4770,102,18
+ControlType.ListItem | Shopping FAQ | 934,4800,275,17
+ControlType.Hyperlink | Shopping FAQ | 934,4800,87,18
+ControlType.ListItem | Warranty Extension | 934,4830,275,17
+ControlType.Hyperlink | Warranty Extension | 934,4830,115,18
+ControlType.ListItem | Product Recycling | 934,4860,275,17
+ControlType.Hyperlink | Product Recycling | 934,4860,108,18
+ControlType.ListItem | ASUS Product Warranty Information | 934,4890,275,17
+ControlType.Hyperlink | ASUS Product Warranty Information | 934,4890,212,18
+ControlType.Text | Community / Sustainability | 934,4920,172,19
+ControlType.ListItem | MyASUS | 934,4951,275,17
+ControlType.Hyperlink | MyASUS | 934,4951,53,18
+ControlType.ListItem | ASUS Blog | 934,4981,275,17
+ControlType.Hyperlink | ASUS Blog | 934,4981,65,18
+ControlType.ListItem | ASUS PCDIY | 934,5011,275,17
+ControlType.Hyperlink | ASUS PCDIY | 934,5011,78,18
+ControlType.ListItem | Insider's Edge | 934,5041,275,17
+ControlType.Hyperlink | Insider's Edge | 934,5041,83,18
+ControlType.ListItem | Edge Up | 934,5071,275,17
+ControlType.Hyperlink | Edge Up | 934,5071,52,18
+ControlType.ListItem | Armoury Crate | 934,5101,275,17
+ControlType.Hyperlink | Armoury Crate | 934,5101,87,18
+ControlType.ListItem | ESG | 934,5131,275,17
+ControlType.Hyperlink | ESG | 934,5131,27,18
+ControlType.ListItem | Environment | 934,5161,275,17
+ControlType.Hyperlink | Environment | 934,5161,76,18
+ControlType.Text | Get the latest deals and more | 37,5232,186,19
+ControlType.Edit | Enter email address | 37,5257,240,41
+ControlType.Button | Sign up | 285,5257,87,41
+ControlType.Hyperlink | Instagram | 419,5256,41,41
+ControlType.Hyperlink | YouTube | 483,5256,41,41
+ControlType.Hyperlink | Facebook | 547,5256,41,41
+ControlType.Hyperlink | Twitter | 611,5256,41,41
+ControlType.Hyperlink | LinkedIn | 675,5256,41,41
+ControlType.Hyperlink | Pinterest | 739,5256,41,41
+ControlType.Hyperlink | Edge Up | 803,5256,41,41
+ControlType.Hyperlink |  Glassdoor | 867,5256,41,41
+ControlType.Hyperlink | ASUS TikTok | 931,5256,41,41
+ControlType.Hyperlink |  Heartbeat ASUS DIY PC | 995,5256,41,41
+ControlType.Button | United States / English | 1078,5338,155,25
+ControlType.Text | ©ASUSTeK Computer Inc. All rights reserved. | 37,5342,266,17
+ControlType.Hyperlink | Terms of Use Notice | 326,5338,119,25
+ControlType.Hyperlink | Privacy Policy | 468,5338,82,25
+ControlType.Hyperlink | Export Control and Sanctions Compliance | 573,5338,246,25
+ControlType.Button | Cookie Settings | 842,5338,94,25
+ControlType.Button | close AI assistant hint popup | 1150,532,25,25
+ControlType.Button | Open AI Assistant | 1190,539,60,60
+ControlType.Tab | Tab bar | 2,0,1140,41
+ControlType.Button | Search tabs | 4,0,32,36
+ControlType.TabItem | 2021 ASUS TUF Gaming A15 - Support - Memory usage - 146 MB | 32,0,256,41
+ControlType.Button | Close tab | 256,12,16,16
+ControlType.Button | New Tab | 284,0,32,41
