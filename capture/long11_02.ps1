@@ -29,11 +29,11 @@ Go 'https://participant-support.usertesting.com/hc/en-us/articles/38745458217235
 Go 'https://help.usertesting.com/hc/en-us/articles/11880389286429-Which-countries-can-I-test-in' 'utc' @('Nigeria')
 Go 'https://preply.com/en/teach' 'pr' @() 1
 Dump-Names 'pr'
-Go 'https://gotranscript.com/yoruba-transcription-job' 'gty' @('How much do Yoruba')
-$h = Hl-Center; if ($h) { Click $h[0] $h[1]; Start-Sleep -Seconds 2; Shot 'gty_open' }
+Go 'https://gotranscript.com/yoruba-transcription-job' 'gty' @()
+Find-Click 'How much do Yoruba' 1 'gty_q1'
 Find-Text 'audio minute' 'gty_rate'
-Find-Text 'Payouts are' 'gty_fri'
-Find-Text 'weekly' 'gty_week'
+Find-Click 'when do I get paid' 1 'gty_q2'
+Find-Text 'every Friday' 'gty_fri'
 Go 'https://help.fiverr.com/hc/en-us/articles/34069565843985-How-Fiverr-works-for-freelancers' 'fvhow' @('80', 'clearing', 'Gigs')
 Close-Edge
 Save-Log
