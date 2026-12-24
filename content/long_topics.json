@@ -207,7 +207,7 @@
    "n": 22,
    "topic": "Your first day on the IT help desk: 12 tickets, 12 CMD commands",
    "category": "E",
-   "status": "making",
+   "status": "on hold (owner 2026-12-24: wants money videos)",
    "approved_at": "2026-12-24",
    "monthly_searches": null,
    "notes": "long/10",
@@ -235,7 +235,7 @@
    "n": 25,
    "topic": "PowerShell for IT support: a day of tickets solved with PowerShell",
    "category": "E",
-   "status": "approved",
+   "status": "proposed",
    "approved_at": "2026-12-24",
    "monthly_searches": null,
    "notes": "Not the PowerShell toolkit Short. New situation, not a copy of long/10."
@@ -275,6 +275,14 @@
    "approved_at": "2026-12-24",
    "monthly_searches": null,
    "notes": "New commands only: tracert, pathping, arp, route print, getmac, netsh, nbtstat, telnet/Test-NetConnection. ICMP is blocked on the capture PC - test what really works before scripting. Not ipconfig/ping/nslookup again. OVERLAPS the 30 CMD Commands video (tracert, pathping, arp, netsh): needs his yes."
+  },
+  {
+   "n": 30,
+   "topic": "How to Make Money Online in 2027: 8 websites, one is a trap (OneForma, GoTranscript, UserTesting, Preply, Shutterstock, Fiverr, Upwork)",
+   "evidence": "vidIQ 2026-12-24: make money online 2027 = 300,860/month (US 23%, NG 10%, IN 9%); how to make money online = 1,942,479/month",
+   "monthly_searches": 300860,
+   "status": "making",
+   "long": "long/11"
   }
  ]
 }

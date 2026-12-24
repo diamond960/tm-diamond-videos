@@ -1,5 +1,10 @@
 # TM Diamond house style (permanent owner rules, from 2026-11-06)
 
+## NEWEST OWNER RULES (2026-12-24) - these override anything older, in any file or task prompt
+1. NEVER CUT A VIDEO INTO PIECES unless he asks for it for that video. "If the video is supposed to be 1 minute or 2 minutes, let it be... if it is supposed to be 55 seconds, let it be 55 seconds. Don't divide it, don't cut it into different parts. If I want you to cut it, I will tell you." No Instagram clips, no 15-18 s parts, no ig_clips. One video = one file.
+2. SHORT VIDEO LAYOUT = HIS TEAM DIAMOND TEMPLATE, ALWAYS: the tutorial (real screen) on top, his PRESENTER IN RED below it (templates/tmd/bottom.mp4, bottom band 1292-1920, with top.png as the logo strip). The presenter is on screen from the first second to the last. Never a blurred background, never a video without the presenter, never the cartoon presenter in a Short.
+3. LONG YOUTUBE VIDEOS = HOW TO MAKE MONEY ONLINE first (sites people can really use, survey apps, remote jobs). IT/CMD long videos only when he asks for one.
+
 These rules override anything older in SPEC.md, LONGFORM.md or a task prompt.
 
 ## ORGANIZED, NOT RANDOM (owner rule, 2026-11-06)
