@@ -83,7 +83,7 @@ seg("f6", [
  ("x", "Computers don't know names. They need a number for every website, and a DNS server is the phone book that gives it to them.", [*TX("b6", W("computers", -0.2)), C("b6", 1, W("number", 0.0)), C("b6", 2, W("phone", 0.0))], 0.3),
  ("x", "So ask the phone book. Type {nslookup,|N S lookup,} then the site.", [*G("t6a_t", W("type", -0.1), True), *G("t6a_r", W("site", 0.35))], 0.3),
  ("x", "The top tells you which server answered. Below it are the site's addresses. If you get addresses, the name works.", [*G("t6a_z", W("top", -0.1))], 0.3),
- ("x", "Here's the part most beginners miss. Add [8.8.8.8|eight, eight, eight, eight] at the end, and you're asking Google's phone book instead.", [*G("t6b_t", W("add", -0.1)), *G("t6b_z", W("google", -0.2))], 0.3),
+ ("x", "Here's the part most beginners miss. Add [8.8.8.8|eight, eight, eight, eight] at the end, and you're asking Google's phone book instead.", [*G("t6b_t", W("add", -0.1)), *G("t6b_z", W("googles", -0.2))], 0.3),
  ("x", "If Google finds the site and your own server doesn't, you've found the guilty one. It's your DNS, not the website.", [*TX("b6", W("if", -0.2)), C("b6", 3, W("google", 0.0)), C("b6", 4, W("guilty", 0.0))], 0.35),
  ("x", "The quick fix is to clear the old answers with {ipconfig /flushdns.|I P config, slash flush D N S.} And if it keeps happening, change the DNS server in your network settings, or tell the network team. You have proof.", [DONE(6, W("proof", 0.0))], 0.5),
 ], n=6, b1="11:50", name="One site won't open")
