@@ -173,3 +173,17 @@ html,body{width:1920px;height:1080px}
 .wd .wlh{background:#dc2626}.wlb{display:flex;align-items:center;gap:14px;padding:18px 16px;color:#12151f}.wlb .emo{font-size:60px}.wlb i{font:900 30px/1.1 Mont,sans-serif;font-style:normal}
 .lscr{opacity:1}
 #wall{background:#0a0d18}.dicon{display:none}
+
+/* ===== make money 2027 (long/11) ===== */
+#presw{display:none}
+.ofr{display:flex;align-items:center;gap:44px;padding:70px 56px 90px}.ofr .tka{width:230px;height:230px;flex:none}.ofr .tka .emo{font-size:140px}
+.ofr b{display:block;font:900 84px/1.12 Mont,sans-serif;letter-spacing:-1px}.ofr i{display:block;font:800 48px Mont,sans-serif;font-style:normal;color:#16803c;margin-top:22px}
+.wall{gap:18px;top:440px}.wl{height:232px}.wlh{height:58px;background:#16803c}.wlh b{font-size:40px}.wlb{padding:26px 18px}.wlb .emo{font-size:74px}.wlb i{font-size:32px}
+.wall.w2{top:290px}.wall.w2 .wl{opacity:1;height:210px}.wall.w2 .wlh{background:#2563eb}#tp_score .scn{position:absolute;left:100px;bottom:80px}
+.lis.l5{gap:10px;margin-top:22px}.lis.l5 .li{padding:7px 24px}.lis.l5 .lic{width:70px;height:70px}.lis.l5 .lic .emo{font-size:42px}.lis.l5 .li b{font-size:37px}.lis.l5 .li i{font-size:24px}
+.big{font-size:104px}.cmdl{font:400 78px/1 Anton,sans-serif;letter-spacing:2px;color:#fff}
+#trp{position:absolute;left:0;top:0;width:1308px;height:816px;z-index:62;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 50%,#b91c1c 0%,#450a0a 80%)}
+.trn{font:900 60px Mont,sans-serif;color:#fff;letter-spacing:6px}.trb{font:400 300px/1.1 Anton,sans-serif;color:#fff;letter-spacing:6px;text-shadow:0 16px 0 rgba(0,0,0,.45)}
+.rcg{grid-template-columns:repeat(4,1fr)}.rci{height:170px;padding:30px 24px}.rci b{font:900 38px Mont,sans-serif}.rtr.on{border-color:#ff3b3b;background:rgba(255,59,59,.22)}.rtr b{color:#ff6b6b}
+#tp_recap .nxt.nvp{background:#dc2626}
+.sdu{font-size:44px}
