@@ -143,8 +143,8 @@ html,body{width:1920px;height:1080px}
 #tp_recap .li b{font-size:36px}#tp_recap .li i{font-size:23px}
 #tp_recap .nxt{bottom:36px;right:70px;font-size:32px;padding:12px 22px}#tp_recap .nvr{bottom:36px;left:90px;font-size:28px;padding:14px 22px}
 /* ===== IT help desk (long/10) ===== */
-.r{color:#ff4d4d!important}.pip{font:900 60px JetBrainsMono,monospace;color:#FFD60A}
-.cmdl{font:800 58px/1 JB,"JetBrains Mono","JetBrainsMono",monospace;color:#FFD60A;white-space:nowrap}
+.r{color:#ff4d4d!important}.pip{font:900 60px Mono,monospace;color:#FFD60A}
+.cmdl{font:800 58px/1 Mono,monospace;color:#FFD60A;white-space:nowrap}
 .gpk{left:125px;top:60px;gap:24px;align-items:center}.gpk .kick{margin:0;white-space:nowrap}
 .tkc{margin-top:70px;background:#f6f7fb;color:#12151f;border-radius:34px;box-shadow:0 40px 90px rgba(0,0,0,.7);overflow:hidden}
 .tkh{display:flex;align-items:center;gap:26px;background:#2563eb;color:#fff;padding:26px 44px}.tkh b{font:400 64px/1 Anton,sans-serif;letter-spacing:2px}.tkh i{margin-left:auto;font:900 44px Mont,sans-serif;font-style:normal}
@@ -161,8 +161,8 @@ html,body{width:1920px;height:1080px}
 .scn{margin-top:40px;font:900 50px Mont,"Noto Color Emoji",sans-serif;color:#fff}
 .spd{margin-top:34px;display:flex;flex-direction:column;gap:13px}.sp{display:flex;gap:18px}.spq,.spa{height:88px;border-radius:20px;display:flex;align-items:center;padding:0 28px;opacity:.12}
 .spq{width:610px;gap:22px;background:rgba(255,255,255,.08);border:3px solid rgba(255,255,255,.16)}.spq .emo{font-size:46px}.spq b{font:900 40px Mont,sans-serif;color:#fff}
-.spa{flex:1;background:#FFD60A;color:#111;font:800 40px JB,"JetBrains Mono","JetBrainsMono",monospace}.spq.on,.spa.on{opacity:1}
+.spa{flex:1;background:#FFD60A;color:#111;font:800 40px Mono,monospace}.spq.on,.spa.on{opacity:1}
 .rcg{margin-top:34px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.rci{height:118px;border-radius:20px;background:rgba(255,255,255,.07);border:3px solid rgba(255,255,255,.14);padding:18px 24px;opacity:.12}.rci.on{opacity:1;border-color:rgba(255,214,10,.6)}
-.rci b{display:block;font:800 34px JB,"JetBrains Mono","JetBrainsMono",monospace;color:#FFD60A;white-space:nowrap}.rci i{display:block;font:800 28px Mont,sans-serif;font-style:normal;color:#fff;margin-top:6px}
+.rci b{display:block;font:800 34px Mono,monospace;color:#FFD60A;white-space:nowrap}.rci i{display:block;font:800 28px Mont,sans-serif;font-style:normal;color:#fff;margin-top:6px}
 #tp_recap .big{font-size:92px}#tp_recap .nxt{left:100px;right:auto;bottom:44px}#tp_recap .nxt.n2{left:auto;right:100px}
 .sdu{white-space:nowrap}
