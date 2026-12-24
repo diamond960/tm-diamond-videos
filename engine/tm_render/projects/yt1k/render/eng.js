@@ -36,7 +36,7 @@ function pst(t){let p='rest',pv='rest',f='smile',tp=-9;for(const e of PEV){if(e.
 // web camera
 function webcam(s,t){const K=s.o.web;let a=K[0],r=[...K[0]];for(let i=1;i<K.length;i++){const k=K[i],tt=T(k[0]);if(t<tt)break;const e=eio((t-tt)/(k[6]||.9));r=[0,lp(r[1],k[1],e),lp(r[2],k[2],e),Math.exp(lp(Math.log(r[3]),Math.log(k[3]),e)),lp(r[4]||0,k[4]||0,e),lp(r[5]||0,k[5]||0,e)]}
  const dt=t-s.t,z=r[3]*1.2*(1+.008*dt),x=960-r[1]*z,y=540-r[2]*z;s.web.style.transform=`translate(960px,540px) rotateY(${(r[4]||0)+Math.sin(dt*.5)*.5}deg) rotateX(${r[5]||0}deg) translate(-960px,-540px) translate(${x}px,${y}px) scale(${z})`}
-const cache={};async function frame(id,n){const k=id+'/'+n;if(!cache[k]){const im=new Image();im.src='../../br/f/'+id+'/'+String(n).padStart(3,'0')+'.jpg';cache[k]=im.decode().then(()=>im).catch(()=>null);const ks=Object.keys(cache);if(ks.length>40)delete cache[ks[0]]}return cache[k]}
+const cache={};async function frame(id,n){const k=id+'/'+n;if(!cache[k]){const im=new Image();im.src='../../br/f/'+id+'/'+String(n).padStart(3,'0')+'.jpg';cache[k]=im.decode().then(()=>im).catch(()=>null);const ks=Object.keys(cache);if(ks.length>12)delete cache[ks[0]]}return cache[k]}
 const fmt=n=>Math.round(n).toLocaleString('en-US');
 async function draw(s,t,main){const st=s.el.style;st.display='block';const dt=t-s.t,D=Math.min(s.e,END)-s.t;
  let z=1+.035*cl(dt/Math.max(D,4));(s.o.punch||[]).forEach(c=>{const q=t-T(c);if(q>0)z+=.05*eo(q/.35)});if(s.web)z=1;

@@ -57,5 +57,5 @@ canvas.br{position:absolute;left:0;top:0;width:1920px;height:1080px;filter:satur
 .vc .ti{font:800 44px/1.2 Mont;margin-top:22px;min-height:54px;color:#fff}.vc .su{font:600 27px Mont;color:#98A0AE;margin-top:8px}
 .bub{border-radius:30px;padding:24px 34px;font:700 42px/1.25 Mont;box-shadow:0 16px 40px rgba(0,0,0,.3)}
 .cm{width:1120px;border-radius:24px;background:rgba(255,255,255,.08);border:2px solid rgba(255,255,255,.14);padding:20px 28px;display:flex;gap:22px;align-items:center;font:700 42px Mont}.cm s{width:70px;height:70px;border-radius:50%;background:#5a6275;flex:none;text-decoration:none}
-.phone{width:430px;height:860px;border-radius:58px;border:12px solid #23262e;background:#000;overflow:hidden;box-shadow:0 0 0 3px #555c6b,0 40px 100px rgba(0,0,0,.6)}
+.phone{position:relative;width:430px;height:860px;border-radius:58px;border:12px solid #23262e;background:#000;overflow:hidden;box-shadow:0 0 0 3px #555c6b,0 40px 100px rgba(0,0,0,.6)}
 .sub{border-radius:60px;background:#fff;color:#111;font:900 62px Mont;padding:24px 60px}
