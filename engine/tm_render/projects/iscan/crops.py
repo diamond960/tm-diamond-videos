@@ -3,7 +3,7 @@ from PIL import Image, ImageDraw
 import numpy as np, os, sys, glob
 C = sys.argv[1]; G = 'render/gp/'; os.makedirs(G, exist_ok=True)
 D = {'head': ('iphonescan01/*_main_100', 190, 178, 880, 0), 'files': ('iphonescan01/*_main_f2', 200, 188, 860, 1), 'auto': ('iphonescan01/*_main_pg2', 0, 146, 806, 0), 'save': ('iphonescan01/*_main_f5', 200, 116, 860, 1),
- 'send': ('iphonescan02/*_send_100', 200, 176, 860, (242, 624, 700, 656)), 'prev': ('iphonescan01/*_prev_f1', 200, 190, 860, 1), 'prevpdf': ('iphonescan01/*_prev_f2', 200, 130, 860, 1)}
+ 'send': ('iphonescan02/*_send_100', 200, 186, 860, (242, 624, 700, 656)), 'prev': ('iphonescan01/*_prev_f1', 200, 190, 860, 1), 'prevpdf': ('iphonescan01/*_prev_f2', 200, 130, 860, 1)}
 for n, (k, x, y, w, hl) in D.items():
     im = Image.open(sorted(glob.glob(f'{C}/{k}.png'))[0]).convert('RGB'); h = round(w * 587 / 1042)
     if isinstance(hl, tuple):
