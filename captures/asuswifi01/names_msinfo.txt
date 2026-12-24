@@ -41,7 +41,7 @@ ControlType.Text | System SKU | 427,241,200,21
 ControlType.Text | None | 627,241,475,21
 ControlType.DataItem | Processor | 427,262,675,21
 ControlType.Text | Processor | 427,262,200,21
-ControlType.Text | AMD EPYC 9V45 96-Core Processor, 2596 Mhz, 2 Core(s), 4 Logical Processor(s) | 627,262,475,21
+ControlType.Text | AMD EPYC 7763 64-Core Processor, 2445 Mhz, 2 Core(s), 4 Logical Processor(s) | 627,262,475,21
 ControlType.DataItem | BIOS Version/Date | 427,283,675,21
 ControlType.Text | BIOS Version/Date | 427,283,200,21
 ControlType.Text | Microsoft Corporation Hyper-V UEFI Release v4.1, 4/22/2026 | 627,283,475,21
@@ -101,7 +101,7 @@ ControlType.Text | Total Physical Memory | 427,661,200,21
 ControlType.Text | 16.0 GB | 627,661,475,21
 ControlType.DataItem | Available Physical Memory | 427,682,675,21
 ControlType.Text | Available Physical Memory | 427,682,200,21
-ControlType.Text | 13.1 GB | 627,682,475,21
+ControlType.Text | 13.2 GB | 627,682,475,21
 ControlType.DataItem | Total Virtual Memory | 427,703,675,21
 ControlType.Text | Total Virtual Memory | 427,703,200,21
 ControlType.Text | 18.9 GB | 627,703,475,21
@@ -113,7 +113,7 @@ ControlType.Text | Page File Space | 427,745,200,21
 ControlType.Text | 2.88 GB | 627,745,475,21
 ControlType.DataItem | Page File | 427,766,675,21
 ControlType.Text | Page File | 427,766,200,21
-ControlType.Text | C:\pagefile.sys | 627,766,475,21
+ControlType.Text | D:\pagefile.sys | 627,766,475,21
 ControlType.DataItem | Kernel DMA Protection | 427,787,675,21
 ControlType.Text | Kernel DMA Protection | 427,787,200,21
 ControlType.Text | Off | 627,787,475,21
