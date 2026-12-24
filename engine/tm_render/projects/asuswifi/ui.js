@@ -24,11 +24,11 @@ function txWin() {
   `<div id="cnt"><i>HOLD THE POWER BUTTON</i><b id="cnt_n">40</b><i>SECONDS</i></div></div>`;
 }
 const STEPH = ["WI-FI <span class='y'>GONE</span>", "REAL <span class='y'>SHUTDOWN</span>", "40-SECOND <span class='y'>RESET</span>", "MYASUS <span class='y'>TEST</span>", "RIGHT <span class='y'>DRIVER</span>"];
-const SH = { net: 0, start: 1, pmenu: 1, faq40: 2, faqsd: 3, faqwcp: 3, drv: 4, run: 4, msinfo: 4, mtk: 4 };
+const SH = { net: 0, start: 1, pmenu: 1, faq40: 2, faqsd: 3, faqwcp: 3, drv: 4, run: 4, msinfo: 4, all: 4, mtk: 4 };
 const KEYS = { run: ["WIN", "R"], pmenu: ["Shift", "Shut down"] };
 const SMALL = { run: "Type msinfo32, press Enter", pmenu: "Hold Shift while you click" };
 const FACT = { net: "", start: "Start → <span class='y'>Power</span>", faq40: "ASUS says: <span class='y'>40 seconds</span>", faqsd: "MyASUS → <span class='y'>System Diagnosis</span>", faqwcp: "Wireless → <span class='y'>Checkup</span>",
-  drv: "ASUS page for <span class='y'>your model</span>", msinfo: "Yours is next to <span class='y'>System Model</span>", mtk: "Download <span class='y'>MediaTek WLAN</span>" };
+  drv: "ASUS page for <span class='y'>your model</span>", msinfo: "Yours is next to <span class='y'>System Model</span>", all: "Networking → <span class='y'>See All Downloads</span>", mtk: "Download <span class='y'>MediaTek WLAN</span>" };
 function gpWin() {
  return `<div class="win sl" id="w_gp" style="left:0;top:0;width:1600px;height:1000px"><div class="gpk"><div class="kick" id="gp_kick">FIX 1</div><div class="big2" id="gp_head">CPU</div></div>` +
   `<div class="gpf" id="gp_frame"><img id="gp_img" src="gp/net.jpg"></div><div class="keys" id="gp_keys"></div><div class="fact" id="gp_fact"></div></div>`;

@@ -47,7 +47,7 @@ seg("f4", [
  ("t", "Fix four: the right driver.", [SHOT("drv", B(-0.3))], 0.2),
  ("x", "No internet? Connect your phone with a USB cable, and turn on USB tethering. Now your laptop is online.", [*TX("usb", W("connect", -0.2)), R("ub", 1, W("connect", 0.0)), R("ub", 2, W("tethering", -0.2)), R("ub", 3, W("online", -0.1))], 0.2),
  ("x", "Press Windows and R, type {msinfo32,|M S info thirty two,} and press Enter. Your exact model is next to System Model.", [*GP("run", W("press", -0.2)), SHOT("msinfo", W("your", -0.2), P)], 0.2),
- ("x", "Open the ASUS support page for that model, and download its wireless driver. On many A15 laptops, it's called MediaTek WLAN.", [SHOT("drv", W("open", -0.2), P), SHOT("mtk", W("mediatek", -0.5), P)], 0.2),
+ ("x", "Open the ASUS support page for that model. Under Networking, click See All Downloads, and get the wireless driver. On many A15 laptops, it's called MediaTek WLAN.", [SHOT("drv", W("open", -0.2), P), SHOT("all", W("under", -0.2), P), SHOT("mtk", W("get", -0.2), P)], 0.2),
  ("x", "Install it, and restart.", [], 0.3),
  ("x", "But if the Wi-Fi comes back, then disappears again, the Wi-Fi card itself may be faulty. Now you can see a technician, and tell him what you already tried.", [*TX("bad", W("but", -0.3)), R("bd", 1, W("disappears", 0.0)), R("bd", 2, W("faulty", -0.1)), R("bd", 3, W("technician", -0.1))], 0.3),
 ], n=4, b1="FIX 4", name="Right driver")
