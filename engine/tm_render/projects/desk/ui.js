@@ -59,7 +59,7 @@ function txWin() {
   pg("recap", `<div class="kick">DAY 1 COMPLETE</div><div class="big">12 TICKETS ${Y("CLOSED")}</div><div class="rcg">${RC.map(([a, b], j) => `<div class="rci" id="rc_${j + 1}"><b>${a}</b><i>${b}</i></div>`).join("")}</div>` +
    `<div class="nxt" id="rc_bonus"><span>BONUS</span> any command | clip</div><div class="nxt n2" id="rc_next"><span>NEXT</span> How to get a remote job</div>`) + `</div>`;
 }
-const GPN = [...new Set(SC.sents.flatMap(s => s.act.filter(a => a.k === "set" && a.el === "gpx").map(a => a.v)))];
+const GPN = [...new Set(SCD.sents.flatMap(s => s.act.filter(a => a.k === "set" && a.el === "gpx").map(a => a.v)))];
 function gpWin() {
  return `<div class="win sl" id="w_gp" style="left:0;top:0;width:1600px;height:1000px"><div class="gpk"><div class="kick" id="gp_kick">TICKET 1</div><div class="cmdl" id="gp_head"></div></div>` +
   `<div class="gpf" id="gp_frame">${GPN.map(n => `<img class="gi" id="gi_${n}" src="gp/${n}.jpg">`).join("")}</div></div>`;
