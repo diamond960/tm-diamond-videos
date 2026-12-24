@@ -1,5 +1,5 @@
 {
- "about": "Long-video topics for TM_Diamond (UCo-u6dnY0JZ6yHOxxhmsSOw). Owner rule 2026-12-02: research what people search on YouTube first, show him the topics with search numbers, and make a long video ONLY from a topic he approved (status approved). Volumes come from vidIQ keyword research (monthly searches; per day = /30, per hour = /720); never invent numbers. 'evidence' = the exact phrase YouTube autocomplete suggests (what people type), checked 2026-12-02.",
+ "about": "Long-video topics for TM_Diamond (UCo-u6dnY0JZ6yHOxxhmsSOw). Owner rule 2026-12-02: research what people search on YouTube first, show him the topics with search numbers, and make a long video ONLY from a topic he approved (status approved). Volumes come from vidIQ keyword research (monthly searches; per day = /30, per hour = /720); never invent numbers. 'evidence' = the exact phrase YouTube autocomplete suggests (what people type), checked 2026-12-02. Owner 2026-12-24: one long video EVERY day (Mon-Sun), about 12 minutes, on making money online / sites / survey apps / remote jobs and IT commands, never repeated; the topics marked approved on 2026-12-24 come from the list he was shown and told us to start creating.",
  "topics": [
   {
    "n": 1,
@@ -202,6 +202,79 @@
    "sources": [
     "https://www.technologyreview.com/2026/04/01/1134863/humanoid-data-training-gig-economy-2026-breakthrough-technology/amp/"
    ]
+  },
+  {
+   "n": 22,
+   "topic": "Your first day on the IT help desk: 12 tickets, 12 CMD commands",
+   "category": "E",
+   "status": "making",
+   "approved_at": "2026-12-24",
+   "monthly_searches": null,
+   "notes": "long/10",
+   "long": "long/10"
+  },
+  {
+   "n": 23,
+   "topic": "How to get a remote job, step by step, without paying anyone (promised at the end of long/10)",
+   "category": "D",
+   "status": "approved",
+   "approved_at": "2026-12-24",
+   "monthly_searches": null,
+   "notes": "Where to search (LinkedIn Remote filter, We Work Remotely, Remote OK - verify on their own pages who can apply and any fees), a CV that gets replies, the application, the interview, scam checks. Say clearly what Nigerians can and cannot apply for."
+  },
+  {
+   "n": 24,
+   "topic": "Upwork from zero to your first withdrawal in Nigeria",
+   "category": "D",
+   "status": "approved",
+   "approved_at": "2026-12-24",
+   "monthly_searches": null,
+   "notes": "Draft script: branch content/remote-jobs-script. Re-check Upwork help on the day: Direct to Local Bank lists Nigeria (NGN), $0.99 per withdrawal, active 3 days after set-up, name must match. Also check Connects costs and the service fee."
+  },
+  {
+   "n": 25,
+   "topic": "PowerShell for IT support: a day of tickets solved with PowerShell",
+   "category": "E",
+   "status": "approved",
+   "approved_at": "2026-12-24",
+   "monthly_searches": null,
+   "notes": "Not the PowerShell toolkit Short. New situation, not a copy of long/10."
+  },
+  {
+   "n": 26,
+   "topic": "Fiverr: how to set up a gig that gets orders",
+   "category": "D",
+   "status": "approved",
+   "approved_at": "2026-12-24",
+   "monthly_searches": null,
+   "notes": "Check Fiverr's own help pages for Nigeria, payout methods, fees and clearing time."
+  },
+  {
+   "n": 27,
+   "topic": "How to set up for remote work: laptop, backup internet, getting paid from abroad",
+   "category": "D",
+   "status": "approved",
+   "approved_at": "2026-12-24",
+   "monthly_searches": null,
+   "notes": "Payout options that work in Nigeria - only from the providers' own pages."
+  },
+  {
+   "n": 28,
+   "topic": "micro1: real or fake? Full setup, step by step (promised in long/09)",
+   "category": "D",
+   "status": "approved",
+   "approved_at": "2026-12-24",
+   "monthly_searches": null,
+   "notes": "Only claims from micro1's own pages and named reporting."
+  },
+  {
+   "n": 29,
+   "topic": "Network problems: the IT student's survival test (CMD)",
+   "category": "E",
+   "status": "approved",
+   "approved_at": "2026-12-24",
+   "monthly_searches": null,
+   "notes": "New commands only: tracert, pathping, arp, route print, getmac, netsh, nbtstat, telnet/Test-NetConnection. ICMP is blocked on the capture PC - test what really works before scripting. Not ipconfig/ping/nslookup again."
   }
  ]
 }

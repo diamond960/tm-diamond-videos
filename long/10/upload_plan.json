@@ -1,0 +1,31 @@
+{
+ "title": "IT Help Desk Day 1: 12 CMD Commands You Need",
+ "publish_at": "2026-12-25T16:00:00Z",
+ "status": "rendering",
+ "project": "engine/tm_render/projects/desk",
+ "channel": "UCo-u6dnY0JZ6yHOxxhmsSOw",
+ "windsor_account": "128108",
+ "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/a7112748-0dee-48f2-a8b2-6a5694172d22.mp4",
+ "thumbnail_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/1e5cbb7e-8660-43f8-a401-d6b152c12457.jpg",
+ "description": "It's your first day on the IT help desk. 12 people need help, and all you have is Command Prompt. How many can you solve before I do?\n12 real tickets, 12 CMD commands, every one run on a real Windows PC and explained for beginners and IT students.\n\nChapters:\n0:00 12 tickets, 0 training\n0:20 Ticket 1: \"I already restarted it\" (systeminfo)\n1:32 Ticket 2: Which computer is it? (hostname, whoami)\n2:10 Ticket 3: The printer is stuck (net stop spooler)\n2:51 Ticket 4: Can't sign in (net user)\n3:40 Ticket 5: \"The website is down!\" (curl -I)\n4:28 Ticket 6: One site won't open (nslookup)\n5:21 Ticket 7: The lost file (dir /s /b)\n6:14 Ticket 8: Port already in use (netstat -ano)\n7:02 Ticket 9: Access denied (icacls)\n7:53 Ticket 10: \"Not recognized\" (where, PATH)\n8:37 Ticket 11: 400 lines of logs (findstr)\n9:21 Ticket 12: The dangerous one (robocopy)\n11:00 Recap and bonus\n\nThe commands:\n1. systeminfo | find \"Boot Time\"\n2. hostname, then whoami\n3. net stop spooler, then net start spooler (as administrator)\n4. net user NAME (add /domain on a company network)\n5. curl -I https://www.example.com\n6. nslookup youtube.com, then nslookup youtube.com 8.8.8.8\n7. dir C:\\Users\\*budget* /s /b\n8. netstat -ano | findstr :8080, then tasklist /fi \"PID eq NUMBER\"\n9. icacls FILE, then icacls FILE /grant NAME:R\n10. where python\n11. findstr /n /i \"error\" server.log\n12. robocopy OLD NEW /E (test with /L first; /MIR deletes extra files)\nBonus: put | clip after any command to copy the result.\n\nOnly use these on computers you are allowed to work on.\n\nSources (Microsoft Learn):\nRobocopy: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/robocopy\nFast Startup: https://learn.microsoft.com/en-us/troubleshoot/windows-client/setup-upgrade-and-drivers/fast-startup-causes-system-hibernation-shutdown-fail\n\nHow many did you get? Write your score in the comments.\nSubscribe to TM_Diamond for step-by-step tutorials.\n\n#cmd #itsupport #helpdesk",
+ "tags": [
+  "cmd commands",
+  "it help desk",
+  "help desk training",
+  "cmd commands for it students",
+  "command prompt tutorial",
+  "it support for beginners",
+  "cmd commands windows 11",
+  "help desk tickets",
+  "robocopy",
+  "netstat",
+  "nslookup",
+  "first day it job",
+  "it support interview",
+  "windows troubleshooting"
+ ],
+ "category_id": "28",
+ "made_for_kids": false,
+ "privacy_status": "private",
+ "length_s": 692.7
+}

@@ -1,0 +1,18 @@
+# Daily long video (owner 2026-12-24: "Schedule it Monday to Sunday. Long video, 12 minutes... something they will watch from beginning to the end... that will teach them something")
+
+One long video a day, live 11:00 AM New York (16:00:00Z), about 12 minutes (11:00-13:00; never under 11). Reference: long/10 (project engine/tm_render/projects/desk).
+
+## Story format (retention)
+- Never a plain list. Put the viewer INSIDE a situation with a goal, a clock and a score (long/10: first day on the help desk, 12 tickets, "tickets closed" counter). Pick a new situation for each video.
+- First 6 seconds: something visibly piling up or going wrong. First 20 s: two open loops that are only answered near the end ("one command can delete someone's files").
+- Every chapter: problem in a person's own words -> viewer guesses (3-2-1 quiz on some) -> the answer on a real screen -> why it works in plain words -> a twist or warning. End each chapter on a reason to watch the next.
+- A checkpoint near the middle (score + comment + subscribe), the most dangerous/valuable item last, a fast speed-round recap, then the ending.
+- Only promises the video keeps. Teach the real thing, step by step, for a beginner. No filler.
+
+## Making it
+- 1,800-2,000 spoken words at SPEED=1.0 = about 11.5-12.5 min. Check render/timeline_fixed.json "duration" (660-780 s) before rendering.
+- Copy projects/desk (data.py, ui.js, ui.css, crops.py, mk_act.py). Preload every screen as its own <img> (see GPN in ui.js) so screens never lag the words. Command words in data.py must exist in the spoken sentence (check before TTS).
+- Capture: capture/long10_02.ps1 is the pattern for Command Prompt (Consolas 28, dark mode, cls between commands; never name a function Cls - it is a PowerShell alias).
+- Sandbox: fetch files from raw.githubusercontent by commit SHA (git pull hung there on 2026-12-24). bash prep.sh takes about 10 min on a standard sandbox: run it in the background. Render with size xl: bash long.sh part K 5, two parts per background command.
+- Final file must be under 100 MB (Windsor upload limit).
+- Look at 16+ preview frames before rendering, and 4 frames of the finished file.
