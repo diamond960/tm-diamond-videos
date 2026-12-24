@@ -1508,6 +1508,24 @@
    "youtube": "pending upload",
    "publish_at": "2027-01-02T17:00:00Z",
    "date": "2027-01-02"
+  },
+  {
+   "topic": "30 CMD Commands IT Pros Use: ipconfig /all /release /renew /flushdns, ping, tracert, pathping, nslookup, netstat -ano, arp -a, netsh wlan show profile, hostname, whoami, systeminfo, net user, net localgroup, tasklist, taskkill, sc query, net stop/start, sfc, DISM, chkdsk, diskpart, robocopy, gpupdate, gpresult, mstsc, winget, powercfg /batteryreport, shutdown",
+   "category": "E",
+   "source": "youtube_long",
+   "url": "https://youtu.be/ImG84JCRNiY"
+  },
+  {
+   "topic": "IT Help Desk Day 1: 12 tickets, 12 CMD commands (story): systeminfo|find boot time, hostname/whoami, net stop/start spooler, net user, curl -I, nslookup, dir /s /b, netstat -ano, icacls, where/PATH, findstr, robocopy /E vs /MIR /L",
+   "category": "E",
+   "source": "long/10",
+   "date": "2026-12-24"
+  },
+  {
+   "topic": "Atlas Capture App: Real or Fake? Full Setup",
+   "category": "D",
+   "source": "long/09",
+   "url": "https://youtu.be/dlFwp_FG_kg"
   }
  ]
 }

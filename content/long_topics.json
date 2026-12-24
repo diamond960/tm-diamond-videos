@@ -271,10 +271,10 @@
    "n": 29,
    "topic": "Network problems: the IT student's survival test (CMD)",
    "category": "E",
-   "status": "approved",
+   "status": "proposed",
    "approved_at": "2026-12-24",
    "monthly_searches": null,
-   "notes": "New commands only: tracert, pathping, arp, route print, getmac, netsh, nbtstat, telnet/Test-NetConnection. ICMP is blocked on the capture PC - test what really works before scripting. Not ipconfig/ping/nslookup again."
+   "notes": "New commands only: tracert, pathping, arp, route print, getmac, netsh, nbtstat, telnet/Test-NetConnection. ICMP is blocked on the capture PC - test what really works before scripting. Not ipconfig/ping/nslookup again. OVERLAPS the 30 CMD Commands video (tracert, pathping, arp, netsh): needs his yes."
   }
  ]
 }
