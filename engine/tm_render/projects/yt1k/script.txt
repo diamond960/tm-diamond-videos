@@ -1,0 +1,83 @@
+# speed|gap|text   <cue> marks the next word, [shown|spoken], *yellow*
+1.05|0.30|<c1>This channel has *[151,000|one hundred and fifty one thousand]* *views.*
+1.02|0.42|<c2>And *[167|one hundred and sixty seven]* subscribers.
+1.05|0.35|<c3>That's not a typo. And it's not some random channel. <c4>It's *mine.*
+1.05|0.25|<c5>Now look at two of my videos, from the same twenty eight days.
+1.05|0.25|<c6>This one got *[1,600|sixteen hundred]* views, <c7>and brought *two* subscribers.
+1.05|0.40|<c8>This one got *[97|ninety seven]* views. <c9>It brought *nine.*
+1.00|0.40|<c10>Ninety seven people beat sixteen hundred. <c11>Why?
+1.05|0.25|<c12>That answer is how you get your *first* *[1,000|one thousand].*
+1.05|0.25|<c13>So here's the plan. Seven days. One job a day. <c14>And on day seven, the math nobody shows you: how many views a thousand subscribers *really* takes.
+1.02|0.50|<c15>I can't promise you'll hit it in a week. Most channels won't. <c16>But do these seven days, in this order, and you'll stop *guessing.*
+1.00|0.40|<d1>Day one. <d1b>Pick one person.
+1.05|0.30|<a1>Go back to my two videos. The first one fixes a black screen on a MacBook. <a2>You watch it, your screen comes back, and you *leave.* Why would you need me again?
+1.05|0.35|<a3>The second one is thirty commands that IT pros use. <a4>If you clicked that, you're not fixing a laptop. You're trying to *become* somebody. So you'll want the next one too.
+0.95|0.55|<a5>A *fix* gets you a *view.* <a6>A *future* gets you a *subscriber.*
+1.03|0.35|<a7>Because nobody subscribes for the video they just watched. <a8>They subscribe for the *next* one.
+1.05|0.30|<a9>So don't start a cooking channel. Cooking is a topic. It's not a *person.*
+1.05|0.35|<a10>Start one for a student, <a11>with one pot, <a12>ten dollars, <a13>and no time. Now every video you make has the same person waiting for it.
+1.03|0.30|<a14>Write it like this. <a15>I help *who,* <a16>do *what,* <a17>without *what.* 
+1.05|0.35|<a18>I help students, eat well, without a real kitchen. That's day one. One sentence.
+1.05|0.45|<a19>But a perfect idea is worth *nothing,* if nobody's looking for it. So tomorrow, we check.
+1.00|0.40|<d2>Day two. <d2b>Let YouTube choose your topic.
+1.05|0.30|<b1>Last month, my subscribers' feed gave me fifty two views. <b2>Search gave me *eight* *thousand.* So this is where a small channel starts.
+1.05|0.50|<b3>Open YouTube. Type the start of your idea. <b4>One pot meals for... <b5>and *stop.* Don't press enter.
+1.05|0.30|<b6>Look at that list. YouTube is finishing your sentence for you. <b7>Seniors. <b8>Camping. <b9>Picky eaters. <b10>College students.
+1.05|0.40|<b11>That's *fourteen* video ideas, and you typed four words.
+1.05|0.30|<b12>Now, which one? Look for a *small* channel with a *big* video. <b13>Like this. <b14>Twelve hundred subscribers. <b15>Twenty eight *thousand* views, in nine days.
+1.05|0.35|<b16>That isn't fame. That's a *topic* people wanted. <b17>And read the title again. It isn't about cooking. It's about seniors, on two dollars. *One* *person.*
+1.05|0.30|<b18>Find three topics like that, for your one person. Not thirty. Three.
+1.05|0.45|<b19>And here's where most people ruin it. They find the right topic... and give it a title *nobody* can feel.
+1.00|0.40|<d3>Day three. <d3b>Title and thumbnail, *before* you film.
+1.05|0.30|<e1>It feels backwards. But if nobody clicks, nobody sees your good editing.
+1.05|0.50|<e2>So let's do one together. Same food, same pot. <e3>Title one. My one pot pasta recipe. <e4>Be honest. Do you care?
+1.03|0.45|<e5>Title two. <e6>Five dinners. <e7>One pot. <e8>Ten dollars.
+1.05|0.35|<e9>What changed? There's a number. <e10>There's a limit. <e11>And there's a small doubt in your head: can you really *do* that?
+1.05|0.35|<e12>Now the picture. This is what beginners make. The whole title, four photos, a logo, an arrow. <e13>And on a phone, it's *this* big. <e14>Can you read it?
+1.05|0.35|<e15>So take things *out.* <e16>One pot. <e17>One price. <e18>That's it. The title tells them what it is. The picture makes them *ask.*
+1.05|0.35|<e19>Then do the one second test. Show it to a friend, small, for *one* second, and take it away. <e20>If they can't tell you what the video is, fix it now. Today it's free. After you film, it's expensive.
+1.05|0.45|<e21>Good. They clicked. <e22>Now you have about thirty seconds before most of them leave. I can prove that... <e23>and it's a little embarrassing.
+1.00|0.40|<d4>Day four. <d4b>Film the first thirty seconds *twice.*
+1.05|0.35|<f1>This is a real graph, from *my* video. The one with ninety seven views. It shows who's still watching.
+1.05|0.35|<f2>At the start, everybody. <f3>Thirteen seconds in, six out of ten. <f4>Thirty three seconds in... *one* out of *three.*
+1.05|0.35|<f5>YouTube's own guide puts a strong intro at half or more, still there at thirty seconds. <f6>I wasn't even close.
+1.05|0.30|<f7>So here's how you hold them. Three moves.
+1.05|0.35|<f8>One. Start in the *middle.* <f9>Not, hi guys, welcome back to my channel. <f10>The pot is already boiling.
+1.05|0.35|<f11>Two. Say what they'll get, and what could go *wrong.* <f12>Five dinners, ten dollars, and one of them is terrible.
+1.05|0.35|<f13>Three. Leave one question *open.* <f14>Which one is terrible? You'll have to stay.
+1.05|0.45|<f15>Did you notice? I've been doing it to *you.* <f16>I still haven't told you how many views a thousand subscribers takes.
+1.05|0.35|<f17>And you don't need a camera. A phone, a window, a quiet room. Film that opening two ways, and keep the one that starts *faster.*
+1.05|0.45|<f18>Now you have a real video. So how do people find it, when nobody knows your name?
+1.00|0.40|<d5>Day five. <d5b>Three Shorts that *point* somewhere.
+1.05|0.35|<g1>Remember my sixteen hundred views? That was a Short. Two subscribers. <g2>A Short on its own is a *firework.* Loud. Pretty. <g3>Gone.
+1.05|0.35|<g4>Unless it's a *door.* <g5>In YouTube Studio, open Content, <g6>click your Short, <g7>choose Related video, <g8>pick your long video, and save.
+1.05|0.35|<g9>Now there's a link, sitting right on the Short. If you don't see that option yet, YouTube wants you to unlock advanced features first.
+1.05|0.40|<g10>So take the strongest moment. Dinner three. The one that went wrong. <g11>And cut it *before* the answer. <g12>What happened? It's in the full video.
+1.05|0.45|<g13>Three Shorts. Three doors. One room. <g14>But there's a faster way to a thousand, and people will offer it to you this week. *Don't* take it.
+1.00|0.40|<d6>Day six. <d6b>Find your first *hundred,* the honest way.
+1.05|0.35|<h1>You'll see it in the comments. Sub for sub. I subscribe to you, you subscribe to me. Easy.
+1.05|0.35|<h2>It's against YouTube's rules. In writing. <h3>But forget the rules for a second. <h4>You'd have a thousand people who *never* wanted your video. That's not an audience. That's a crowd facing the *other* way.
+1.05|0.35|<h5>Do this instead. Go where your one person already is. A campus group. A forum. A group chat.
+1.05|0.35|<h6>And don't drop a link. *Answer* somebody. <h7>What can I cook with one pot? <h8>Give them the whole recipe, right there. Then say, I filmed all five, if you want to see it.
+1.05|0.40|<h9>And reply to every comment you get. With ten viewers, you can know every single one. <h10>A big channel *can't* do that. You can.
+1.00|0.50|<h11>Okay. <h12>I owe you some math.
+1.00|0.40|<d7>Day seven. <d7b>The *real* number.
+1.05|0.30|<m1>My Short: two subscribers, from sixteen hundred views. At that rate, a thousand subscribers takes...
+0.98|0.50|<m2>more than *eight* *hundred* *thousand* views.
+1.05|0.30|<m3>The other one: nine, from ninety seven. At that rate...
+0.98|0.45|<m4>about *eleven* *thousand.*
+1.00|0.45|<m5>Same channel. Same month. <m6>Eight hundred thousand... <m7>or eleven.
+1.05|0.35|<m8>Now let me be fair. Ninety seven views is *tiny,* and that rate won't hold forever. So say one viewer in fifty subscribes. <m9>That's *fifty* *thousand* views.
+1.05|0.40|<m10>Can a new channel do that in seven days? It's *possible.* It isn't likely. <m11>But look what you have now. Not one number to push. *Two.*
+1.05|0.35|<m12>More views, <m13>and more reasons to *stay.* So today, you fix the reasons.
+1.05|0.30|<m14>First, your channel page. It should say your one sentence, right at the top.
+1.05|0.35|<m15>Second, your last twenty seconds. Point to *one* next video. Not five.
+1.05|0.35|<m16>Third, *ask.* But not at the start, when you've given them nothing. Ask right after you've helped, and tell them who the next one is for.
+1.03|0.45|<m17>Like this. If you're building something online, with only a phone or a laptop, subscribe. <m18>That's who my next video is for.
+1.05|0.40|<m19>See? I didn't say, please support my channel. I told you what's *next.*
+1.00|0.35|<z1>So, why did ninety seven people beat sixteen hundred? <z2>One video *ended.* <z3>The other one made you want the *next* one.
+1.02|0.40|<z4>Seven days from now, you might not have a thousand. You might have forty. <z5>But forty people *waiting* for you, that's not a small channel. That's a *real* one.
+1.05|0.40|<z6>And on day eight, don't panic and post every day. YouTube looked at that: more uploads doesn't mean more growth. <z7>Open your graph. Find the second where they left. Fix that *one* thing, and run the seven days again.
+1.03|0.35|<z8>Now do day one. Right here, in the comments. <z9>I help who, <z10>do what, <z11>without what. Write yours.
+1.03|0.30|<z12>And if you know somebody who's stuck at zero, send them this, <z13>before somebody offers them sub for sub.
+1.00|0.10|<z14>Your first subscriber is already looking for something. <z15>Go and *make* it.
