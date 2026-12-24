@@ -14,9 +14,9 @@ function Send-Text([string]$T) {
   [System.Windows.Forms.SendKeys]::SendWait($sb); Start-Sleep -Milliseconds 500
 }
 function Enter-Key { [System.Windows.Forms.SendKeys]::SendWait('{ENTER}') }
-function Cls { Send-Text 'cls'; Enter-Key; Start-Sleep -Milliseconds 700 }
+function Clear-Con { Send-Text 'cls'; Enter-Key; Start-Sleep -Milliseconds 700 }
 function Run([string]$Cmd, [string]$Label, [int]$Wait = 3, [bool]$Clear = $true) {
-  if ($Clear) { Cls }
+  if ($Clear) { Clear-Con }
   $half = [Math]::Max(3, [int]($Cmd.Length / 2))
   Send-Text $Cmd.Substring(0, $half); Shot "${Label}_h"
   Send-Text $Cmd.Substring($half); Shot "${Label}_t"
@@ -43,9 +43,10 @@ Set-Service Spooler -StartupType Automatic -ErrorAction SilentlyContinue; Start-
 # ---- big readable console
 New-Item 'HKCU:\Console' -Force -ErrorAction SilentlyContinue | Out-Null
 Set-ItemProperty 'HKCU:\Console' FaceName 'Consolas'; Set-ItemProperty 'HKCU:\Console' FontFamily 54 -Type DWord
-Set-ItemProperty 'HKCU:\Console' FontSize 0x00180000 -Type DWord; Set-ItemProperty 'HKCU:\Console' FontWeight 400 -Type DWord
+Set-ItemProperty 'HKCU:\Console' FontSize 0x001C0000 -Type DWord; Set-ItemProperty 'HKCU:\Console' FontWeight 400 -Type DWord
 
-Init-Capture 'long10_01' 1280 720
+Init-Capture 'long10_02' 1280 720
+try { Set-DarkMode } catch { Write-Host $_ }
 Hide-Agent
 $p = Start-Process conhost.exe -ArgumentList 'cmd.exe /k "title Command Prompt & cd /d C:\HelpDesk & set PATH=C:\Windows\System32;C:\Windows & cls"' -PassThru
 Start-Sleep -Seconds 4
@@ -62,17 +63,18 @@ Run 'whoami' 't2b' 2 $false
 Run 'net stop spooler' 't3a' 6
 Run 'net start spooler' 't3b' 6 $false
 # 4 login
-Run 'net user sarah' 't4a' 3
+Run 'net user sarah | more' 't4a' 3
+[System.Windows.Forms.SendKeys]::SendWait(' '); Start-Sleep 1; [System.Windows.Forms.SendKeys]::SendWait(' '); Start-Sleep 1
 Run 'net user sarah /active:yes' 't4b' 3
 Run 'net user sarah | find "active"' 't4c' 3 $false
 # 5 site down?
 Run 'curl -I https://www.microsoft.com' 't5a' 5
-Run 'curl -I https://www.tmdiamond-test-404.com' 't5b' 6
+Run 'curl -I https://www.my-broken-shop.com' 't5b' 6 $false
 # 6 dns
 Run 'nslookup youtube.com' 't6a' 5
 Run 'nslookup youtube.com 8.8.8.8' 't6b' 5
 # 7 lost file
-Run 'dir C:\Users\*budget* /s /b' 't7' 12
+Run 'dir C:\Users\*budget* /s /b' 't7' 80
 # 8 port in use
 Run 'netstat -ano | findstr :8080' 't8a' 5
 $own = (Get-NetTCPConnection -LocalPort 8080 -State Listen | Select-Object -First 1).OwningProcess
@@ -93,9 +95,8 @@ Run 'type server.log' 't11a' 5
 Run 'findstr /n /i "error" server.log' 't11b' 3
 # 12 robocopy
 Run 'robocopy OldPC NewPC /E' 't12a' 5
-Send-Text 'cls'; Enter-Key
 'my resume' | Set-Content "$H\NewPC\resume.docx"
-Run 'robocopy OldPC NewPC /MIR /L' 't12b' 5
+Run 'robocopy OldPC NewPC /MIR /L /NJH' 't12b' 5
 Run 'robocopy OldPC NewPC /MIR /L /NJH /NJS' 't12c' 4
 # bonus
 Run 'ipconfig /all | clip' 'b1' 4
