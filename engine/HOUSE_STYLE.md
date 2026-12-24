@@ -5,6 +5,8 @@
 2. SHORT VIDEO LAYOUT, ALWAYS: the tutorial (real screen) on top, HIS PRESENTER BELOW IT = the TM Diamond character in the RED HOODIE (engine/tm_render, render/char.js; reference projects part, cpu and vdesk). He is on screen from the first second to the last. Never a blurred background, never a video without the presenter, never another presenter in his place. Long videos: the same red-hoodie character, bottom right (project money27).
 3. LONG YOUTUBE VIDEOS = HOW TO MAKE MONEY ONLINE first (sites people can really use, survey apps, remote jobs). IT/CMD long videos only when he asks for one.
 
+4. THUMBNAILS, ALWAYS (owner sent his example 2026-12-24: "Be making this type of thumbnail"): the bright blue "pop" style in engine/thumb/pop (README.md + make.py + ref.jpg). Every long video and every Short (9:16 version). Never the old dark or red-grid thumbnails.
+
 These rules override anything older in SPEC.md, LONGFORM.md or a task prompt.
 
 ## ORGANIZED, NOT RANDOM (owner rule, 2026-11-06)

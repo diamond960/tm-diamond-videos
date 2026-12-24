@@ -5,3 +5,6 @@
 4. Real screens only (capture/*.ps1). No music. No AI labels. No "Part N".
 5. Ending: one fun share line that names no platform + share card, then "Save this, and follow TM Diamond."
 6. Topics: Windows problems people are searching for now; never one from content/never_repeat.md or content/topics.json.
+
+## Thumbnail
+- Always the owner's "pop" style: engine/thumb/pop/README.md (make.py). This replaces every older thumbnail template.

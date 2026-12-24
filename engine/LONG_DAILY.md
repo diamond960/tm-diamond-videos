@@ -23,3 +23,6 @@ One long video a day, live 11:00 AM New York (16:00:00Z), about 12 minutes (11:0
 - Windsor's current plan allows ONE YouTube upload a day for the whole account, Shorts and long videos together; it resets at midnight Pacific. If it is used up, save the upload plan and let the next run (or a send_later just after midnight Pacific) upload it. Upload order: the item with the nearest publish date first.
 - The channel's own back catalogue is bigger than content/topics.json: check the live titles and descriptions (Windsor get_data) before choosing commands or topics.
 - Keep the final file at 95 MB or less (audio 128k).
+
+## Thumbnail
+- Always the owner's "pop" style: engine/thumb/pop/README.md (make.py). This replaces every older thumbnail template.
