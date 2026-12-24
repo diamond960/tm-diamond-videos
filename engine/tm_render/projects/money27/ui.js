@@ -1,4 +1,4 @@
-// LANDSCAPE long video (1920x1080): Your first day on the IT help desk - 12 tickets, 12 commands.
+// LANDSCAPE long video (1920x1080): How to make money online in 2027 - 8 websites, one is a trap.
 const VPW = 1308, VPH = 816, VPFULL = { x: 800, y: 500, z: 0.8175 };
 const WINS = { tx: "w_tx", gp: "w_gp" };
 const WINPAGES = { tx: [null], gp: [null] };
@@ -10,85 +10,85 @@ const MAXZ = 1.25;
 const pageShow = p => [p];
 const E = c => `<span class="emo">${c}</span>`;
 const Y = s => `<span class='y'>${s}</span>`;
-const TK = [ // time, who, dept, face, what they say, tag
- ["9:00 AM", "David", "Sales", "\u{1F624}", "My PC is so slow. And yes, I already restarted it.", "SLOW PC"],
- ["9:20 AM", "Amina", "HR", "\u{1F937}", "Can you connect to my computer? It's the black one.", "REMOTE HELP"],
- ["10:10 AM", "Grace", "Accounting", "\u{1F629}", "I pressed print 14 times. Nothing came out!", "PRINTER"],
- ["10:40 AM", "Sarah", "Finance", "\u{1F512}", "It won't let me sign in. I KNOW my password is right.", "SIGN-IN"],
- ["11:15 AM", "Tunde", "Marketing", "\u{1F631}", "THE WEBSITE IS DOWN!!!", "WEBSITE"],
- ["11:50 AM", "Kemi", "Design", "\u{1F914}", "One site won't open. Everything else works.", "NETWORK"],
- ["12:30 PM", "Director's assistant", "Front office", "\u{1F6A8}", "The budget file is GONE. The meeting is in 5 minutes.", "LOST FILE"],
- ["1:45 PM", "Chidi", "Developer", "\u{1F9D1}\u200D\u{1F4BB}", "My app won't start: port 8080 is already in use.", "PORT"],
- ["2:20 PM", "Sarah", "Finance", "\u{1F645}", "I'm in! But this file says: Access denied.", "PERMISSIONS"],
- ["3:05 PM", "The new intern", "IT", "\u{1F62D}", "'python' is not recognized as an internal or external command.", "PATH"],
- ["3:50 PM", "The server team", "IT", "\u{1F4DC}", "The backup failed last night. Nobody knows why.", "LOG FILE"],
- ["4:40 PM", "Your boss", "The big office", "\u{1F454}", "Move everything from my old PC to the new one. Before 5.", "\u26A0\uFE0F DANGEROUS"]];
+const TK = [ // face, offer line, small, tag
+ ["\u{1F9E0}", "Do small tasks for AI companies", "Fixed pay for each project", "SMALL TASKS"],
+ ["\u{1F3A7}", "Listen to a recording. Type what you hear.", "Paid every Friday", "TYPING"],
+ ["\u{1F5E3}\uFE0F", "Use a website and say what you think", "Paid for each test", "TESTING"],
+ ["\u{1F469}\u200D\u{1F3EB}", "Teach the language you already speak", "You set your own price", "TEACHING"],
+ ["\u{1F4F8}", "Upload your own photos", "Paid each time one sells", "PHOTOS"],
+ ["\u{1F6E0}\uFE0F", "Open a small shop for one skill", "Buyers come to you", "ONE SKILL"],
+ ["\u2B50", "Rate products from home", "Paid every day", "RATING"],
+ ["\u{1F4BC}", "Apply for real online jobs", "Clients from all over the world", "JOBS"]];
+const WALL = ["Small tasks for AI companies", "Listen and type", "Test websites", "Teach your language", "Sell your photos", "Sell one small skill", "Rate products", "Apply for online jobs"];
 const B2 = { // slides: kicker, title, items [emoji, line, small]
- open: ["BEFORE YOU START", `OPEN ${Y("COMMAND PROMPT")}`, [["\u2328\uFE0F", "Windows + R", "Opens the Run box"], ["\u25B6\uFE0F", "Type cmd, press Enter", "Normal Command Prompt"], ["\u{1F6E1}\uFE0F", "Need to change something?", "Start → Command Prompt → Run as administrator"]]],
- b1: ["TICKET 1 · WHY IT WORKS", `RESTART vs ${Y("SHUT DOWN")}`, [["|", "The pipe", "Hands one command's result to the next"], ["1\uFE0F\u20E3", "One line, not a full page", "find keeps only the line you want"], ["\u{1F4A4}", "Shut down + Fast Startup", "Windows saves its core and loads it again"], ["\u{1F504}", "Restart", "The clean start"]]],
- b3: ["TICKET 3 · WHY IT WORKS", `THE PRINT ${Y("SPOOLER")}`, [["\u{1F5A8}\uFE0F", "A waiting line for print jobs", "Every document stands in it"], ["\u{1F6A7}", "One job jams", "Everyone behind it waits"], ["\u{1F6E1}\uFE0F", "Run as administrator", "net stop spooler → net start spooler"], ["\u{1F9F9}", "Still jammed? Empty the folder", "C:\\Windows\\System32\\spool\\PRINTERS"]]],
- b4: ["TICKET 4 · THE TRAP", `WHY WAS IT ${Y("OFF?")}`, [["\u270B", "Ask before you press Enter", "Accounts are switched off for a reason"], ["\u{1F6AA}", "People leave companies", "Their accounts get disabled"], ["\u{1F575}\uFE0F", "A nice voice is not proof", "Confirm with HR or your manager"], ["\u{1F3E2}", "Company network: add /domain", "net user sarah /domain"]]],
- b5: ["TICKET 5 · READ THE NUMBER", `WHAT IT ${Y("MEANS")}`, [["\u2705", "200 = the site is fine", "The problem is on your side"], ["\u{1F50D}", "404 = page not found", "The site works, that page doesn't"], ["\u{1F525}", "500, 502, 503 = server trouble", "It's them, not you"], ["\u{1F6AB}", "403 = you can't come in", "The site is refusing you"]]],
- b6: ["TICKET 6 · WHY IT WORKS", `THE INTERNET'S ${Y("PHONE BOOK")}`, [["\u{1F522}", "Every site has a number", "Computers don't know names"], ["\u{1F4D6}", "DNS server = phone book", "Name in, number out"], ["\u{1F310}", "Google (8.8.8.8) finds it…", "…but your own server doesn't?"], ["\u{1F3AF}", "Then your DNS is guilty", "Not the website"]]],
- b7: ["TICKET 7 · THE PARTS", `FIND ${Y("ANY FILE")}`, [["\u{1F4C2}", "/s", "Look inside every folder"], ["\u{1F4CD}", "/b", "Just show me the path"], ["\u{1F4C4}", "*.docx", "Every Word document on the PC"]]],
- b8: ["TICKET 8 · WHY IT WORKS", `WHAT'S A ${Y("PORT?")}`, [["\u{1F6AA}", "A numbered door", "Programs wait behind it"], ["1\uFE0F\u20E3", "One door, one program", "The second one gets an error"]]],
- b9: ["TICKET 9 · THE RULE", `LEAST ${Y("PRIVILEGE")}`, [["\u{1F511}", "F = full control", "R = read · M = modify"], ["\u2696\uFE0F", "Give only what they need", "Nothing more"], ["\u{1F4B5}", "The file is called payroll", "Should she see it at all?"], ["\u{1F64B}", "Ask the file's owner first", "Then grant"]]],
- b10: ["TICKET 10 · WHY IT WORKS", `WHAT IS ${Y("PATH?")}`, [["\u{1F4C1}", "Windows looks in certain folders", "Not the whole PC"], ["\u{1F4CB}", "That list is called PATH", "Not on the list = not recognized"], ["\u23F3", "set PATH is temporary", "Gone when you close the window"], ["\u{1F4CC}", "Keep it forever", "Start → environment variables → Path"]]],
- b11: ["TICKET 11 · THE PARTS", `READ LOGS ${Y("FAST")}`, [["\u{1F522}", "/n", "Shows the line numbers"], ["\u{1F520}", "/i", "Ignores CAPITAL letters"], ["\u{1F50E}", "failed · denied · timeout", "Try other words too"], ["\u{1F60E}", "400 lines → 3 lines", "You look like you read it all"]]],
- b12: ["TICKET 12 · DANGER", `<span class='r'>/MIR</span> = MIRROR`, [["\u{1FA9E}", "/MIR means mirror", "It is not a normal copy"], ["\u{1F46F}", "Makes both folders identical", "New folder = exact copy of the old one"], ["\u{1F5D1}\uFE0F", "Extra files get DELETED", "No Recycle Bin"], ["\u{1F6DF}", "/L = list only", "A rehearsal. Nothing is touched"]]],
- b12b: ["PRO TIP", `DON'T WAIT ${Y("ALL NIGHT")}`, [["\u{1F40C}", "Default: 1,000,000 tries", "30 seconds between each one"], ["2\uFE0F\u20E3", "/R:2", "Try twice"], ["5\uFE0F\u20E3", "/W:5", "Wait five seconds, then move on"]]]
+ b1: ["SITE 1 \u00B7 ONEFORMA", `HOW TO ${Y("START")}`, [["\u{1F3E2}", "Owned by Centific", "A real company"], ["\u{1F30D}", "People in 100+ countries", "It depends on the project"], ["\u{1F464}", "Create a free profile", "Languages, country, what you know"], ["\u{1F4DD}", "Apply to projects that match you", "Open the jobs page"]]],
+ c1: ["SITE 1 \u00B7 THE CATCH", `NOT ALWAYS ${Y("WORK")}`, [["\u{1F5FA}\uFE0F", "Projects depend on language + country", "You only see what fits you"], ["\u{1F634}", "Some weeks: nothing", "That's normal"], ["\u26A0\uFE0F", "Never make it your only plan", "Use it beside something else"], ["\u{1F4A1}", "Yoruba, Igbo, Hausa, Pidgin?", "Write it in your profile"]]],
+ b2: ["SITE 2 \u00B7 GOTRANSCRIPT", `WHAT YOU ${Y("NEED")}`, [["\u{1F4BB}", "A computer", "And a quiet room"], ["\u{1F3A7}", "Good headphones", "And patience"], ["\u{1F393}", "No degree", "Anyone can take the test"], ["1\uFE0F\u20E3", "Step 1: rules + short quiz", "Read them slowly"], ["2\uFE0F\u20E3", "Step 2: type a sample", "Pass it, then pick jobs"]]],
+ c2: ["SITE 2 \u00B7 THE CATCH", `AUDIO MINUTE ${Y("\u2260")} WORK MINUTE`, [["\u{1F3A7}", "Paid per minute of AUDIO", "Not per minute of work"], ["\u23F1\uFE0F", "1 minute of audio", "= 4 or 5 minutes of typing for a beginner"], ["\u{1F504}", "Your language is closed today?", "Check again next week"]]],
+ c3: ["SITE 3 \u00B7 THE CATCH", `NOT FOR ${Y("EVERYONE")}`, [["\u{1F3AF}", "Each test wants a certain person", "Being turned away is normal"], ["\u{1F6AB}", "Never use a VPN", "Or a fake country"], ["\u{1F512}", "They can close your account", "And you lose what you earned"]]],
+ b4: ["SITE 4 \u00B7 PREPLY", `HOW TO ${Y("APPLY")}`, [["\u{1F4DC}", "No teaching certificate needed", "Be clear and patient"], ["\u{1F51E}", "18 or older", "Real ID"], ["\u{1F1F3}\u{1F1EC}", "Nigeria: you can apply", "It's not on the blocked list"], ["\u{1F3A5}", "Record a short video", "Who you are, who you help, how you teach"], ["\u{1F4C5}", "Reviewed within 5 working days", "Good light, no noise, smile"]]],
+ c4: ["SITE 4 \u00B7 THE CATCH", `THE TRIAL ${Y("LESSON")}`, [["\u{1F9FE}", "First lesson with each student", "Preply keeps 100% of it"], ["\u{1F501}", "The money is in lesson 2, 3, 4\u2026", "Students who come back every week"]]],
+ b5: ["SITE 5 \u00B7 SHUTTERSTOCK", `DO IT ${Y("RIGHT")}`, [["\u{1F642}", "Someone's face in the photo?", "You need permission"], ["\u270D\uFE0F", "A signed release form", "No form, no sale"], ["\u{1F4E4}", "Free contributor account", "Upload your clearest photos"], ["\u{1F50E}", "Title + keywords", "\u201CNigerian jollof rice with chicken\u201D"]]],
+ c5: ["SITE 5 \u00B7 THE CATCH", `IT'S ${Y("SLOW")}`, [["\u{1F40C}", "Nobody lives on 10 photos", "Keep adding more"], ["\u267B\uFE0F", "Upload once", "It can sell again and again"]]],
+ b6: ["SITE 6 \u00B7 FIVERR", `GO ${Y("SMALLER")}`, [["\u274C", "\u201CI will do graphic design\u201D", "Thousands of others say the same"], ["\u2705", "\u201CI will design your church event flyer\u201D", "One buyer, one problem"], ["\u2705", "\u201CI will clean up your messy Excel sheet\u201D", "Clear, small, easy to buy"], ["\u{1F5BC}\uFE0F", "Add 3 samples", "Even if nobody paid you for them"]]],
+ c6: ["SITE 6 \u00B7 THE CATCH", `IT TAKES ${Y("TIME")}`, [["\u{1F3E0}", "Need rent on Friday?", "This isn't it"], ["\u{1F9F1}", "This is something you build", "Review by review"]]],
+ t7: ["SITE 7 \u00B7 HOW IT GOES", `\u201CRATE ${Y("PRODUCTS")}\u201D`, [["\u{1F4AC}", "A friendly message", "WhatsApp or Telegram"], ["\u2B50", "Ten easy tasks", "Your balance goes up"], ["\u{1F381}", "Maybe a small first payment", "So you start to believe"], ["\u{1F512}", "Your account is locked", "\u201CAdd your own money to unlock it\u201D"]]],
+ h7: ["IF YOU ALREADY PAID", `DO THIS ${Y("TODAY")}`, [["\u270B", "Stop sending money", "Even if they threaten you"], ["\u{1F4F1}", "Screenshot every message", "Keep the numbers and names"], ["\u{1F3E6}", "Call your bank", "And report the account"], ["\u26A0\uFE0F", "\u201CI'll get your money back\u201D", "Usually the second trap"]]],
+ d7: ["THE ONE RULE", `NEVER PAY TO ${Y("GET PAID")}`, [["\u{1F914}", "Site 1 has tasks too", "So what's the difference?"], ["\u2705", "Real work", "You work, then they pay you"], ["\u274C", "A trap", "You pay first"], ["\u{1F6AB}", "Not for training, a badge, or to unlock", "Never"]]],
+ b8: ["SITE 8 \u00B7 UPWORK", `DON'T WASTE ${Y("CONNECTS")}`, [["\u{1F3AB}", "Use the free ones first", "Nobody can promise you the job"], ["\u{1F4C5}", "Jobs posted today", "That match exactly what you do"], ["\u2714\uFE0F", "Client's payment method verified", "It's written on the job"], ["\u{1F4A1}", "Start with THEIR problem", "Not \u201Cdear sir, I am hardworking\u201D"]]],
+ p8: ["COPY THIS", `3 SENTENCES ${Y("THAT WORK")}`, [["1\uFE0F\u20E3", "You need 200 receipts typed by Thursday.", "Their problem"], ["2\uFE0F\u20E3", "I did a sample of 5 for you. It's attached.", "Your proof"], ["3\uFE0F\u20E3", "I can start today.", "Your start date"], ["\u23F8\uFE0F", "Pause and copy it", "Change it for every job"]]],
+ c8: ["SITE 8 \u00B7 GETTING PAID", `IN ${Y("NIGERIA")}`, [["\u{1F1F3}\u{1F1EC}", "Direct to Local Bank", "Nigeria is on Upwork's list"], ["\u{1F3E6}", "Paid in naira", "Check the fee on the withdrawal page"]]],
+ pay: ["GETTING THE MONEY", `OPEN THIS ${Y("FIRST")}`, [["\u{1F4B3}", "Payoneer", "5 of the 7 websites pay through it"], ["\u{1FAAA}", "The exact name on your ID", "Everywhere"], ["1\uFE0F\u20E3", "One account only", "Never two"], ["\u{1F9FE}", "Read the fees page", "Small withdrawals can cost more"]]],
+ who: ["PICK ONE", `WHICH ONE IS ${Y("FOR YOU?")}`, [["\u{1F3A7}", "You listen and type", "GoTranscript"], ["\u{1F5E3}\uFE0F", "You speak well", "Preply"], ["\u{1F6E0}\uFE0F", "You have a skill", "Fiverr or Upwork"], ["\u{1F4F8}", "You have a good phone camera", "Shutterstock"], ["\u{1F331}", "None of these yet", "Start with OneForma"]]],
+ plan: ["START TODAY", `YOUR ${Y("7 DAYS")}`, [["1", "Pick one website", "Only one"], ["2", "Clean email + Payoneer", "Same name as your ID"], ["3", "Finish your profile", "Real photo, one clear sentence"], ["4", "Days 4\u20135: three samples", "Or practise for the test"], ["6", "Days 6\u20137: five careful applications", "Or publish your first gig"]]]
 };
-const SPD = [["\u{1F5A8}\uFE0F", "Printer jammed?", "net stop / start spooler"], ["\u{1F4C4}", "Lost file?", "dir *name* /s /b"], ["\u{1F310}", "Site down?", "curl -I"], ["\u{1F6AA}", "Port in use?", "netstat -ano"], ["\u{1F4DC}", "Giant log?", "findstr /n /i"], ["\u{1F504}", "Really restarted?", "systeminfo | find"]];
-const RC = [["systeminfo | find", "Last restart"], ["hostname · whoami", "Which PC, who"], ["net stop spooler", "Printer"], ["net user", "Accounts"], ["curl -I", "Site up?"], ["nslookup", "DNS"], ["dir /s /b", "Find files"], ["netstat -ano", "Ports"], ["icacls", "File access"], ["where", "PATH"], ["findstr /n /i", "Logs"], ["robocopy /E", "Copy"]];
-const WALL = ["I restarted it!", "The black one", "Printed 14 times", "Can't sign in", "SITE IS DOWN!!", "One site fails", "File is GONE", "Port in use", "Access denied", "Not recognized", "Backup failed", "Move my files"];
+const RC = [["OneForma", "Small tasks"], ["GoTranscript", "Listen and type"], ["UserTesting", "Not in Nigeria"], ["Preply", "Teach a language"], ["Shutterstock", "Sell photos"], ["Fiverr", "One small skill"], ["\u201CRate products\u201D", "THE TRAP"], ["Upwork", "Real jobs"]];
+const NG = [["100+ COUNTRIES", "Check the projects"], ["YES", "Worldwide"], ["NO", "Not on the list"], ["YES", "You can apply"], ["CHECK", "At sign-up"], ["YES", "Payoneer to your bank"], ["\u2014", "Is it real?"], ["YES", "Pays in naira"]];
 const LI = (id, ic, a, b) => `<div class="li" id="${id}"><div class="lic">${ic === "|" ? "<b class='pip'>|</b>" : E(ic)}</div><div><b>${a}</b><i>${b}</i></div></div>`;
-const TITLE = "IT HELP DESK · DAY 1";
-const CMD = { t1: 'systeminfo | find "Boot Time"', t2a: "hostname", t2b: "whoami", t3a: "net stop spooler", t3b: "net start spooler", t4a: "net user sarah | more", t4b: "net user sarah /active:yes", t4c: 'net user sarah | find "active"',
- t5a: "curl -I https://www.microsoft.com", t5b: "curl -I …my-broken-shop.com", t6a: "nslookup youtube.com", t6b: "nslookup youtube.com 8.8.8.8", t7: "dir C:\\Users\\*budget* /s /b", t8a: "netstat -ano | findstr :8080", t8b: 'tasklist /fi "PID eq 5672"', t8c: "taskkill /pid 5672 /f",
- t9a: "icacls Shared\\payroll.xlsx", t9b: "icacls … /grant sarah:R", t9c: "icacls Shared\\payroll.xlsx", t10a: "python --version", t10b: "where python", t10c: "set PATH=%PATH%;C:\\Python", t10d: "where python", t10e: "python --version",
- t11a: "type server.log", t11b: 'findstr /n /i "error" server.log', t12a: "robocopy OldPC NewPC /E", t12b: "robocopy OldPC NewPC /MIR /L" };
+const TITLE = "MAKE MONEY ONLINE 2027";
+const GH = { s1: "OneForma", s2: "GoTranscript", s3: "UserTesting", s4: "Preply", s5: "Shutterstock", s6: "Fiverr", s7: "FTC: task scams", s8: "Upwork", s9: "Payoneer" };
 function txWin() {
  const pg = (k, h) => `<div class="tpg" id="tp_${k}">${h}</div>`;
  return `<div class="win sl" id="w_tx" style="left:0;top:0;width:1600px;height:1000px">` +
-  TK.map(([t, w, d, f, q, tag], i) => pg(`q${i + 1}`, `<div class="tkc${i === 11 ? " dng" : ""}"><div class="tkh"><b>TICKET #${i + 1}</b><span class="tkt">${tag}</span><i>${t}</i></div>` +
-   `<div class="tkm"><div class="tka">${E(f)}</div><div><b>${w}</b><i>${d}</i></div><div class="tks">OPEN</div></div><div class="tkq">“${q}”</div></div>`)).join("") +
-  Object.entries(B2).map(([k, [kick, big, items]]) => pg(k, `<div class="kick${k === "b12" || k === "b4" ? " red" : ""}">${kick}</div><div class="big">${big}</div><div class="lis">${items.map(([e, a, b], j) => LI(`${k}_${j + 1}`, e, a, b)).join("")}</div>`)).join("") +
-  pg("wall", `<div class="wall">${TK.map(([t, w, d, f, q, tag], i) => `<div class="wl${i === 11 ? " wd" : ""}" id="wl_${i + 1}"><div class="wlh"><b>#${i + 1}</b><span>${tag}</span></div><div class="wlb">${E(f)}<i>${WALL[i]}</i></div></div>`).join("")}</div>`) +
-  pg("score", `<div class="kick">LUNCH BREAK</div><div class="big">HOW MANY DID ${Y("YOU GET?")}</div><div class="lscr"><b>6</b><i>closed</i><span>/</span><b class="y">12</b><i>tickets</i></div><div class="scn">Write your score in the comments \u{1F447}</div>`) +
-  pg("speed", `<div class="kick">5:00 PM</div><div class="big">SPEED ${Y("ROUND")}</div><div class="spd">${SPD.map(([e, a, b], j) => `<div class="sp"><div class="spq" id="speed_${2 * j + 1}">${E(e)}<b>${a}</b></div><div class="spa" id="speed_${2 * j + 2}">${b}</div></div>`).join("")}</div>`) +
-  pg("recap", `<div class="kick">DAY 1 COMPLETE</div><div class="big">12 TICKETS ${Y("CLOSED")}</div><div class="rcg">${RC.map(([a, b], j) => `<div class="rci" id="rc_${j + 1}"><b>${a}</b><i>${b}</i></div>`).join("")}</div>` +
-   `<div class="nxt" id="rc_bonus"><span>BONUS</span> any command | clip</div><div class="nxt n2" id="rc_next"><span>NEXT</span> How to get a remote job</div>`) + `</div>`;
+  TK.map(([f, q, sm, tag], i) => pg(`q${i + 1}`, `<div class="tkc"><div class="tkh"><b>SITE ${i + 1}</b><span class="tkt">${tag}</span><i>REAL OR TRAP?</i></div>` +
+   `<div class="ofr"><div class="tka">${E(f)}</div><div><b>${q}</b><i>${sm}</i></div></div></div>`)).join("") +
+  Object.entries(B2).map(([k, [kick, big, items]]) => pg(k, `<div class="kick${/^(c\d|t7|h7|d7)$/.test(k) ? " red" : ""}">${kick}</div><div class="big">${big}</div><div class="lis${items.length > 4 ? " l5" : ""}">${items.map(([e, a, b], j) => LI(`${k}_${j + 1}`, e, a, b)).join("")}</div>`)).join("") +
+  pg("wall", `<div class="wall">${TK.map(([f, q, sm, tag], i) => `<div class="wl" id="wl_${i + 1}"><div class="wlh"><b>${i + 1}</b><span>PAYS YOU</span></div><div class="wlb">${E(f)}<i>${WALL[i]}</i></div></div>`).join("")}</div>`) +
+  pg("score", `<div class="kick">PAST HALFWAY</div><div class="big">WHICH ONE IS ${Y("THE TRAP?")}</div><div class="wall w2">${TK.map(([f], i) => `<div class="wl"><div class="wlh"><b>${i + 1}</b></div><div class="wlb">${E(f)}<i>${WALL[i]}</i></div></div>`).join("")}</div><div class="scn">Write the number in the comments \u{1F447}</div>`) +
+  pg("recap", `<div class="kick">THE BOARD</div><div class="big">7 REAL. ${Y("1 TRAP.")}</div><div class="rcg">${RC.map(([a, b], j) => `<div class="rci${j === 6 ? " rtr" : ""}" id="rc_${j + 1}"><b>${a}</b><i>${b}</i></div>`).join("")}</div>` +
+   `<div class="nxt nvp" id="rc_bonus">Never pay to join</div><div class="nxt n2" id="rc_next"><span>NEXT</span> How to get a remote job</div>`) + `</div>`;
 }
 const GPN = [...new Set(SCD.sents.flatMap(s => s.act.filter(a => a.k === "set" && a.el === "gpx").map(a => a.v)))];
 function gpWin() {
- return `<div class="win sl" id="w_gp" style="left:0;top:0;width:1600px;height:1000px"><div class="gpk"><div class="kick" id="gp_kick">TICKET 1</div><div class="cmdl" id="gp_head"></div></div>` +
+ return `<div class="win sl" id="w_gp" style="left:0;top:0;width:1600px;height:1000px"><div class="gpk"><div class="kick" id="gp_kick">SITE 1</div><div class="cmdl" id="gp_head"></div></div>` +
   `<div class="gpf" id="gp_frame">${GPN.map(n => `<img class="gi" id="gi_${n}" src="gp/${n}.jpg">`).join("")}</div></div>`;
 }
 function side() {
  return `<div id="side"><div class="sdh"><span class="sdl">TM</span><div><b>TM DIAMOND</b><i>${TITLE}</i></div></div>` +
-  `<div class="sdbox"><i>TICKETS CLOSED</i><div class="sdn"><b id="sd_n">0</b><span id="sd_of">/ 12</span></div><div class="sdt" id="sd_t"></div></div>` +
-  `<div class="sdbox sdup"><i>TIME</i><div class="sdu" id="sd_u">8:59 AM</div></div></div>`;
+  `<div class="sdbox"><i>REAL SITES FOUND</i><div class="sdn"><b id="sd_n">0</b><span id="sd_of">/ 7</span></div><div class="sdt" id="sd_t">Find the trap</div></div>` +
+  `<div class="sdbox sdup"><i id="sd_k">WORKS IN NIGERIA?</i><div class="sdu" id="sd_u">\u2014</div></div></div>`;
 }
-const SHARE = { t1: "Send this to a friend", t2: "who “already restarted it”", badge: "\u{1F50E} PROOF", bw: "proof" };
+const SHARE = { t1: "Send this to a friend", t2: "before they pay for an online job", badge: "\u{1F6D1} DON'T PAY", bw: "before" };
 const SHARE_HTML = () => `<div class="shh"><span class="shic"><svg width="38" height="38" viewBox="0 0 24 24"><path d="M14 5l7 7-7 7v-4.2c-5 0-8.3 1.5-11 5.2 1-5.2 4-10.3 11-11.3z" fill="#111"/></svg></span><b>SHARE IT</b></div>` +
- `<div class="shrow"><div class="shav"><span>&#128526;</span><i>YOU</i><em id="shr_gen">${SHARE.badge}</em></div><div class="shpath"><b id="shr_plane">&#9992;&#65039;</b></div><div class="shav"><span id="shr_face">&#128580;</span><i>FRIEND</i></div></div>` +
+ `<div class="shrow"><div class="shav"><span>&#128526;</span><i>YOU</i><em id="shr_gen">${SHARE.badge}</em></div><div class="shpath"><b id="shr_plane">&#9992;&#65039;</b></div><div class="shav"><span id="shr_face">&#129300;</span><i>FRIEND</i></div></div>` +
  `<div class="sht1">${SHARE.t1}</div><div class="sht2">${SHARE.t2}</div>`;
 function buildUI() {
  $("wins").innerHTML = txWin() + gpWin();
  const add = (id, h) => { const d = document.createElement("div"); d.id = id; d.innerHTML = h; $("vp").appendChild(d); };
- add("shr", SHARE_HTML()); add("qz", `<div class="qzt" id="qz_t">WHAT WOULD YOU TYPE?</div><div class="qzn" id="qz_n">3</div>`); add("stp", `<div class="stin">TICKET CLOSED \u2713</div>`);
+ add("shr", SHARE_HTML()); add("qz", `<div class="qzt" id="qz_t">REAL OR TRAP?</div><div class="qzn" id="qz_n">3</div>`); add("stp", `<div class="stin">REAL \u2713</div>`);
+ add("trp", `<div class="trn">SITE 7</div><div class="trb">THE TRAP</div>`); add("disc", `<div class="dsc"><div class="dsl">QUICK NOTE</div><div class="dsr"><b>FOR EDUCATION ONLY</b><i>\u2022</i><b>NOT SPONSORED</b><i>\u2022</i><b class="y">EARNINGS NOT GUARANTEED</b></div></div>`);
  const sd = document.createElement("div"); sd.innerHTML = side(); $("stage").appendChild(sd.firstChild);
  const pw = document.createElement("div"); pw.id = "presw"; $("stage").insertBefore(pw, $("pres")); pw.appendChild($("pres"));
 }
 const VIS = (id, on) => { $(id).style.visibility = on ? "inherit" : "hidden"; };
-const TXP = [...TK.map((_, i) => `q${i + 1}`), ...Object.keys(B2), "wall", "score", "speed", "recap"];
-const REV = { speed: 12, rc: 12 }; Object.entries(B2).forEach(([k, v]) => REV[k] = v[2].length);
-const SET0 = { tx: "q1", rcn: "0", gpx: GPN[0], done: "0", quiz: "0" }; Object.keys(REV).forEach(k => SET0[k] = "0");
+const TXP = [...TK.map((_, i) => `q${i + 1}`), ...Object.keys(B2), "wall", "score", "recap"];
+const REV = { rc: 8 }; Object.entries(B2).forEach(([k, v]) => REV[k] = v[2].length);
+const SET0 = { tx: "q1", rcn: "0", gpx: GPN[0], done: "0", quiz: "0", trap: "0" }; Object.keys(REV).forEach(k => SET0[k] = "0");
 const SETF = {
  tx: v => TXP.forEach(k => VIS("tp_" + k, k === v)),
  rcn: v => { $("rc_bonus").classList.toggle("on", +v >= 1); $("rc_next").classList.toggle("on", +v >= 2); },
- done: v => { $("sd_n").textContent = v; }, quiz: v => { if (v !== "0") $("qz_t").textContent = v === "1" ? "WHAT WOULD YOU TYPE?" : "GUESS WHAT HAPPENS"; },
- gpx: v => { const m = v.match(/^(t(\d+)[a-e]?)_/); if (m) { $("gp_kick").textContent = "TICKET " + m[2]; const c = CMD[m[1]] || ""; $("gp_head").textContent = c; $("gp_head").style.fontSize = Math.min(58, 1950 / c.length) + "px"; } }
+ done: v => { $("sd_n").textContent = v; }, quiz: v => { if (v !== "0") $("qz_t").textContent = "REAL OR TRAP?"; }, trap: v => {},
+ gpx: v => { const m = v.match(/^s(\d)_/); if (m) { $("gp_kick").textContent = m[1] === "9" ? "GET PAID" : m[1] === "7" ? "OFFICIAL WARNING" : "SITE " + m[1]; $("gp_head").textContent = GH["s" + m[1]]; } }
 };
 Object.entries(REV).forEach(([k, n]) => { SETF[k] = v => { for (let i = 1; i <= n; i++) $(`${k}_${i}`).classList.toggle("on", i <= +v); }; });
 function evAt(k, t) { const L2 = EV.set[k] || []; let c = null; for (const e of L2) { if (e.t <= t) c = e; else break; } return c; }
@@ -102,17 +102,21 @@ function CUSTOM(t) {
    document.querySelector(".gpk").style.opacity = 1 - q;
    const nm = e ? e.v : GPN[0]; if (nm !== lastImg) { if (lastImg) $("gi_" + lastImg).style.visibility = "hidden"; $("gi_" + nm).style.visibility = "inherit"; lastImg = nm; }
    $("gi_" + nm).style.transform = `scale(${z})`; }
- if (t < 24) TK.forEach((_, i) => { const a = clamp((t - 0.9 - i * 0.42) / 0.3), el = $("wl_" + (i + 1)); el.style.opacity = clamp(a * 2); const hot = i === 11 && t > 9 ? 1 + 0.05 * Math.sin(t * 7) : 1; el.style.transform = `scale(${lerp(0.5, 1, eback(a)) * hot})`; })
+ if (t < 32) TK.forEach((_, i) => { const a = clamp((t - 0.5 - i * 0.3) / 0.3), el = $("wl_" + (i + 1)); el.style.opacity = clamp(a * 2); const k = t > 7.5 ? Math.max(0, Math.sin((t - 7.5) * 2.2 - i * 0.75)) : 0; el.style.transform = `scale(${lerp(0.5, 1, eback(a)) * (1 + 0.035 * k)})`; })
+ { const di = S.findIndex((s2, i) => s2.seg === "hook" && SAY[i][0] === "quick"), el = $("disc"); if (di >= 0) { const a = S[di].start - 0.1, b = S[di].end + 0.25, q = t >= a && t < b + 0.25 ? Math.min(clamp((t - a) / 0.2), 1 - clamp((t - b) / 0.25)) : 0; el.style.opacity = q; } }
+ { const e = evAt("trap", t), on = e && e.v === "1", a = on ? t - e.t : 0; $("trp").style.opacity = on ? clamp(a / 0.08) : 0; if (on) $("trp").style.transform = `scale(${lerp(1.35, 1, eo(clamp(a / 0.25)))}) translateX(${Math.sin(a * 60) * 10 * Math.max(0, 1 - a / 0.5)}px)`; }
  { const e = evAt("done", t), a = e ? t - e.t : 99, q = a < 1.7 ? Math.min(clamp(a / 0.14), 1 - clamp((a - 1.45) / 0.25)) : 0; $("stp").style.opacity = q; $("stp").style.transform = `rotate(-7deg) scale(${lerp(1.7, 1, eo(clamp(a / 0.2)))})`;
    $("sd_n").style.transform = `scale(${1 + 0.35 * Math.max(0, 1 - a / 0.4)})`; }
  { const e = evAt("quiz", t), on = e && e.v !== "0", a = on ? t - e.t : 0; $("qz").style.opacity = on ? clamp(a / 0.15) : 0; if (on) { const nx = (EV.set.quiz || []).find(x => x.t > e.t), d = nx ? nx.t - e.t : 2.4, k = Math.min(2, Math.floor(3 * a / d)); $("qz_n").textContent = 3 - k; $("qz_n").style.transform = `scale(${1.25 - 0.25 * eo(((3 * a / d) % 1) / 0.4)})`; } }
  { const si = S.findIndex(s2 => t < s2.end + 0.25); const seg = (S[Math.max(0, si)] || S[S.length - 1]).seg; const m = SC.segs[seg] || {}; const n = seg.startsWith("f") ? +seg.slice(1) : 0;
-   const tm = seg === "hook" ? "8:59 AM" : seg === "cta" ? "5:01 PM" : TK[n - 1][0]; if ($("sd_u").textContent !== tm) { $("sd_u").textContent = tm; $("sd_t").textContent = m.name || (seg === "cta" ? "Going home" : "12 people waiting"); } if (!$("sd_t").textContent) $("sd_t").textContent = "12 people waiting"; }
+   const nm = seg === "hook" ? "Find the trap" : seg === "cta" ? "Trap found" : m.name; if ($("sd_t").textContent !== nm) $("sd_t").textContent = nm;
+   const g = n >= 1 && n <= 8 ? NG[n - 1] : null; const u = g ? g[0] : seg === "hook" ? "8 websites" : n === 9 ? "Payoneer" : n === 10 ? "Just one site" : "Never pay to join", kk = g ? "WORKS IN NIGERIA?" : seg === "hook" ? "ON THE BOARD" : n === 9 ? "OPEN FIRST" : n === 10 ? "START WITH" : "REMEMBER";
+   if ($("sd_u").textContent !== u) { $("sd_u").textContent = u; $("sd_k").textContent = kk; $("sd_u").style.color = u === "YES" ? "#22c55e" : u === "NO" ? "#ff4d4d" : "#fff"; } }
  { const el = $("shr"), ci = S.findIndex(s2 => s2.seg === "cta" && SAY[S.indexOf(s2)].includes("send"));
    if (ci >= 0) { const a = S[ci].start - 0.05, b = Math.min(cSave - 0.45, S[ci].end + 0.08), tS = wordT(ci, "send", 0), tG = wordT(ci, SHARE.bw, 0);
      const q = t >= a && t < b + 0.25 ? clamp(Math.min(eback(clamp((t - a) / 0.35)), 1 - clamp((t - b) / 0.25))) : 0;
      el.style.opacity = q; el.style.transform = `scale(${lerp(0.7, 1, q)})`;
      const p = clamp((t - tS) / 0.9), pe = eio(p), pl = $("shr_plane"); pl.style.left = (100 * pe) + "%"; pl.style.top = (-Math.sin(Math.PI * pe) * 50) + "px"; pl.style.opacity = t < tS - 0.1 || p >= 1 ? 0 : 1;
-     const face = p >= 1 ? "\u{1F605}" : "\u{1F644}"; if ($("shr_face").textContent !== face) $("shr_face").textContent = face;
+     const face = p >= 1 ? "\u{1F605}" : "\u{1F914}"; if ($("shr_face").textContent !== face) $("shr_face").textContent = face;
      const g = clamp((t - tG + 0.1) / 0.3); $("shr_gen").style.opacity = g; $("shr_gen").style.transform = `translateX(-50%) scale(${lerp(0.5, 1, eback(g))})`; } }
 }
