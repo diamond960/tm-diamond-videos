@@ -254,6 +254,7 @@ ControlType.Hyperlink | Cookie Policy | 563,4673,98,20
 ControlType.Text | · | 668,4673,5,20
 ControlType.Hyperlink | Legal Notice | 680,4673,92,20
 ControlType.Button | Scroll to the top | 1163,3557,56,57
+ControlType.Image |    | 4,4740,1,2
 ControlType.Group | Consent Management Platform Interface | 4,80,1257,588
 ControlType.Window | A smoother, more personalized experience | 20,362,1225,290
 ControlType.Image | Preply-logo | 44,386,116,48
@@ -266,13 +267,12 @@ ControlType.Text | . | 1040,524,4,19
 ControlType.Button | Choose your preferences | 44,590,382,50
 ControlType.Button | Only use essential cookies | 441,590,383,50
 ControlType.Button | Accept all | 839,590,382,50
-ControlType.Image |    | 4,4740,1,2
 ControlType.Button | × | 1221,623,20,20
 ControlType.Text | We're seeing big demand for  | 277,614,185,17
 ControlType.Text | maths, music, business, and painting. | 461,614,239,17
 ControlType.Text |  Teach the subjects students want to learn, and start earning sooner 🔥 | 562,614,435,39
 ControlType.Tab | Tab bar | 2,0,1140,41
 ControlType.Button | Search tabs | 4,0,32,36
-ControlType.TabItem | Teach online: Become an online tutor at Preply - Memory usage - 232 MB | 32,0,256,41
+ControlType.TabItem | Teach online: Become an online tutor at Preply - Memory usage - 262 MB | 32,0,256,41
 ControlType.Button | Close tab | 256,12,16,16
 ControlType.Button | New Tab | 284,0,32,41

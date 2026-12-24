@@ -84,11 +84,11 @@ ControlType.Text | Live Conversations | 444,2516,201,29
 ControlType.Text | Chat with a UserTesting customer via video call. During this designated time, share your thoughts about products or experiences. | 444,2559,367,78
 ControlType.Text | Test for world-class organizations | 274,2737,717,59
 ControlType.Group | Logo Bar List | 80,2875,1105,41
-ControlType.Image | UserTesting customer logo | 180,2878,151,35
-ControlType.Image | UserTesting customer logo | 362,2878,151,35
-ControlType.Image | Canva logo | 558,2875,124,41
-ControlType.Image | UserTesting customer logo | 726,2878,151,35
-ControlType.Image | HP | 963,2875,41,41
+ControlType.Image | UserTesting customer logo | 183,2878,151,35
+ControlType.Image | UserTesting customer logo | 365,2878,151,35
+ControlType.Image | Canva logo | 561,2875,124,41
+ControlType.Image | UserTesting customer logo | 729,2878,151,35
+ControlType.Image | HP | 966,2875,41,41
 ControlType.Button | Participant Reviews | 160,2995,945,77
 ControlType.Text | 4.5/5 | 238,3146,160,76
 ControlType.Text |  | 250,3235,25,26
@@ -297,6 +297,6 @@ ControlType.Text | We and our business partners may use cookies and similar tech
 ControlType.Hyperlink | Cookie Policy | 45,602,97,20
 ControlType.Tab | Tab bar | 2,0,1140,41
 ControlType.Button | Search tabs | 4,0,32,36
-ControlType.TabItem | Get Paid to Test | Make Money Online | Side Hustle Ideas - Memory usage - 174 MB | 32,0,256,41
+ControlType.TabItem | Get Paid to Test | Make Money Online | Side Hustle Ideas - Memory usage - 185 MB | 32,0,256,41
 ControlType.Button | Close tab | 256,12,16,16
 ControlType.Button | New Tab | 284,0,32,41

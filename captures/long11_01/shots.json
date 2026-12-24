@@ -1784,7 +1784,7 @@
                    "y":  -8,
                    "w":  1296,
                    "h":  688,
-                   "title":  "Payment Solution for Freelancers | Payoneer - Profile 1 - Microsoft​ Edge",
+                   "title":  "Just a moment... - Profile 1 - Microsoft​ Edge",
                    "x":  -8
                },
         "i":  90,
@@ -1795,68 +1795,8 @@
                        640,
                        360
                    ],
-        "note":  "",
-        "label":  "pay_100",
-        "file":  "090_pay_100.png"
-    },
-    {
-        "fg":  {
-                   "y":  -8,
-                   "w":  1296,
-                   "h":  688,
-                   "title":  "Payment Solution for Freelancers | Payoneer - Profile 1 - Microsoft​ Edge",
-                   "x":  -8
-               },
-        "i":  91,
-        "rects":  {
-
-                  },
-        "cursor":  [
-                       640,
-                       360
-                   ],
-        "note":  "",
-        "label":  "pay_pg1",
-        "file":  "091_pay_pg1.png"
-    },
-    {
-        "fg":  {
-                   "y":  75,
-                   "w":  316,
-                   "h":  50,
-                   "title":  "",
-                   "x":  778
-               },
-        "i":  92,
-        "rects":  {
-
-                  },
-        "cursor":  [
-                       640,
-                       360
-                   ],
-        "note":  "find:local bank",
-        "label":  "pay_f1",
-        "file":  "092_pay_f1.png"
-    },
-    {
-        "fg":  {
-                   "y":  -8,
-                   "w":  1296,
-                   "h":  688,
-                   "title":  "Payment Solution for Freelancers | Payoneer - Profile 1 - Microsoft​ Edge",
-                   "x":  -8
-               },
-        "i":  93,
-        "rects":  {
-
-                  },
-        "cursor":  [
-                       640,
-                       360
-                   ],
-        "note":  "",
-        "label":  "pay_f1_clean",
-        "file":  "093_pay_f1_clean.png"
+        "note":  "bot check shown - skipping",
+        "label":  "pay_wall",
+        "file":  "090_pay_wall.png"
     }
 ]
