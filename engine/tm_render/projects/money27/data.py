@@ -49,7 +49,7 @@ seg("f3", [
  ("t", "Site three. Get paid to say what you think.", TK(3), 0.3),
  ("x", "UserTesting shows you a website or an app. You try to use it, and you talk while you do it. Like, I can't find the button. Why is this so hard?", [*G("s3_home", W("usertesting", -0.1), True)], 0.3),
  ("x", "That's the job. Companies pay to hear you get confused.", [], 0.35),
- ("x", "The pay depends on the kind of test and how long it takes, and you always see the amount before you start. The money goes to your PayPal fourteen days later.", [*G("s3_pay_z", W("pay", -0.1)), *G("s3_14_z", W("fourteen", -0.5))], 0.3),
+ ("x", "The pay depends on the kind of test and how long it takes, and you always see the amount before you start. The money goes to your PayPal fourteen days later.", [*TX("m3", W("pay", -0.2)), C("m3", 1, W("kind", 0.0)), C("m3", 2, W("amount", 0.0)), C("m3", 3, W("paypal", 0.0)), *G("s3_14_z", W("fourteen", -0.4), True)], 0.3),
  ("x", "To join, you apply on their page, and record a practice test. That one isn't paid. Talk the whole time, even when it feels strange. If you go quiet, they learn nothing from you.", [*G("s3_apply", W("to", -0.1))], 0.3),
  ("x", "So why isn't everybody doing this? Two reasons.", [], 0.35),
  ("x", "First, each test looks for a certain kind of person, so you'll be turned away a lot. That's normal.", [*TX("c3", W("first", -0.2)), C("c3", 1, W("certain", 0.0))], 0.3),
@@ -87,8 +87,8 @@ seg("f6", [
  ("x", "But most beginners do this wrong. They write, I will do graphic design. And so do thousands of others.", [*TX("b6", W("but", -0.2)), C("b6", 1, W("write", 0.0))], 0.35),
  ("x", "Go smaller. I will design a flyer for your church event. I will clean up your messy Excel sheet. Now the right buyer knows it's for them.", [C("b6", 2, W("flyer", 0.0)), C("b6", 3, W("excel", 0.0))], 0.3),
  ("x", "Then make three samples yourself, even if nobody paid you for them, and put them in the gig. Samples beat promises.", [C("b6", 4, W("three", 0.0))], 0.3),
- ("x", "It's free to open. You keep eighty percent of each order, and Fiverr keeps twenty.", [*G("s6_80_z", W("you", -0.1), True)], 0.3),
- ("x", "And after the order is done, the money normally waits fourteen days before you can take it out.", [*G("s6_14_z", W("fourteen", -0.4))], 0.3),
+ ("x", "It's free to open. You keep eighty percent of each order, and Fiverr keeps twenty.", [*TX("m6", W("its", -0.1)), C("m6", 1, W("free", 0.0)), C("m6", 2, W("eighty", 0.0)), C("m6", 3, W("twenty", 0.0))], 0.3),
+ ("x", "And after the order is done, the money normally waits fourteen days before you can take it out.", [C("m6", 4, W("fourteen", 0.0))], 0.3),
  ("x", "So if you need rent on Friday, this isn't it. This is something you build.", [*TX("c6", W("so", -0.2)), C("c6", 1, W("rent", 0.0)), C("c6", 2, W("build", 0.0)), DONE(6, W("build", 0.1))], 0.5),
 ], n=6, b1="", name="Sell one small skill")
 seg("f7", [
