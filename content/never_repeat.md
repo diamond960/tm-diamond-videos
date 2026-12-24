@@ -8,4 +8,4 @@ Features: Windows keyboard shortcut lists, clipboard history, Snap layouts, maxi
 Security: Defender CPU, Windows Security check, saved passwords, change password, browser settings / pop-ups / Edge data, location permissions, diagnostic data / advertising ID, keystroke tracking, check if someone used your PC, deleting stubborn files, phone hacked signs / SIM swap, phishing emails, loan app and crypto scams, scam red flags.
 Lists and other: CMD / PowerShell command lists, IT toolkit, iPhone proxy, iPhone scan documents to PDF, MacBook (shortcuts, trackpad, frozen, black screen, won't turn on), ChatGPT tips, AI tools for creators, AI avatar ads, CV / resume, job interview tips.
 
-- First 1,000 YouTube subscribers in 7 days (long/12, project engine/tm_render/projects/yt1k, made 2026-12-24, waiting for the owner to approve the upload)
+- First 1,000 YouTube subscribers in 7 days (long/12, project engine/tm_render/projects/yt1k, made 2026-12-24, approved, goes live 2026-12-27)
