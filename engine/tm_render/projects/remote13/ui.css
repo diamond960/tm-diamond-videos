@@ -191,8 +191,8 @@ html,body{width:1920px;height:1080px}
 .tkc{margin-top:150px}
 #presw{left:1113px;top:-744px;transform:scale(.95)}
 /* ===== remote job (long/13) ===== */
-.ofw{position:absolute;left:90px;top:400px;width:1420px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.ofc{height:470px;border-radius:26px;background:#f6f7fb;overflow:hidden;opacity:0;box-shadow:0 18px 44px rgba(0,0,0,.6);border:6px solid transparent}
+.ofw{position:absolute;left:90px;top:480px;width:1420px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.ofc{height:450px;border-radius:26px;background:#f6f7fb;overflow:hidden;opacity:0;box-shadow:0 18px 44px rgba(0,0,0,.6);border:6px solid transparent}
 .ofc.on{border-color:#FFD60A;box-shadow:0 0 60px rgba(255,214,10,.35),0 18px 44px rgba(0,0,0,.6)}
 .ofh{height:78px;background:#2563eb;color:#fff;display:flex;align-items:center;gap:16px;padding:0 24px}.ofh b{font:400 48px/1 Anton,sans-serif;letter-spacing:2px}.ofh span{margin-left:auto;font:900 22px Mont,sans-serif;background:rgba(255,255,255,.2);padding:6px 14px;border-radius:10px}
 .ofb{padding:26px 26px;color:#12151f;display:flex;flex-direction:column;gap:12px}.ofb .emo{font-size:86px}.ofb b{font:900 42px/1.1 Mont,sans-serif}.ofb i{font:800 30px/1.2 Mont,sans-serif;font-style:normal;color:#475063}
