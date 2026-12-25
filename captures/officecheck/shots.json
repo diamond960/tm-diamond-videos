@@ -1,0 +1,20 @@
+﻿{
+    "fg":  {
+               "y":  -32000,
+               "w":  160,
+               "h":  28,
+               "title":  "C:\\ProgramData\\GitHub\\HostedComputeAgent\\hosted-compute-agent",
+               "x":  -32000
+           },
+    "i":  1,
+    "rects":  {
+
+              },
+    "cursor":  [
+                   960,
+                   540
+               ],
+    "note":  "OS=Microsoft Windows Server 2025 Datacenter | exe= | apppaths= | appx=",
+    "label":  "done",
+    "file":  "001_done.png"
+}
