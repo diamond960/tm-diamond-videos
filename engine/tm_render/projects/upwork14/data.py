@@ -55,7 +55,7 @@ seg("f3", [
  ("x", "Then there's a short video call, or a phone photo, to confirm that the person on the {ID|I D} matches your profile photo. That's why you need a phone with a working camera, to scan a {QR|Q R} code.", [*TX("b3", W("then", -0.2)), C("b3", 1, W("video", 0.0)), C("b3", 2, W("matches", 0.0)), C("b3", 3, W("scan", 0.0))], 0.3),
  ("x", "And watch the clock. Once they ask, you have seven days to verify, or your account may be put on hold.", [*G("s3_days_z", W("watch", -0.2), True)], 0.35),
  ("x", "So have your {ID|I D} ready before your first proposal. And never send a photo of your {ID|I D} to a client in a chat. Verification happens inside Upwork, not with a stranger.", [*TX("b3", W("so", -0.2)), C("b3", 4, W("never", 0.0)), DONE(3, W("stranger", 0.0))], 0.5),
-], n=3, b1="", name="Verify your {ID|I D}")
+], n=3, b1="", name="Verify your ID")
 seg("f4", [
  ("t", "Step four. Connects, the tokens you spend to apply.", TK(4), 0.3),
  ("x", "To send a proposal, you spend Connects. Upwork's help page calls them virtual tokens that freelancers use to pursue work.", [*G("s4_home", W("upworks", -0.2), True)], 0.3),

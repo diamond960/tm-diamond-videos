@@ -20,7 +20,7 @@ const TK = [ // face, line, small, tag (one card per step)
  ["\u{1F6A8}", "The messages: which one breaks the rules?", "The answers", "THE SCAM"],
  ["\u{1F3E6}", "Your first withdrawal", "Into your own bank", "WITHDRAW"]];
 const OFFERS = [ // letter, emoji, job, line1, line2
- ["A", "\u{1F370}", "Logo for a bakery", "Sends an offer on Upwork", "Funds the first milestone"],
+ ["A", "\u{1F370}", "Logo for a bakery", "Sends an offer on Upwork", "Milestone funded first"],
  ["B", "\u{1F4AC}", "\u201CGreat profile!\u201D", "\u201CLet's talk on WhatsApp\u201D", "\u201CI'll pay you outside Upwork\u201D"],
  ["C", "\u2328\uFE0F", "Data entry, $40/hour", "\u201CYou're hired!\u201D", "\u201CPay $25 for your training kit\u201D"]];
 const B2 = { // slides: kicker, title, items [emoji, line, small]
