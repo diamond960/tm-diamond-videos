@@ -874,6 +874,35 @@
     "shift f3 word",
     "office productivity"
    ]
+  },
+  {
+   "n": 36,
+   "title": "How to Install VMware on Windows 11 Free (Workstation Pro) #shorts",
+   "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/c08c64c1-c2bc-4a3f-b989-73aa23f6d3ef.mp4",
+   "thumbnail_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/1fdf6cb9-2f2c-4b79-9064-bf50d7273235.jpg",
+   "status": "upload_pending (Windsor 1 upload a day; long videos first)",
+   "date": "2027-01-06",
+   "video_id": null,
+   "url": null,
+   "project": "engine/tm_render/projects/vmware",
+   "captures": [
+    "captures/cpu01",
+    "Broadcom pages + 26H2 PDF (Higgsfield sandbox /home/user/vmw)"
+   ],
+   "length_s": 113.9,
+   "description": "How to install VMware Workstation Pro on Windows 11, free, with no license key.\n\n1. Check your PC: 64-bit, 2017 or later, 4 GB of RAM or more, about 3 GB free. Task Manager → Performance → CPU: Virtualization must say Enabled\n2. Make a free account: support.broadcom.com → Register. Use your real details\n3. Download: log in → My Downloads → Free Software Downloads → VMware Workstation Pro → newest version for Windows. Tick the terms box, then click the download icon\n4. Install: double-click the file → Next → accept the license → Next → Install → Finish. Restart if it asks\n5. Open it → Create a New Virtual Machine → choose your ISO file\n\nOnly download it from Broadcom. Never use cracked copies.\n\nSource: VMware Workstation Pro 26H2 guide, Broadcom TechDocs.\n\nMore PC tips on TM_Diamond.\n\n#vmware #windows11 #virtualmachine",
+   "tags": [
+    "how to install vmware",
+    "install vmware on windows 11",
+    "vmware workstation",
+    "vmware workstation pro",
+    "vmware workstation installation",
+    "how to install vmware on windows 11",
+    "vmware workstation pro free",
+    "vmware 26h2",
+    "download vmware workstation",
+    "virtual machine"
+   ]
   }
  ]
 }

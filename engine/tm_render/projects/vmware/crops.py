@@ -5,8 +5,8 @@ V, R = sys.argv[1:3]; G = 'render/gp/'; os.makedirs(G, exist_ok=True)
 T = f'{R}/captures/cpu01/008_tm_perf2.png'
 D = {'prod': (f'{V}/s_prod.png', (0, 60, 1400), None), 'rel': (f'{V}/s_rel.png', (720, 520, 1230), (766, 672, 1880, 768)),
  'tm': (T, (48, 60, 1000), (54, 104, 256, 162)), 'tmv': (T, (280, 452, 400), (484, 578, 652, 596)),
- 'portal': (f'{V}/s_sign.png', (0, 0, 2560), None), 'reg': (f'{V}/s_sign.png', (1460, 0, 1100), (2328, 48, 2476, 108)), 'sign': (f'{V}/s_sign.png', (780, 210, 1000), None),
- 'guide': (f'{V}/pg-030.png', (80, 950, 1560), None), 'guide2': (f'{V}/pg-030.png', (86, 1440, 1100), (94, 1678, 966, 1722))}
+ 'portal': (f'{V}/s_sign.png', (0, 0, 2560), None), 'reg': (f'{V}/s_sign.png', (1460, 0, 1100), (2346, 48, 2482, 108)), 'sign': (f'{V}/s_sign.png', (780, 560, 1000), None),
+ 'guide': (f'{V}/pg-030.png', (80, 950, 1560), None), 'guide2': (f'{V}/pg-030.png', (50, 1440, 1100), (94, 1680, 984, 1724))}
 for n, (f, (x, y, w), r) in D.items():
     im = Image.open(f).convert('RGB'); h = round(w * 587 / 1042); k = max(2, round(w / 300))
     if r:

@@ -11,3 +11,5 @@ Lists and other: CMD / PowerShell command lists, IT toolkit, iPhone proxy, iPhon
 - First 1,000 YouTube subscribers in 7 days (long/12, project engine/tm_render/projects/yt1k, made 2026-12-24, approved, goes live 2026-12-27)
 
 - Office shortcuts for Excel + Word (Ctrl+D, Alt+=, Ctrl+;, Ctrl+1, Ctrl+H, Shift+F3, Ctrl+K, Ctrl+Enter): Short n=35, project engine/tm_render/projects/office, made 2026-12-25
+
+- Install VMware Workstation Pro free on Windows 11 (Broadcom account, download, install, first open): Short n=36, project engine/tm_render/projects/vmware, made 2026-12-25. (VirtualBox + Ubuntu first virtual machine is n=28.)
