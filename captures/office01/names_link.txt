@@ -1,0 +1,33 @@
+﻿ControlType.TitleBar | Hyperlink | 402,90,475,23
+ControlType.Button | Minimize | 738,83,47,30
+ControlType.Button | Maximize | 785,83,46,30
+ControlType.Button | Close | 831,83,47,30
+ControlType.Custom | Hyperlink | 394,82,491,507
+ControlType.ListItem | Internet | 414,125,140,70
+ControlType.ListItem | Mail | 414,195,140,70
+ControlType.ListItem | Document | 414,265,140,70
+ControlType.ListItem | New Document | 414,335,140,70
+ControlType.Custom | Hyperlink Settings | 566,127,297,96
+ControlType.Text | Hyperlink Settings | 566,127,102,16
+ControlType.Text | Link: | 578,149,36,24
+ControlType.ComboBox | Link: | 626,149,237,24
+ControlType.Edit | Link: | 627,150,218,22
+ControlType.Text | Text: | 578,179,36,22
+ControlType.Edit | Text: | 626,179,237,22
+ControlType.CheckBox | Remove query string | 626,207,237,16
+ControlType.Custom | Further Settings | 566,235,297,78
+ControlType.Text | Further Settings | 566,235,90,16
+ControlType.Text | Frame: | 578,257,36,28
+ControlType.ComboBox | Frame: | 626,257,66,28
+ControlType.Text | Frame: | 626,257,66,28
+ControlType.Text | Form: | 704,257,31,28
+ControlType.ComboBox | Form: | 747,257,63,28
+ControlType.Text | Form: | 747,257,63,28
+ControlType.Button | Events | 822,257,40,28
+ControlType.Text | Name: | 578,291,36,22
+ControlType.Edit | Name: | 626,291,237,22
+ControlType.Button | Help | 415,538,85,30
+ControlType.Button | Reset | 506,538,85,30
+ControlType.Button | Apply | 597,538,85,30
+ControlType.Button | OK | 688,538,85,30
+ControlType.Button | Cancel | 779,538,85,30

@@ -1,0 +1,682 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "orders.fods — LibreOffice Calc",
+                   "x":  -8
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       700,
+                       400
+                   ],
+        "note":  "",
+        "label":  "sheet",
+        "file":  "001_sheet.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "orders.fods — LibreOffice Calc",
+                   "x":  -8
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       700,
+                       400
+                   ],
+        "note":  "",
+        "label":  "d2",
+        "file":  "002_d2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "orders.fods — LibreOffice Calc",
+                   "x":  -8
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       700,
+                       400
+                   ],
+        "note":  "",
+        "label":  "d_sel",
+        "file":  "003_d_sel.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "orders.fods — LibreOffice Calc",
+                   "x":  -8
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       700,
+                       400
+                   ],
+        "note":  "",
+        "label":  "d_done",
+        "file":  "004_d_done.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "orders.fods — LibreOffice Calc",
+                   "x":  -8
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       700,
+                       400
+                   ],
+        "note":  "",
+        "label":  "sum_cell",
+        "file":  "005_sum_cell.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "orders.fods — LibreOffice Calc",
+                   "x":  -8
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       700,
+                       400
+                   ],
+        "note":  "",
+        "label":  "sum_formula",
+        "file":  "006_sum_formula.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "orders.fods — LibreOffice Calc",
+                   "x":  -8
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       700,
+                       400
+                   ],
+        "note":  "",
+        "label":  "sum_done",
+        "file":  "007_sum_done.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "orders.fods — LibreOffice Calc",
+                   "x":  -8
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       700,
+                       400
+                   ],
+        "note":  "",
+        "label":  "date_cell",
+        "file":  "008_date_cell.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "orders.fods — LibreOffice Calc",
+                   "x":  -8
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       700,
+                       400
+                   ],
+        "note":  "",
+        "label":  "date_typed",
+        "file":  "009_date_typed.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "orders.fods — LibreOffice Calc",
+                   "x":  -8
+               },
+        "i":  10,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       700,
+                       400
+                   ],
+        "note":  "",
+        "label":  "date_done",
+        "file":  "010_date_done.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "orders.fods — LibreOffice Calc",
+                   "x":  -8
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       700,
+                       400
+                   ],
+        "note":  "",
+        "label":  "fmt_sel",
+        "file":  "011_fmt_sel.png"
+    },
+    {
+        "fg":  {
+                   "y":  54,
+                   "w":  769,
+                   "h":  564,
+                   "title":  "Format Cells",
+                   "x":  255
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       700,
+                       400
+                   ],
+        "note":  "",
+        "label":  "fmt_dialog",
+        "file":  "012_fmt_dialog.png"
+    },
+    {
+        "fg":  {
+                   "y":  54,
+                   "w":  769,
+                   "h":  564,
+                   "title":  "Format Cells",
+                   "x":  255
+               },
+        "i":  13,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       485,
+                       200
+                   ],
+        "note":  "",
+        "label":  "fmt_currency",
+        "file":  "013_fmt_currency.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "orders.fods — LibreOffice Calc",
+                   "x":  -8
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       485,
+                       200
+                   ],
+        "note":  "",
+        "label":  "fmt_done",
+        "file":  "014_fmt_done.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "orders.fods — LibreOffice Calc",
+                   "x":  -8
+               },
+        "i":  15,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       485,
+                       200
+                   ],
+        "note":  "",
+        "label":  "sheet_final",
+        "file":  "015_sheet_final.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "report.fodt — LibreOffice Writer",
+                   "x":  -8
+               },
+        "i":  16,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       420
+                   ],
+        "note":  "",
+        "label":  "doc",
+        "file":  "016_doc.png"
+    },
+    {
+        "fg":  {
+                   "y":  180,
+                   "w":  580,
+                   "h":  312,
+                   "title":  "Find and Replace",
+                   "x":  350
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       420
+                   ],
+        "note":  "",
+        "label":  "rep_open",
+        "file":  "017_rep_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  180,
+                   "w":  580,
+                   "h":  312,
+                   "title":  "Find and Replace",
+                   "x":  350
+               },
+        "i":  18,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       420
+                   ],
+        "note":  "",
+        "label":  "rep_find",
+        "file":  "018_rep_find.png"
+    },
+    {
+        "fg":  {
+                   "y":  180,
+                   "w":  580,
+                   "h":  312,
+                   "title":  "Find and Replace",
+                   "x":  350
+               },
+        "i":  19,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       420
+                   ],
+        "note":  "",
+        "label":  "rep_names",
+        "file":  "019_rep_names.png"
+    },
+    {
+        "fg":  {
+                   "y":  180,
+                   "w":  580,
+                   "h":  312,
+                   "title":  "Find and Replace",
+                   "x":  350
+               },
+        "i":  20,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       477,
+                       333
+                   ],
+        "note":  "",
+        "label":  "rep_typed",
+        "file":  "020_rep_typed.png"
+    },
+    {
+        "fg":  {
+                   "y":  180,
+                   "w":  580,
+                   "h":  312,
+                   "title":  "Find and Replace",
+                   "x":  350
+               },
+        "i":  21,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       856,
+                       381
+                   ],
+        "note":  "",
+        "label":  "rep_done",
+        "file":  "021_rep_done.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "report.fodt — LibreOffice Writer",
+                   "x":  -8
+               },
+        "i":  22,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       856,
+                       381
+                   ],
+        "note":  "",
+        "label":  "rep_closed",
+        "file":  "022_rep_closed.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "report.fodt — LibreOffice Writer",
+                   "x":  -8
+               },
+        "i":  23,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       856,
+                       381
+                   ],
+        "note":  "",
+        "label":  "case_sel",
+        "file":  "023_case_sel.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "report.fodt — LibreOffice Writer",
+                   "x":  -8
+               },
+        "i":  24,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       856,
+                       381
+                   ],
+        "note":  "",
+        "label":  "case1",
+        "file":  "024_case1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "report.fodt — LibreOffice Writer",
+                   "x":  -8
+               },
+        "i":  25,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       856,
+                       381
+                   ],
+        "note":  "",
+        "label":  "case2",
+        "file":  "025_case2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "report.fodt — LibreOffice Writer",
+                   "x":  -8
+               },
+        "i":  26,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       856,
+                       381
+                   ],
+        "note":  "",
+        "label":  "case3",
+        "file":  "026_case3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "report.fodt — LibreOffice Writer",
+                   "x":  -8
+               },
+        "i":  27,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       856,
+                       381
+                   ],
+        "note":  "",
+        "label":  "link_line",
+        "file":  "027_link_line.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "report.fodt — LibreOffice Writer",
+                   "x":  -8
+               },
+        "i":  28,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       856,
+                       381
+                   ],
+        "note":  "",
+        "label":  "link_sel",
+        "file":  "028_link_sel.png"
+    },
+    {
+        "fg":  {
+                   "y":  82,
+                   "w":  491,
+                   "h":  507,
+                   "title":  "Hyperlink",
+                   "x":  394
+               },
+        "i":  29,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       856,
+                       381
+                   ],
+        "note":  "",
+        "label":  "link_dialog",
+        "file":  "029_link_dialog.png"
+    },
+    {
+        "fg":  {
+                   "y":  82,
+                   "w":  491,
+                   "h":  507,
+                   "title":  "Hyperlink",
+                   "x":  394
+               },
+        "i":  30,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       856,
+                       381
+                   ],
+        "note":  "",
+        "label":  "link_typed",
+        "file":  "030_link_typed.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "report.fodt — LibreOffice Writer",
+                   "x":  -8
+               },
+        "i":  31,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       856,
+                       381
+                   ],
+        "note":  "",
+        "label":  "link_done",
+        "file":  "031_link_done.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "report.fodt — LibreOffice Writer",
+                   "x":  -8
+               },
+        "i":  32,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       856,
+                       381
+                   ],
+        "note":  "",
+        "label":  "brk_cur",
+        "file":  "032_brk_cur.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "report.fodt — LibreOffice Writer",
+                   "x":  -8
+               },
+        "i":  33,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       856,
+                       381
+                   ],
+        "note":  "",
+        "label":  "brk_done",
+        "file":  "033_brk_done.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "report.fodt — LibreOffice Writer",
+                   "x":  -8
+               },
+        "i":  34,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       856,
+                       381
+                   ],
+        "note":  "",
+        "label":  "doc_final",
+        "file":  "034_doc_final.png"
+    }
+]

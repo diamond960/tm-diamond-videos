@@ -1,0 +1,63 @@
+﻿ControlType.TitleBar | Format Cells | 263,62,753,23
+ControlType.Button | Minimize | 877,55,47,30
+ControlType.Button | Maximize | 924,55,46,30
+ControlType.Button | Close | 970,55,47,30
+ControlType.ListItem | Numbers | 275,97,135,32
+ControlType.ListItem | Font | 275,129,135,32
+ControlType.ListItem | Font Effects | 275,161,135,32
+ControlType.ListItem | Alignment | 275,193,135,32
+ControlType.ListItem | Asian Typography | 275,225,135,32
+ControlType.ListItem | Border | 275,257,135,32
+ControlType.ListItem | Background | 275,289,135,32
+ControlType.ListItem | Cell Protection | 275,321,135,32
+ControlType.Custom | Category | 420,99,132,289
+ControlType.Text | Category | 420,99,50,16
+ControlType.List | Category | 420,115,132,273
+ControlType.ListItem | All | 420,115,130,19
+ControlType.ListItem | User-defined | 420,134,130,19
+ControlType.ListItem | Number | 420,153,130,19
+ControlType.ListItem | Percent | 420,172,130,19
+ControlType.ListItem | Currency | 420,191,130,19
+ControlType.ListItem | Date | 420,210,130,19
+ControlType.ListItem | Time | 420,229,130,19
+ControlType.ListItem | Scientific | 420,248,130,19
+ControlType.ListItem | Fraction | 420,267,130,19
+ControlType.ListItem | Boolean Value | 420,286,130,19
+ControlType.ListItem | Text | 420,305,130,19
+ControlType.Custom | Format | 564,99,249,289
+ControlType.Text | Format | 564,99,41,16
+ControlType.ListItem | General | 564,121,247,19
+ControlType.ListItem | -1235 | 564,140,247,19
+ControlType.ListItem | -1234.57 | 564,159,247,19
+ControlType.ListItem | -1,235 | 564,178,247,19
+ControlType.ListItem | -1,234.57 | 564,197,247,19
+ControlType.ListItem | -1,234.57 | 564,216,247,19
+ControlType.ListItem | (1,235) | 564,235,247,19
+ControlType.ListItem | (1,234.57) | 564,254,247,19
+ControlType.ListItem | one hundred | 564,273,247,19
+ControlType.ListItem | One hundred | 564,292,247,19
+ControlType.ListItem | One Hundred | 564,311,247,19
+ControlType.ListItem | ONE HUNDRED | 564,330,247,19
+ControlType.Custom | Locale | 825,99,177,45
+ControlType.Text | Locale | 825,99,35,16
+ControlType.ComboBox | Locale | 825,121,177,23
+ControlType.Text | Locale | 825,121,177,23
+ControlType.Custom | Preview | 826,339,175,48
+ControlType.Custom | Options | 420,394,582,72
+ControlType.Text | Options | 420,394,44,16
+ControlType.Text | Decimal places: | 432,419,82,16
+ControlType.Spinner | Decimal places: | 526,416,62,22
+ControlType.CheckBox | Negative numbers red | 600,416,136,22
+ControlType.Text | Leading zeroes: | 432,444,82,22
+ControlType.Spinner | Leading zeroes: | 526,444,62,22
+ControlType.CheckBox | Thousands separator | 600,444,136,16
+ControlType.Custom | Format Code | 420,472,582,72
+ControlType.Text | Format Code | 420,472,71,16
+ControlType.Edit | Format Code | 432,497,432,22
+ControlType.Button | Add | 870,494,40,28
+ControlType.Button | Edit Comment | 916,494,40,28
+ControlType.Button | Remove | 962,494,40,28
+ControlType.Button | Help | 276,567,85,30
+ControlType.Button | Reset | 736,567,85,30
+ControlType.Button | OK | 827,567,85,30
+ControlType.Button | Cancel | 918,567,85,30

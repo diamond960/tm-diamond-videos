@@ -1,0 +1,20 @@
+﻿ControlType.TitleBar | Find and Replace | 358,188,564,23
+ControlType.Button | Close | 889,181,34,30
+ControlType.Custom | Search For | 366,219,548,96
+ControlType.Text | Find: | 378,229,46,16
+ControlType.ComboBox | Find: | 436,225,472,24
+ControlType.Edit | Find: | 437,226,453,22
+ControlType.CheckBox | Match case | 436,255,80,16
+ControlType.CheckBox | Whole words only | 528,255,115,16
+ControlType.Custom | Replace With | 366,321,548,24
+ControlType.Text | Replace: | 378,325,46,16
+ControlType.ComboBox | Replace: | 436,321,472,24
+ControlType.Edit | Replace: | 437,322,453,22
+ControlType.Button | Find All | 376,366,96,30
+ControlType.Button | Find Previous | 484,366,96,30
+ControlType.Button | Find Next | 592,366,96,30
+ControlType.Button | Replace | 700,366,96,30
+ControlType.Button | Replace All | 808,366,96,30
+ControlType.CheckBox | Other options | 372,413,96,16
+ControlType.Button | Help | 371,441,85,30
+ControlType.Button | Close | 824,441,85,30
