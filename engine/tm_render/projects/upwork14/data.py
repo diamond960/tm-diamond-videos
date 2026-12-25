@@ -29,12 +29,12 @@ seg("hook", [
    chips=["Join", "Profile", "Verify", "Connects", "Proposal", "Get paid", "The scam", "Withdraw", "7 days"])
 seg("f1", [
  ("t", "Step one. Check that you can join.", TK(1), 0.3),
- ("x", "Upwork is a freelance marketplace, run by Upwork Inc., a company in the United States. Clients post jobs, freelancers send proposals, and the client pays through Upwork.", [*G("s1_home", W("upwork", -0.1), True)], 0.3),
+ ("x", "Upwork is a freelance marketplace, run by {Upwork Inc.,|Upwork Incorporated,} a company in the United States. Clients post jobs, freelancers send proposals, and the client pays through Upwork.", [*G("s1_home", W("upwork", -0.1), True)], 0.3),
  ("x", "Joining is free. Their help page on who can join says you must be eighteen years old, or the age of majority in your country, whichever is older.", [*G("s1_age_z", W("help", -0.3), True)], 0.35),
  ("x", "So if you're under eighteen, wait. Don't open an account in a parent's name.", [], 0.3),
  ("x", "Now the big question. Can you join from Nigeria? The same page lists the places that are not permitted to register, like Iran, North Korea and Cuba. Nigeria is not on that list.", [*G("s1_ban_z", W("same", -0.3), True)], 0.35),
  ("x", "And in the United States, you can join too. The rules are the same. Your real name, and your real country.", [], 0.3),
- ("x", "Here's what you need. A computer or a phone. An email address. A government ID with your photo. And a phone with a working camera. You'll see why in step three.", [*TX("b1", W("heres", -0.2)), C("b1", 1, W("computer", 0.0)), C("b1", 2, W("email", 0.0)), C("b1", 3, W("government", 0.0)), C("b1", 4, W("camera", 0.0))], 0.3),
+ ("x", "Here's what you need. A computer or a phone. An email address. A government {ID|I D} with your photo. And a phone with a working camera. You'll see why in step three.", [*TX("b1", W("heres", -0.2)), C("b1", 1, W("computer", 0.0)), C("b1", 2, W("email", 0.0)), C("b1", 3, W("government", 0.0)), C("b1", 4, W("camera", 0.0))], 0.3),
  ("x", "And one warning. Later, the bank account you withdraw to must match the name you verify on Upwork. So use your real name from day one.", [C("b1", 5, W("match", 0.0)), DONE(1, W("one", 0.0, 1))], 0.5),
 ], n=1, b1="", name="Can you join?")
 seg("f2", [
@@ -51,11 +51,11 @@ seg("f2", [
 seg("f3", [
  ("t", "Step three. Verify your identity.", TK(3), 0.3),
  ("x", "Upwork may ask you to verify when you take certain actions, like submitting a proposal. And until you verify, you can't submit proposals, accept direct offers, or withdraw your earnings.", [*G("s3_prop_z", W("upwork", -0.1), True)], 0.35),
- ("x", "Their help page says your ID must include your photo, signature, name, date of birth, and address, unless it's a passport. Photocopies and temporary paper IDs are not accepted.", [*G("s3_id_z", W("help", -0.3), True)], 0.35),
- ("x", "Then there's a short video call, or a phone photo, to confirm that the person on the ID matches your profile photo. That's why you need a phone with a working camera, to scan a QR code.", [*TX("b3", W("then", -0.2)), C("b3", 1, W("video", 0.0)), C("b3", 2, W("matches", 0.0)), C("b3", 3, W("qr", 0.0))], 0.3),
+ ("x", "Their help page says your {ID|I D} must include your photo, signature, name, date of birth, and address, unless it's a passport. Photocopies and temporary paper {IDs|I Ds} are not accepted.", [*G("s3_id_z", W("help", -0.3), True)], 0.35),
+ ("x", "Then there's a short video call, or a phone photo, to confirm that the person on the {ID|I D} matches your profile photo. That's why you need a phone with a working camera, to scan a {QR|Q R} code.", [*TX("b3", W("then", -0.2)), C("b3", 1, W("video", 0.0)), C("b3", 2, W("matches", 0.0)), C("b3", 3, W("qr", 0.0))], 0.3),
  ("x", "And watch the clock. Once they ask, you have seven days to verify, or your account may be put on hold.", [*G("s3_days_z", W("watch", -0.2), True)], 0.35),
- ("x", "So have your ID ready before your first proposal. And never send a photo of your ID to a client in a chat. Verification happens inside Upwork, not with a stranger.", [*TX("b3", W("so", -0.2)), C("b3", 4, W("never", 0.0)), DONE(3, W("stranger", 0.0))], 0.5),
-], n=3, b1="", name="Verify your ID")
+ ("x", "So have your {ID|I D} ready before your first proposal. And never send a photo of your {ID|I D} to a client in a chat. Verification happens inside Upwork, not with a stranger.", [*TX("b3", W("so", -0.2)), C("b3", 4, W("never", 0.0)), DONE(3, W("stranger", 0.0))], 0.5),
+], n=3, b1="", name="Verify your {ID|I D}")
 seg("f4", [
  ("t", "Step four. Connects, the tokens you spend to apply.", TK(4), 0.3),
  ("x", "To send a proposal, you spend Connects. Upwork's help page calls them virtual tokens that freelancers use to pursue work.", [*G("s4_home", W("upworks", -0.2), True)], 0.3),
@@ -101,8 +101,8 @@ seg("f7", [
 ], n=7, b1="", name="The scam")
 seg("f8", [
  ("t", "Step eight. Your first withdrawal.", TK(8), 0.3),
- ("x", "Before you can withdraw, Upwork needs your tax form. For anyone outside the US, that's the {W-8BEN|W eight B E N} form. The help page says you must complete one before you can withdraw earnings.", [*G("s8_w8_z", W("before", -0.2), True)], 0.35),
- ("x", "If you skip it, Upwork may be required to withhold up to thirty percent of your future earnings. So fill it in, with your real details. In the US, it's a {W-9|W nine} form instead.", [*G("s8_30_z", W("skip", -0.3))], 0.35),
+ ("x", "Before you can withdraw, Upwork needs your tax form. For anyone outside the {US,|U S,} that's the {W-8BEN|W eight B E N} form. The help page says you must complete one before you can withdraw earnings.", [*G("s8_w8_z", W("before", -0.2), True)], 0.35),
+ ("x", "If you skip it, Upwork may be required to withhold up to thirty percent of your future earnings. So fill it in, with your real details. In the {US,|U S,} it's a {W-9|W nine} form instead.", [*G("s8_30_z", W("skip", -0.3))], 0.35),
  ("x", "Now add a withdrawal method. For Nigeria, there's Direct to Local Bank. The help page lists {Nigeria (NGN),|Nigeria, N G N,} so it's paid into your own bank, in naira.", [*G("s8_ngn_z", W("now", -0.2), True)], 0.35),
  ("x", "The bank account name must match your verified name on Upwork. And a new withdrawal method becomes active in three days. So add it early, before your first payment clears.", [*G("s8_match_z", W("bank", -0.2)), *G("s8_3d_z", W("new", -0.2))], 0.35),
  ("x", "The fee is ninety nine cents for each withdrawal, plus any incoming fees from your bank. The minimum is five dollars or higher, depending on your location. And for Nigeria, the limit is three thousand dollars.", [*G("s8_fee_z", W("fee", -0.2)), *G("s8_min_z", W("minimum", -0.2)), *G("s8_ng_z", W("for", -0.2))], 0.35),
@@ -116,7 +116,7 @@ seg("f9", [
  ("x", "Now, here's your seven day plan.", [*TX("plan", W("now", -0.3))], 0.3),
  ("x", "Day one. Sign up with your real name, and fill in your photo, your title, and your skills.", [C("plan", 1, W("sign", 0.0))], 0.3),
  ("x", "Day two. Make one portfolio sample, and upload it.", [C("plan", 2, W("sample", 0.0))], 0.3),
- ("x", "Day three. Get your ID ready, and add your tax form and your bank.", [C("plan", 3, W("id", 0.0))], 0.3),
+ ("x", "Day three. Get your {ID|I D} ready, and add your tax form and your bank.", [C("plan", 3, W("ready", 0.0))], 0.3),
  ("x", "Days four to six. Read new jobs every day, and send a few careful proposals, only to jobs you can really do.", [C("plan", 4, W("careful", 0.0))], 0.3),
  ("x", "Day seven. Answer real clients on Upwork, and ignore anyone who wants WhatsApp, or wants your money.", [C("plan", 5, W("ignore", 0.0))], 0.35),
  ("x", "Will you get hired in seven days? Maybe not. Many freelancers send a lot of proposals before the first yes. But you'll be set up the right way, and ready to get paid.", [], 0.5),
