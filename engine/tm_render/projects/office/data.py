@@ -17,10 +17,10 @@ HK = [{"y": 34, "h": '<span class="anton wh" style="font-size:118px">OFFICE WORK
       {"y": 332, "h": '<span class="serif" style="font-size:56px">number five fixes 100 mistakes</span>', "w": "number", "si": 1, "o": -0.1}]
 def TX(page, at): return [CL("gp", at), OP("tx", at), S("tx", page, at)]
 seg("hook", [
- ("i", "Still doing this by hand at work? Eight keyboard shortcuts can do it for you.", [SHOT("start", B(0.0)), SHOT("dsel", W("eight", -0.1), P), SHOT("ddone", W("do", 0.0, 1), P)]),
+ ("i", "Still doing this by hand at work? Eight keyboard shortcuts can do it for you.", [SHOT("start", B(0.0)), SHOT("dsel", W("eight", -0.1), P), SHOT("ddone", W("for", 0.1), P)]),
  ("i", "Four for Excel, four for Word. And number five can fix a hundred mistakes at once.", [SHOT("doc", W("word", -0.1), P)], 0.35),
 ], hw="gp", hc={"x": 800, "y": 500, "z": 0.95, "z2": 0.99}, hbg=0.45, hk=HK,
-   chips=["Fill down", "Total", "Replace", "Links"])
+   chips=["", "", "", "", "", "", "", ""])
 seg("f1", [
  ("t", "One. Fill the whole column.", [SHOT("dcell", B(-0.3))], 0.2),
  ("x", "Click the cell with your formula, and drag down to the last row. Now press {Ctrl + D.|control D.} Every row is calculated.", [SHOT("dsel", W("drag", 0.0)), SHOT("dkey", W("press", -0.1), P), SHOT("ddone", W("every", -0.35), P)], 0.3),
@@ -35,7 +35,7 @@ seg("f3", [
 ], n=3, b1="3", name="Today's date")
 seg("f4", [
  ("t", "Four. Turn plain numbers into money.", [SHOT("msel", B(-0.3))], 0.2),
- ("x", "Select them, press {Ctrl + 1,|control one,} click Currency, then OK. Now it looks professional.", [SHOT("mdlg", W("control", 0.3), P), SHOT("mcur", W("currency", -0.15), P), SHOT("mdone", W("now", -0.3), P)], 0.3),
+ ("x", "Select them, press {Ctrl + 1,|control one,} click Currency, then OK. Now it looks professional.", [SHOT("mdlg", W("control", 0.3), P), SHOT("mcur", W("currency", -0.15), P), SHOT("mok", W("then", 0.0), P), SHOT("mdone", W("now", -0.3), P)], 0.3),
 ], n=4, b1="4", name="Money format")
 seg("f5", [
  ("t", "Now Word. Five. The boss's name is spelled wrong everywhere.", [SHOT("doc", B(-0.3))], 0.2),

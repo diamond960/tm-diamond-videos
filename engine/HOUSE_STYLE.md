@@ -7,6 +7,8 @@
 
 4. THUMBNAILS, ALWAYS (owner sent his example 2026-12-24: "Be making this type of thumbnail"): the bright blue "pop" style in engine/thumb/pop (README.md + make.py + ref.jpg). Every long video and every Short (9:16 version). Never the old dark or red-grid thumbnails.
 
+5. A TOPIC FROM THE OWNER = MAKE THE VIDEO (2026-12-25: "any topic I drop you will create the video"). Check it is not a repeat, then build and deliver it. Don't ask him to choose or record; pick the best way yourself. No Microsoft Office on the filming PC: use LibreOffice for keys that are the same, and say so on screen.
+
 These rules override anything older in SPEC.md, LONGFORM.md or a task prompt.
 
 ## ORGANIZED, NOT RANDOM (owner rule, 2026-11-06)

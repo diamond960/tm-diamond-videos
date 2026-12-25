@@ -9,3 +9,5 @@ Security: Defender CPU, Windows Security check, saved passwords, change password
 Lists and other: CMD / PowerShell command lists, IT toolkit, iPhone proxy, iPhone scan documents to PDF, MacBook (shortcuts, trackpad, frozen, black screen, won't turn on), ChatGPT tips, AI tools for creators, AI avatar ads, CV / resume, job interview tips.
 
 - First 1,000 YouTube subscribers in 7 days (long/12, project engine/tm_render/projects/yt1k, made 2026-12-24, approved, goes live 2026-12-27)
+
+- Office shortcuts for Excel + Word (Ctrl+D, Alt+=, Ctrl+;, Ctrl+1, Ctrl+H, Shift+F3, Ctrl+K, Ctrl+Enter): Short n=35, project engine/tm_render/projects/office, made 2026-12-25

@@ -69,3 +69,4 @@
 
 .src{position:absolute;left:289px;width:1022px;top:12px;text-align:right;font:700 24px Mont,sans-serif;color:#8d97ab}
 .tp8 .big{font-size:80px!important}.g8{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}.tp8 .row{padding:12px 24px!important}.tp8 .row b{font-size:40px!important}.tp8 .row i{font-size:22px!important;letter-spacing:3px;color:#FFD60A;margin:0!important}.tp8 .kcs .kc{min-width:64px;height:58px}
+#chips .chip{justify-content:center}
