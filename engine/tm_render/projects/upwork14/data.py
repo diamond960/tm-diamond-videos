@@ -39,12 +39,12 @@ seg("f1", [
 ], n=1, b1="", name="Can you join?")
 seg("f2", [
  ("t", "Step two. Build a profile a client will actually click.", TK(2), 0.3),
- ("x", "Upwork's own guide for beginners lists what a profile needs, and it says it recommends completing one hundred percent of it.", [*G("s2_home", W("guide", -0.2), True)], 0.3),
- ("x", "First, a profile photo. The guide says a real photograph of yourself. Not a group photo, and not a digitally altered image.", [*G("s2_photo_z", W("first", -0.1), True)], 0.35),
- ("x", "Second, a profile title. A brief description of your experience and your most important skills.", [*G("s2_title_z", W("second", -0.1), True)], 0.3),
+ ("x", "Upwork's own guide for beginners lists what a profile needs, and it says it recommends completing one hundred percent of it.", [*TX("pf", W("upworks", -0.2))], 0.3),
+ ("x", "First, a profile photo. The guide says a real photograph of yourself. Not a group photo, and not a digitally altered image.", [C("pf", 1, W("photo", 0.0))], 0.35),
+ ("x", "Second, a profile title. A brief description of your experience and your most important skills.", [C("pf", 2, W("title", 0.0))], 0.3),
  ("x", "So not, hardworking freelancer. Write what you do. Like, logo designer for small businesses. Or, data entry and Excel cleanup.", [*TX("b2", W("so", -0.2)), C("b2", 1, W("hardworking", 0.0)), C("b2", 2, W("logo", 0.0)), C("b2", 3, W("data", 0.0))], 0.3),
  ("x", "Third, at least one skill tag. Pick the words a client would really type into the search box.", [C("b2", 4, W("skill", 0.0))], 0.3),
- ("x", "And at least one portfolio item. No clients yet? Make a sample. Design a logo for a made up bakery, upload it, and say clearly that it's a sample.", [*G("s2_port_z", W("portfolio", -0.3), True)], 0.35),
+ ("x", "And at least one portfolio item. No clients yet? Make a sample. Design a logo for a made up bakery, upload it, and say clearly that it's a sample.", [*TX("pf", W("and", -0.2)), C("pf", 4, W("portfolio", 0.0))], 0.35),
  ("x", "Then set your hourly rate. The guide says you can change it at any time, so don't freeze here. Pick a fair starting rate, and raise it as your reviews come in.", [*TX("c2", W("then", -0.2)), C("c2", 1, W("rate", 0.0)), C("c2", 2, W("change", 0.0)), C("c2", 3, W("raise", 0.0))], 0.3),
  ("x", "The same guide says a completed profile is required for the Rising Talent badge. So finish all of it, before you send a single proposal.", [C("c2", 4, W("rising", 0.0)), DONE(2, W("proposal", 0.0))], 0.5),
 ], n=2, b1="", name="Your profile")
@@ -59,7 +59,7 @@ seg("f3", [
 seg("f4", [
  ("t", "Step four. Connects, the tokens you spend to apply.", TK(4), 0.3),
  ("x", "To send a proposal, you spend Connects. Upwork's help page calls them virtual tokens that freelancers use to pursue work.", [*G("s4_home", W("upworks", -0.2), True)], 0.3),
- ("x", "The free Basic account includes ten Connects a month. Extra Connects cost fifteen cents each.", [*G("s4_free_z", W("free", -0.2), True), *G("s4_price_z", W("extra", -0.2))], 0.3),
+ ("x", "The free Basic account includes ten Connects a month. Extra Connects cost fifteen cents each.", [*G("s4_price_z", W("extra", -0.2))], 0.3),
  ("x", "And here's the catch. The help page says some new freelancers must first make a qualifying Connects purchase, or join Freelancer Plus, before they can use them.", [*G("s4_qual_z", W("help", -0.3))], 0.4),
  ("x", "Each job shows how many Connects it needs, and that number changes from job to job. So ten Connects might be one proposal, or a few. Read it before you click.", [*G("s4_base_z", W("each", -0.2))], 0.3),
  ("x", "Freelancer Plus is the paid plan, about twenty dollars a month, with one hundred Connects. You don't need it to start. Try the free plan first.", [*TX("b4", W("freelancer", -0.2)), C("b4", 1, W("twenty", 0.0)), C("b4", 2, W("need", 0.0))], 0.3),
