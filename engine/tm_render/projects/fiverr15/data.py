@@ -15,7 +15,7 @@ def C(k, n, at): return S(k, str(n), at, snd="pop")
 def DONE(n, at): return S("done", str(n), at, snd="ding")
 def TK(n): return [*TX(f"q{n}", B(-0.35))]
 HK = [{"y": 34, "h": '<span class="anton wh" style="font-size:92px">3 GIGS ON FIVERR</span>', "t": 0},
-      {"y": 158, "h": '<span class="anton yel" style="font-size:176px">ONE BREAKS THE RULES</span>', "t": 0.35}]
+      {"y": 158, "h": '<span class="anton yel" style="font-size:124px">ONE BREAKS THE RULES</span>', "t": 0.35}]
 seg("hook", [
  ("i", "You just made your first gig on Fiverr. Actually, three versions of it. In one week, one gives a buyer every reason to order. One gets ignored. And one breaks Fiverr's rules.", [S("tx", "wall", B(0.0))]),
  ("i", "Quick note before we start. This video is for education only. I'm not paid by Fiverr, and nobody can promise you'll earn. It depends on your country, your time, your skills, and the work available.", [], 0.45),

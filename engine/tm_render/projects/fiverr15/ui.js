@@ -41,7 +41,7 @@ const B2 = { // slides: kicker, title, items [emoji, line, small]
  plan: ["START TODAY", `YOUR ${Y("7 DAYS")}`, [["1", "Sign up, become a seller", "Real name, verify your phone"], ["2", "One skill, one clear title", "Strong verb + keyword"], ["3", "Make one sample", "Your gallery picture"], ["4", "Packages, description, FAQ", "Five questions answered"], ["5\u20137", "Publish + payout set up", "Answer every message on Fiverr"]]]
 };
 const RC = [["Gig A", "IGNORED"], ["Gig C", "BREAKS THE RULES"], ["Gig B", "A BUYER CAN TRUST IT"]];
-const NG = [["TO JOIN", "FREE"], ["MIN. AGE", "18"], ["TAGS", "UP TO 5"], ["YOU RECEIVE", "80%"], ["DESCRIPTION", "1,200"], ["IMAGES", "1 TO 3"], ["CONTACT INFO?", "NEVER"], ["CLEARING", "14 DAYS"], ["START", "TODAY"]];
+const NG = [["TO JOIN", "FREE"], ["YOUR PHONE", "VERIFY"], ["TAGS", "UP TO 5"], ["YOU RECEIVE", "80%"], ["DESCRIPTION", "1,200"], ["IMAGES", "1 TO 3"], ["CONTACT INFO?", "NEVER"], ["CLEARING", "14 DAYS"], ["START", "TODAY"]];
 const LI = (id, ic, a, b) => `<div class="li" id="${id}"><div class="lic">${ic === "|" ? "<b class='pip'>|</b>" : E(ic)}</div><div><b>${a}</b><i>${b}</i></div></div>`;
 const TITLE = "FIVERR: YOUR FIRST GIG";
 const GH = { s1: "Fiverr Help Center: your account", s2: "Fiverr Help Center: become a seller", s3: "Fiverr Help Center: creating a gig", s4: "Fiverr Help Center: pricing", s5: "Fiverr Help Center: description", s6: "Fiverr Help Center: gallery", s7: "Fiverr Help Center: the rules", s8: "Fiverr Help Center: getting paid" };
