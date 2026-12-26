@@ -19,7 +19,7 @@ HK = [{"y": 34, "h": '<span class="anton wh" style="font-size:92px">366 DOLLAR J
 seg("hook", [
  ("i", "Mercor has [366|three hundred and sixty six] open jobs today, priced in dollars. Guess how many name Nigeria. One.", [S("tx", "wall", B(0.0)), C("of", 2, W("one", 0.0))]),
  ("i", "[148|one hundred and forty eight] jobs name other countries. But [217|two hundred and seventeen] name no country at all. That's the group to look at, and it hides a trap.", [C("of", 1, W("other", 0.0)), C("of", 3, W("seventeen", 0.0))], 0.3),
- ("i", "Quick note before we start. This video is for education only. I'm not paid by Mercor, and nobody can promise you'll be hired, or how much you'll earn. It depends on your country, your skills, your time, and the work available.", [], 0.35),
+ ("i", "Quick note. This video is for education only. I'm not paid by Mercor, and nobody can promise you'll be hired, or how much you'll earn. It depends on your country, your skills, your time, and the work available.", [], 0.35),
  ("i", "And there's a second surprise. The dollars don't reach your Nigerian bank as dollars. I'll show you the page that says it, what went wrong at Mercor this month, and my honest verdict.", [], 0.4),
 ], hw="tx", hc={"x": 800, "y": 500, "z": 0.8175, "z2": 0.8175}, hbg=0.0, hk=HK,
    chips=["Legit?", "Nigeria", "Jobs", "Account", "Interview", "ID", "Money", "Verdict"])
