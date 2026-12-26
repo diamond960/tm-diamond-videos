@@ -178,9 +178,9 @@ window.render = function (t) {
  // hook
  const hbg = HM.hbg !== undefined ? HM.hbg : 0.85;
  $("hookbg").style.opacity = hbg * (isHook ? 1 : clamp(1 - (t - F1) / 0.15));
- HOOK.forEach((L2, i) => { const e = $("hk" + i), on = t >= L2.a - 0.03 && t < L2.b; e.style.display = on ? "block" : "none"; if (!on) return; const p = eo((t - L2.a + 0.03) / 0.18); e.style.opacity = p; e.style.transform = `translateY(${(1 - p) * 46}px) scale(${lerp(0.8, 1, eback((t - L2.a + 0.03) / 0.26))})`; e.style.filter = p < 1 ? `blur(${(1 - p) * 10}px)` : "none"; });
+ HOOK.forEach((L2, i) => { const e = $("hk" + i), on = t >= L2.a - 0.03 && t < L2.b; e.style.display = on ? "block" : "none"; if (!on) return; const p = L2.a <= 0 ? 1 : eo((t - L2.a + 0.03) / 0.18); e.style.opacity = p; e.style.transform = `translateY(${(1 - p) * 46}px) scale(${lerp(0.8, 1, L2.a <= 0 ? 1 : eback((t - L2.a + 0.03) / 0.26))})`; e.style.filter = p < 1 ? `blur(${(1 - p) * 10}px)` : "none"; });
  // banner
- const BD = 0.85, bn = isFix(id) && t - g.start < BD ? g : null; let dim = 0, fl = t < 0.15 ? 0.5 * (1 - t / 0.15) : 0;
+ const BD = 0.85, bn = isFix(id) && t - g.start < BD ? g : null; let dim = 0, fl = 0; /* no white flash: frame 1 must be readable (owner 2026-12-26) */
  if (bn) { const e = t - g.start; if (lastBan !== id) { $("sb1").textContent = m.b1 || ("FIX " + m.n); $("sb2").textContent = m.name || ""; $("sb2").style.display = m.name ? "block" : "none"; lastBan = id; }
   const X = d => { const q = e - d; return q < 0.25 ? lerp(-1200, 0, eback(q / 0.25)) : q < 0.6 ? 0 : lerp(0, 1200, eio((q - 0.6) / 0.25)); };
   $("sban").style.visibility = "visible"; $("sb1").style.transform = `translateX(${X(0)}px) skewX(-8deg)`; $("sb2").style.transform = `translateX(${X(0.06)}px) skewX(-8deg)`;

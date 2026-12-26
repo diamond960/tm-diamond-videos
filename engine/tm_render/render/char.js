@@ -84,7 +84,7 @@ window.CH = (() => {
   const br = ex[0], tilt = ex[1];
   P.k_brL.setAttribute("transform", `translate(0,${-br - tilt}) rotate(${-tilt * 0.4} -64 -70)`);
   P.k_brR.setAttribute("transform", `translate(0,${-br + tilt * 0.3}) rotate(${tilt * 0.2} 64 -70)`);
-  const bl = (st.t % 3.7) < 0.13 ? 0.1 : 1; P.eyes.forEach(e => e.setAttribute("transform", `scale(1,${bl})`));
+  const bl = ((st.t + 1.2) % 3.7) < 0.13 ? 0.1 : 1; P.eyes.forEach(e => e.setAttribute("transform", `scale(1,${bl})`));
   const sm = ex[2], w = 34 + 8 * sm + 4 * sp, h = 3 + 34 * sp, cy = -9 * sm;
   P.k_min.setAttribute("d", `M${-w} ${cy} Q0 ${-4 - 2 * sm} ${w} ${cy} Q0 ${h * 2 + 4} ${-w} ${cy}Z`);
   P.k_teeth.setAttribute("opacity", sp > 0.06 || sm > 0.4 ? 1 : 0); P.k_teeth.setAttribute("y", -3 - sm * 2); P.k_teeth.setAttribute("width", w * 1.4); P.k_teeth.setAttribute("x", -w * 0.7);

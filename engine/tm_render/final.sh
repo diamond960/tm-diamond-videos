@@ -4,7 +4,7 @@ cd "$(dirname "$0")"; P=$(pwd); OUT=$1; URL=$2
 cd render; export NODE_PATH=/usr/local/lib/node_modules
 node dbg.js > dbg.log 2>&1; cat dbg.log
 cd $P; PYTHONPATH= /home/user/venv/bin/python audio.py
-END=$(python3 -c "import json;print(json.load(open('render/timeline_fixed.json'))['duration']+1.35)")
+END=$(python3 -c "import json;print(json.load(open('render/timeline_fixed.json'))['duration']+0.6)")
 F=$(python3 -c "print(int($END*30)+1)"); A=$((F/3)); B=$((2*F/3))
 ffmpeg -v error -y -i voice.wav -i music.wav -i sfx.wav -filter_complex "[0:a]aresample=48000,pan=stereo|c0=c0|c1=c0,highpass=f=70,equalizer=f=3000:t=q:w=1:g=2,acompressor=threshold=-20dB:ratio=3:attack=5:release=90,loudnorm=I=-15:TP=-2:LRA=7,apad,asplit=2[v][vk];[1:a]volume=${MV:-0.20}[m];[m][vk]sidechaincompress=threshold=0.025:ratio=5:attack=25:release=350[md];[2:a]volume=0.75[f];[v][md][f]amix=inputs=3:normalize=0:duration=longest,alimiter=limit=0.93,atrim=0:$END[a]" -map "[a]" -ar 48000 mix.wav
 cd render
