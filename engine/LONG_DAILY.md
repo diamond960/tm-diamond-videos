@@ -26,5 +26,7 @@ One long video a day, live 11:00 AM New York (16:00:00Z), about 12 minutes (11:0
 - The channel's own back catalogue is bigger than content/topics.json: check the live titles and descriptions (Windsor get_data) before choosing commands or topics.
 - Keep the final file at 95 MB or less (audio 128k).
 
+- RESERVED: the 2026-12-30 upload (resets 08:00Z) belongs to the VMware Short (yt_queue n=36, owner asked 2026-12-26). The long video for Dec 31 uploads on 2026-12-31 at 08:04Z and still goes live at 16:00Z that day.
+
 ## Thumbnail
 - Always the owner's "pop" style: engine/thumb/pop/README.md (make.py). This replaces every older thumbnail template.
