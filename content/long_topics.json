@@ -247,10 +247,12 @@
    "n": 26,
    "topic": "Fiverr: how to set up a gig that gets orders",
    "category": "D",
-   "status": "approved",
+   "status": "making",
    "approved_at": "2026-12-24",
    "monthly_searches": null,
-   "notes": "Check Fiverr's own help pages for Nigeria, payout methods, fees and clearing time."
+   "notes": "Check Fiverr's own help pages for Nigeria, payout methods, fees and clearing time.",
+   "long": "long/15",
+   "slot": "2026-12-30T16:00:00Z"
   },
   {
    "n": 27,
