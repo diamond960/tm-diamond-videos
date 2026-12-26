@@ -1,6 +1,6 @@
 {
  "about": "TM Diamond topic database. Check before choosing any topic (no repeats by meaning); append every new video. Categories: A Windows/PC, B Mac, C iPhone/Android/apps, D AI, E CMD/PowerShell/coding/dev, F laptops/gaming/hardware, X retired (bypass/unlock/activation - never make again).",
- "updated": "2026-12-03",
+ "updated": "2026-12-26",
  "topics": [
   {
    "topic": "I Connected 9 Apps to Claude and Built an AI Video Studio",
@@ -1544,6 +1544,12 @@
    "category": "A",
    "source": "youtube_long",
    "url": "https://youtu.be/ap_GsUDahTs"
+  },
+  {
+   "topic": "How to Get Your First 1,000 YouTube Subscribers in 7 Days",
+   "category": "A",
+   "source": "youtube_long",
+   "url": "https://youtu.be/nosWPLSd97g"
   }
  ]
 }
