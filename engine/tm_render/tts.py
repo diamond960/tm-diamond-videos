@@ -1,4 +1,4 @@
-import json, sys, os, hashlib, numpy as np, soundfile as sf
+import json, sys, os, re, hashlib, numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
 voice = sys.argv[1] if len(sys.argv) > 1 else "am_michael"
 speed = float(sys.argv[2]) if len(sys.argv) > 2 else 1.1
@@ -11,11 +11,14 @@ def trim(x, thr=0.006):
     if len(idx) == 0: return x
     return x[max(0, idx[0] - int(0.02 * SR)):min(len(x), idx[-1] + int(0.06 * SR))]
 out = [np.zeros(int(0.12 * SR), np.float32)]; t = 0.12; sents = []
+PRON = {"naira": "nyra", "Naira": "Nyra", "Hausa": "Howsa"}  # the voice says these wrong (naira came out "NEH-ra"); only the sound changes, not captions or cues
+def pron(x): return re.sub(r"\b(" + "|".join(PRON) + r")\b", lambda m: PRON[m.group(1)], x)
 for i, e in enumerate(S):
-    c = "tts_cache/" + hashlib.md5(f"{voice}|{speed}|{e['say']}".encode()).hexdigest() + ".npy"  # a changed sentence re-voices only itself
+    said = pron(e["say"])
+    c = "tts_cache/" + hashlib.md5(f"{voice}|{speed}|{said}".encode()).hexdigest() + ".npy"  # a changed sentence re-voices only itself
     if os.path.exists(c): y = np.load(c)
     else:
-        y, sr = k.create(e["say"], voice=voice, speed=speed, lang="en-us")
+        y, sr = k.create(said, voice=voice, speed=speed, lang="en-us")
         y = trim(np.asarray(y, np.float32)); np.save(c, y)
     d = len(y) / SR
     sents.append({"seg": e["seg"], "start": round(t, 3), "end": round(t + d, 3), "say": e["say"], "cap": e["cap"]})
