@@ -200,3 +200,9 @@ html,body{width:1920px;height:1080px}
 #tp_recap .rcg{grid-template-columns:repeat(3,1fr)}
 .tkh i{font-size:40px}
 .ofb{gap:10px}.ofb .emo{font-size:62px}.ofb b{font-size:31px}.ofb i{font-size:24px}
+
+/* ===== Mercor (long/16) ===== */
+.ofh{height:120px}.ofh b{font-size:92px}.ofb{gap:14px;padding:26px 28px}.ofb .emo{font-size:104px}.ofb b{font-size:46px}.ofb i{font-size:34px}
+.lis.l2{gap:40px;margin-top:64px}.lis.l2 .li{padding:40px 38px}.lis.l2 .li .lic{width:130px;height:130px}.lis.l2 .li .lic .emo{font-size:84px}.lis.l2 .li b{font-size:62px}.lis.l2 .li i{font-size:40px}
+#tp_recap .rcg{grid-template-columns:1fr;gap:26px;margin-top:40px}#tp_recap .rci{height:150px;padding:0 44px;display:flex;align-items:center;justify-content:space-between}#tp_recap .rci b{font-size:56px;white-space:nowrap}#tp_recap .rci i{font-size:48px;margin:0}
+#tp_recap .big{font-size:112px}#tp_recap .nxt{font-size:36px}

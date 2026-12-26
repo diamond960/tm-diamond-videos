@@ -15,10 +15,10 @@ def C(k, n, at): return S(k, str(n), at, snd="pop")
 def DONE(n, at): return S("done", str(n), at, snd="ding")
 def TK(n): return [*TX(f"q{n}", B(-0.35))]
 HK = [{"y": 34, "h": '<span class="anton wh" style="font-size:92px">366 DOLLAR JOBS</span>', "t": 0},
-      {"y": 158, "h": '<span class="anton yel" style="font-size:124px">HOW MANY NAME NIGERIA?</span>', "t": 0.35}]
+      {"y": 158, "h": '<span class="anton yel" style="font-size:112px">HOW MANY NAME NIGERIA?</span>', "t": 0}]
 seg("hook", [
- ("i", "Mercor has [366|three hundred and sixty six] open jobs today, priced in dollars. Guess how many name Nigeria. One.", [S("tx", "wall", B(0.0)), C("of", 2, W("one", 0.0))]),
- ("i", "[148|one hundred and forty eight] jobs name other countries. But [217|two hundred and seventeen] name no country at all. That's the group to look at, and it hides a trap.", [C("of", 1, W("other", 0.0)), C("of", 3, W("seventeen", 0.0))], 0.3),
+ ("i", "Mercor has [366|three hundred and sixty six] open jobs today, priced in dollars. Guess how many name Nigeria. One.", [S("tx", "wall", B(0.0)), C("of", 1, W("one", 0.0))]),
+ ("i", "[148|one hundred and forty eight] jobs name other countries. But [217|two hundred and seventeen] name no country at all. That's the group to look at, and it hides a trap.", [C("of", 2, W("hundred", 0.0)), C("of", 3, W("seventeen", 0.0))], 0.3),
  ("i", "Quick note. This video is for education only. I'm not paid by Mercor, and nobody can promise you'll be hired, or how much you'll earn. It depends on your country, your skills, your time, and the work available.", [], 0.35),
  ("i", "And there's a second surprise. The dollars don't reach your Nigerian bank as dollars. I'll show you the page that says it, what went wrong at Mercor this month, and my honest verdict.", [], 0.4),
 ], hw="tx", hc={"x": 800, "y": 500, "z": 0.8175, "z2": 0.8175}, hbg=0.0, hk=HK,
@@ -43,13 +43,13 @@ seg("f3", [
  ("t", "Now the part that can save you weeks. Which jobs are really open to you?", TK(3), 0.25),
  ("x", "Go to [work.mercor.com/explore.|work dot mercor dot com, slash explore.] You can read every job without an account.", [*G("s3_explore", W("go", -0.2), True)], 0.3),
  ("x", "Now, the [217|two hundred and seventeen] with no country. This is the trap. No country does not mean open to everyone.", [*TX("trapp", W("now", -0.2))], 0.3),
- ("x", "About seventy want another language, like Korean or Hindi. Eighteen say you must own a MacBook. And at least five say U S based, or United States, inside the text, where you'd miss it.", [C("trapp", 1, W("seventy", 0.0)), C("trapp", 2, W("eighteen", 0.0)), C("trapp", 3, W("five", 0.0))], 0.3),
+ ("x", "About [70|seventy] want another language, like Korean or Hindi. [18|Eighteen] say you must own a MacBook. And at least five say [US|U S] based, or United States, inside the text, where you'd miss it.", [C("trapp", 1, W("seventy", 0.0)), C("trapp", 2, W("eighteen", 0.0)), C("trapp", 3, W("five", 0.0))], 0.3),
  ("x", "So read the whole page before you apply. It takes two minutes.", [C("trapp", 4, W("read", 0.0))], 0.35),
- ("x", "So which ones fit? Generalist Expert, forty to seventy dollars an hour, and no special degree needed.", [*G("s3_gen_z", W("generalist", -0.2), True)], 0.3),
- ("x", "Are you a teacher? Education and Training Expert. Listed at thirty to eighty five.", [*G("s3_edu_z", W("are", -0.2))], 0.25),
- ("x", "Good with Word, Excel and PowerPoint? Office and Productivity Software Expert. Sixty to seventy.", [*G("s3_off_z", W("good", -0.2))], 0.3),
+ ("x", "So which ones fit? Generalist Expert, [$40 to $70|forty to seventy dollars] an hour, and no special degree needed.", [*G("s3_gen_z", W("generalist", -0.2), True)], 0.3),
+ ("x", "Are you a teacher? Education and Training Expert. Listed at [$30 to $85.|thirty to eighty five.]", [*G("s3_edu_z", W("are", -0.2))], 0.25),
+ ("x", "Good with Word, Excel and PowerPoint? Office and Productivity Software Expert. [$60 to $70.|Sixty to seventy.]", [*G("s3_off_z", W("good", -0.2))], 0.3),
  ("x", "But read all three slowly. Each one says it's a standing listing, not a specific job opening. You join a pool, and wait. Mercor says a match can take a week, or several months.", [*G("s3_gen2_z", W("but", -0.2))], 0.4),
- ("x", "A real opening looks like this one, for accountants. Ninety five dollars an hour. U S preferred, but open worldwide. It asks for three years of experience.", [*G("s3_acc_z", W("a", -0.2))], 0.35),
+ ("x", "A real opening looks like this one, for accountants. [$95|Ninety five dollars] an hour. [US|U S] preferred, but open worldwide. It asks for three years of experience.", [*G("s3_acc_z", W("a", -0.2))], 0.35),
  ("x", "These are posted rates, not promises. And today, I found no Yoruba, Hausa or Igbo jobs at all.", [*TX("rate", W("these", -0.2)), C("rate", 1, W("posted", 0.0)), C("rate", 2, W("yoruba", 0.0)), DONE(3, W("all", 0.0))], 0.45),
 ], n=3, b1="", name="The right job")
 seg("f4", [
@@ -76,10 +76,10 @@ seg("f6", [
 ], n=6, b1="", name="ID and tracking")
 seg("f7", [
  ("t", "Now, the money.", TK(7), 0.25),
- ("x", "Mercor says all its contracts are in U S dollars.", [*G("s7_ctr_z", B(0.0), True)], 0.25),
+ ("x", "Mercor says all its contracts are in [US|U S] dollars.", [*G("s7_ctr_z", B(0.0), True)], 0.25),
  ("x", "So what lands in your Nigerian bank? Dollars, or naira? Three. Two. One.", [S("quiz", "1", W("dollars", 0.0), snd="pop"), S("quiz", "0", W("one", 0.45))], 0.3),
  ("x", "Naira.", [S("trap", "1", W("naira", -0.1), snd="buzz")], 0.9),
- ("x", "Mercor's own help page asks, can I get paid in [USD|U S D] if I am in another country? The answer is no. Outside the U S, you're paid in your local currency, converted for you.", [S("trap", "0", B(-0.1)), *G("s7_usd_z", W("mercors", 0.0), True)], 0.35),
+ ("x", "Mercor's own help page asks, can I get paid in [USD|U S D] if I am in another country? The answer is no. Outside the [US,|U S,] you're paid in your local currency, converted for you.", [S("trap", "0", B(-0.1)), *G("s7_usd_z", W("mercors", 0.0), True)], 0.35),
  ("x", "And the bank account must be yours. Not your cousin's. Not a business account.", [*G("s7_name_z", W("and", -0.2))], 0.3),
  ("x", "Debit cards, prepaid cards and digital wallets aren't supported either.", [*G("s7_bank_z", W("debit", -0.2))], 0.3),
  ("x", "When does it come? Mercor releases pay by the end of Wednesday, for the week before.", [*G("s7_wed_z", W("mercor", -0.2))], 0.3),
