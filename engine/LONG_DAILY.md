@@ -1,5 +1,7 @@
 # Daily long video (owner 2026-12-24: "Schedule it Monday to Sunday. Long video, 12 minutes... something they will watch from beginning to the end... that will teach them something")
 
+**READ engine/RETENTION.md FIRST (owner 2026-12-26). It overrides the lengths and endings below: no minimum length, no recap, no "Save this" outro, stop after the payoff.**
+
 **Owner 2026-12-24 (newest): long videos are about MAKING MONEY ONLINE first. Do not cut them into clips. long/10 (help desk) is on hold - never upload it unless he says so.**
 
 One long video a day, live 11:00 AM New York (16:00:00Z), about 12 minutes (11:00-13:00; never under 11). Reference: long/10 (project engine/tm_render/projects/desk).

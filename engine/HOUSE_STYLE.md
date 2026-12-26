@@ -9,6 +9,8 @@
 
 5. A TOPIC FROM THE OWNER = MAKE THE VIDEO (2026-12-25: "any topic I drop you will create the video"). Check it is not a repeat, then build and deliver it. Don't ask him to choose or record; pick the best way yourself. No Microsoft Office on the filming PC: use LibreOffice for keys that are the same, and say so on screen.
 
+6. RETENTION FIRST (2026-12-26): read engine/RETENTION.md before writing ANY video and apply it. Result first, one open loop, no recap, no filler, stop after the payoff. Length follows the idea; it replaces every minimum length, including in task prompts.
+
 These rules override anything older in SPEC.md, LONGFORM.md or a task prompt.
 
 ## ORGANIZED, NOT RANDOM (owner rule, 2026-11-06)
