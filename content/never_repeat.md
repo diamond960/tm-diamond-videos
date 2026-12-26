@@ -13,3 +13,5 @@ Lists and other: CMD / PowerShell command lists, IT toolkit, iPhone proxy, iPhon
 - Office shortcuts for Excel + Word (Ctrl+D, Alt+=, Ctrl+;, Ctrl+1, Ctrl+H, Shift+F3, Ctrl+K, Ctrl+Enter): Short n=35, project engine/tm_render/projects/office, made 2026-12-25
 
 - Install VMware Workstation Pro free on Windows 11 (Broadcom account, download, install, first open): Short n=36, project engine/tm_render/projects/vmware, made 2026-12-25. (VirtualBox + Ubuntu first virtual machine is n=28.)
+
+- Is Mercor legit / how Nigerians get paid on Mercor (countries, jobs, AI interview, ID, naira payout, fake recruiters): long/16, project engine/tm_render/projects/mercor16, made 2026-12-26, goes live 2026-12-31

@@ -62,7 +62,7 @@ function side() {
   `<div class="sdbox"><i>PARTS DONE</i><div class="sdn"><b id="sd_n">0</b><span id="sd_of">/ 8</span></div><div class="sdt" id="sd_t">Mercor</div></div>` +
   `<div class="sdbox sdup"><i id="sd_k">ON THE TABLE</i><div class="sdu" id="sd_u">\u2014</div></div></div>`;
 }
-const SHARE = { t1: "Send this to the friend", t2: "who keeps asking: \u201CIs Mercor real?\u201D", badge: "\u2705 NOW HE KNOWS", bw: "real" };
+const SHARE = { t1: "Send this to the friend", t2: "who keeps asking: \u201CIs Mercor real?\u201D", badge: "\u2705 IT'S REAL", bw: "real" };
 const SHARE_HTML = () => `<div class="shh"><span class="shic"><svg width="38" height="38" viewBox="0 0 24 24"><path d="M14 5l7 7-7 7v-4.2c-5 0-8.3 1.5-11 5.2 1-5.2 4-10.3 11-11.3z" fill="#111"/></svg></span><b>SHARE IT</b></div>` +
  `<div class="shrow"><div class="shav"><span>&#128526;</span><i>YOU</i><em id="shr_gen">${SHARE.badge}</em></div><div class="shpath"><b id="shr_plane">&#9992;&#65039;</b></div><div class="shav"><span id="shr_face">&#129300;</span><i>FRIEND</i></div></div>` +
  `<div class="sht1">${SHARE.t1}</div><div class="sht2">${SHARE.t2}</div>`;
