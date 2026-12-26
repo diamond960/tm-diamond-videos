@@ -848,9 +848,9 @@
   },
   {
    "n": 35,
-   "title": "8 Excel Shortcuts & Word Keys Every Office Worker Needs #shorts",
-   "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/fd53595d-3e1d-4c07-a4e3-7da27ef32422.mp4",
-   "thumbnail_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/f3e8b0cf-3f80-47dd-bb9c-3b22b76f2b76.jpg",
+   "title": "5 Excel & Word Shortcuts That Save You Hours at Work #shorts",
+   "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/a2d9a842-508f-4503-b266-2a219f550a6b.mp4",
+   "thumbnail_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/d365cace-7b52-48d8-94ab-5609b0033d8d.jpg",
    "status": "upload_pending (Windsor 1 upload a day; long videos first)",
    "date": "2027-01-05",
    "video_id": null,
@@ -859,8 +859,8 @@
    "captures": [
     "captures/office01"
    ],
-   "length_s": 84.0,
-   "description": "8 Excel and Word shortcuts every office worker needs.\n\nEXCEL\n1. Ctrl + D: fill the formula down the column\n2. Alt + =, then Enter: add up your numbers\n3. Ctrl + ;: put in today's date\n4. Ctrl + 1: open Format Cells, choose Currency, OK\n\nWORD\n5. Ctrl + H: find and replace every mistake\n6. Shift + F3: change small letters to capitals\n7. Ctrl + K: turn words into a link\n8. Ctrl + Enter: start a new page\n\nShown in LibreOffice, a free office program. The same keys work in Excel and Word on Windows.\n\nWhich one did you not know? Tell me in the comments.\n\nMore PC tips on TM_Diamond.\n\n#excel #microsoftword #exceltips",
+   "length_s": 37.7,
+   "description": "5 Excel and Word shortcuts that fix the slow stuff at work.\n\n1. Ctrl + D: fill the formula down the column\n2. Alt + =, then Enter: add up your numbers\n3. Ctrl + ;: put in today's date\n4. Shift + F3 (Word): change small letters to capitals\n5. Ctrl + H (Word): replace a wrong word everywhere\n\nShown in LibreOffice, a free office program. The same keys work in Excel and Word on Windows.\n\nMore PC tips on TM_Diamond.\n\n#excel #microsoftword #exceltips",
    "tags": [
     "excel shortcuts",
     "excel shortcut",
@@ -873,13 +873,14 @@
     "ctrl d excel",
     "shift f3 word",
     "office productivity"
-   ]
+   ],
+   "version": "v2 retention 2026-12-26 (replaces the 84 s cut)"
   },
   {
    "n": 36,
    "title": "How to Install VMware on Windows 11 Free (Workstation Pro) #shorts",
-   "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/c08c64c1-c2bc-4a3f-b989-73aa23f6d3ef.mp4",
-   "thumbnail_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/1fdf6cb9-2f2c-4b79-9064-bf50d7273235.jpg",
+   "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/cb0a28f5-98ee-4801-94af-76f576475b97.mp4",
+   "thumbnail_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/5171032f-8fce-4d9c-891c-e0d785a6580c.jpg",
    "status": "upload_pending (Windsor 1 upload a day; long videos first)",
    "date": "2027-01-06",
    "video_id": null,
@@ -889,8 +890,8 @@
     "captures/cpu01",
     "Broadcom pages + 26H2 PDF (Higgsfield sandbox /home/user/vmw)"
    ],
-   "length_s": 113.9,
-   "description": "How to install VMware Workstation Pro on Windows 11, free, with no license key.\n\n1. Check your PC: 64-bit, 2017 or later, 4 GB of RAM or more, about 3 GB free. Task Manager → Performance → CPU: Virtualization must say Enabled\n2. Make a free account: support.broadcom.com → Register. Use your real details\n3. Download: log in → My Downloads → Free Software Downloads → VMware Workstation Pro → newest version for Windows. Tick the terms box, then click the download icon\n4. Install: double-click the file → Next → accept the license → Next → Install → Finish. Restart if it asks\n5. Open it → Create a New Virtual Machine → choose your ISO file\n\nOnly download it from Broadcom. Never use cracked copies.\n\nSource: VMware Workstation Pro 26H2 guide, Broadcom TechDocs.\n\nMore PC tips on TM_Diamond.\n\n#vmware #windows11 #virtualmachine",
+   "length_s": 57.0,
+   "description": "How to install VMware Workstation Pro on Windows 11, free, with no license key.\n\n1. Free account: support.broadcom.com → Register. Use your real name and address\n2. Log in → My Downloads → Free Software Downloads → VMware Workstation Pro → newest version for Windows\n3. Gray download button? Tick \"I agree to the Terms and Conditions\" first\n4. Open the file → Next → accept → Next → Install → Finish\n5. Task Manager → Performance → CPU: Virtualization must say Enabled\n6. Create a New Virtual Machine → choose your Windows or Ubuntu ISO file\n\nYou need: a 64-bit PC from 2017 or later, 4 GB of RAM or more, about 3 GB free. Download it only from Broadcom.\n\nMore PC tips on TM_Diamond.\n\n#vmware #windows11 #virtualmachine",
    "tags": [
     "how to install vmware",
     "install vmware on windows 11",
@@ -902,7 +903,8 @@
     "vmware 26h2",
     "download vmware workstation",
     "virtual machine"
-   ]
+   ],
+   "version": "v2 retention 2026-12-26 (replaces the 114 s cut)"
   }
  ]
 }
