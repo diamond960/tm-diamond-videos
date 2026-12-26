@@ -1,0 +1,1732 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Fiverr works for freelancers – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "how_top",
+        "file":  "001_how_top.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Fiverr works for freelancers – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "how_pg1",
+        "file":  "002_how_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Fiverr works for freelancers – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "how_pg2",
+        "file":  "003_how_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Fiverr works for freelancers – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "how_pg3",
+        "file":  "004_how_pg3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Fiverr works for freelancers – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "how_pg4",
+        "file":  "005_how_pg4.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Fiverr works for freelancers – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "how_pg5",
+        "file":  "006_how_pg5.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Fiverr works for freelancers – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "how_pg6",
+        "file":  "007_how_pg6.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "How Fiverr works for freelancers – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "how_pg7",
+        "file":  "008_how_pg7.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "find:Tags #1",
+        "label":  "tags_tab",
+        "file":  "009_tags_tab.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  10,
+        "rects":  {
+                      "click":  {
+                                    "y":  374,
+                                    "x":  556
+                                }
+                  },
+        "cursor":  [
+                       556,
+                       374
+                   ],
+        "note":  "",
+        "label":  "tags_tab_open",
+        "file":  "010_tags_tab_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       556,
+                       374
+                   ],
+        "note":  "find:five tags",
+        "label":  "tags_f1",
+        "file":  "011_tags_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       556,
+                       374
+                   ],
+        "note":  "",
+        "label":  "tags_f1_clean",
+        "file":  "012_tags_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  13,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       556,
+                       374
+                   ],
+        "note":  "find:five words",
+        "label":  "tags_f2",
+        "file":  "013_tags_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       556,
+                       374
+                   ],
+        "note":  "",
+        "label":  "tags_f2_clean",
+        "file":  "014_tags_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  15,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       556,
+                       374
+                   ],
+        "note":  "find:Category type #1",
+        "label":  "cat_tab",
+        "file":  "015_cat_tab.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  16,
+        "rects":  {
+                      "click":  {
+                                    "y":  374,
+                                    "x":  513
+                                }
+                  },
+        "cursor":  [
+                       513,
+                       374
+                   ],
+        "note":  "",
+        "label":  "cat_tab_open",
+        "file":  "016_cat_tab_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       513,
+                       374
+                   ],
+        "note":  "find:change the category",
+        "label":  "cat_f1",
+        "file":  "017_cat_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  18,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       513,
+                       374
+                   ],
+        "note":  "",
+        "label":  "cat_f1_clean",
+        "file":  "018_cat_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  19,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       513,
+                       374
+                   ],
+        "note":  "find:after the Gig is published",
+        "label":  "cat_f2",
+        "file":  "019_cat_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  20,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       513,
+                       374
+                   ],
+        "note":  "",
+        "label":  "cat_f2_clean",
+        "file":  "020_cat_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  21,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       513,
+                       374
+                   ],
+        "note":  "find:Price #1",
+        "label":  "price_tab",
+        "file":  "021_price_tab.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  22,
+        "rects":  {
+                      "click":  {
+                                    "y":  462,
+                                    "x":  571
+                                }
+                  },
+        "cursor":  [
+                       571,
+                       462
+                   ],
+        "note":  "",
+        "label":  "price_tab_open",
+        "file":  "022_price_tab_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  23,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       571,
+                       462
+                   ],
+        "note":  "find:minimum starting price",
+        "label":  "price_f1",
+        "file":  "023_price_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  24,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       571,
+                       462
+                   ],
+        "note":  "",
+        "label":  "price_f1_clean",
+        "file":  "024_price_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  25,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       571,
+                       462
+                   ],
+        "note":  "find:$5",
+        "label":  "price_f2",
+        "file":  "025_price_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  26,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       571,
+                       462
+                   ],
+        "note":  "",
+        "label":  "price_f2_clean",
+        "file":  "026_price_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  27,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       571,
+                       462
+                   ],
+        "note":  "find:Step 6: Publish #2",
+        "label":  "pub_tab",
+        "file":  "027_pub_tab.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  28,
+        "rects":  {
+                      "click":  {
+                                    "y":  374,
+                                    "x":  445
+                                }
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "",
+        "label":  "pub_tab_open",
+        "file":  "028_pub_tab_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  29,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "find:phone verification",
+        "label":  "pub_f1",
+        "file":  "029_pub_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  30,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "",
+        "label":  "pub_f1_clean",
+        "file":  "030_pub_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  31,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "find:before publishing",
+        "label":  "pub_f2",
+        "file":  "031_pub_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  32,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "",
+        "label":  "pub_f2_clean",
+        "file":  "032_pub_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  33,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "",
+        "label":  "gig_top",
+        "file":  "033_gig_top.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  34,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "",
+        "label":  "gig_pg1",
+        "file":  "034_gig_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  35,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "",
+        "label":  "gig_pg2",
+        "file":  "035_gig_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  36,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "",
+        "label":  "gig_pg3",
+        "file":  "036_gig_pg3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  37,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "",
+        "label":  "gig_pg4",
+        "file":  "037_gig_pg4.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  38,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "",
+        "label":  "gig_pg5",
+        "file":  "038_gig_pg5.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  39,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "",
+        "label":  "gig_pg6",
+        "file":  "039_gig_pg6.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  40,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "",
+        "label":  "gig_pg7",
+        "file":  "040_gig_pg7.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  41,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "",
+        "label":  "gig_pg8",
+        "file":  "041_gig_pg8.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Creating a Gig – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  42,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "",
+        "label":  "gig_pg9",
+        "file":  "042_gig_pg9.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  43,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       445,
+                       374
+                   ],
+        "note":  "find:Gig title #1",
+        "label":  "title_tab",
+        "file":  "043_title_tab.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Gigs best practices – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  44,
+        "rects":  {
+                      "click":  {
+                                    "y":  375,
+                                    "x":  423
+                                }
+                  },
+        "cursor":  [
+                       423,
+                       375
+                   ],
+        "note":  "",
+        "label":  "title_tab_open",
+        "file":  "044_title_tab_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  45,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       423,
+                       375
+                   ],
+        "note":  "find:strong verb",
+        "label":  "title_f1",
+        "file":  "045_title_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Gigs best practices – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  46,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       423,
+                       375
+                   ],
+        "note":  "",
+        "label":  "title_f1_clean",
+        "file":  "046_title_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  47,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       423,
+                       375
+                   ],
+        "note":  "find:relevant keyword",
+        "label":  "title_f2",
+        "file":  "047_title_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Gigs best practices – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  48,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       423,
+                       375
+                   ],
+        "note":  "",
+        "label":  "title_f2_clean",
+        "file":  "048_title_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  49,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       423,
+                       375
+                   ],
+        "note":  "find:Communicate professionally #1",
+        "label":  "comm_tab",
+        "file":  "049_comm_tab.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Gigs best practices – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  50,
+        "rects":  {
+                      "click":  {
+                                    "y":  635,
+                                    "x":  620
+                                }
+                  },
+        "cursor":  [
+                       620,
+                       635
+                   ],
+        "note":  "",
+        "label":  "comm_tab_open",
+        "file":  "050_comm_tab_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  51,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       620,
+                       635
+                   ],
+        "note":  "find:business communication",
+        "label":  "comm_f1",
+        "file":  "051_comm_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Gigs best practices – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  52,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       620,
+                       635
+                   ],
+        "note":  "",
+        "label":  "comm_f1_clean",
+        "file":  "052_comm_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  53,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       620,
+                       635
+                   ],
+        "note":  "find:positive reviews",
+        "label":  "comm_f2",
+        "file":  "053_comm_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Gigs best practices – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  54,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       620,
+                       635
+                   ],
+        "note":  "",
+        "label":  "comm_f2_clean",
+        "file":  "054_comm_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  55,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       620,
+                       635
+                   ],
+        "note":  "find:Pricing your Gig #2",
+        "label":  "price2_tab",
+        "file":  "055_price2_tab.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Gigs best practices – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  56,
+        "rects":  {
+                      "click":  {
+                                    "y":  372,
+                                    "x":  463
+                                }
+                  },
+        "cursor":  [
+                       463,
+                       372
+                   ],
+        "note":  "",
+        "label":  "price2_tab_open",
+        "file":  "056_price2_tab_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  57,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       463,
+                       372
+                   ],
+        "note":  "find:80%",
+        "label":  "price2_f1",
+        "file":  "057_price2_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Gigs best practices – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  58,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       463,
+                       372
+                   ],
+        "note":  "",
+        "label":  "price2_f1_clean",
+        "file":  "058_price2_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  59,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       463,
+                       372
+                   ],
+        "note":  "find:Off-platform communication, payment #1",
+        "label":  "off_tab",
+        "file":  "059_off_tab.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Policy Violations Explained – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  60,
+        "rects":  {
+                      "click":  {
+                                    "y":  374,
+                                    "x":  540
+                                }
+                  },
+        "cursor":  [
+                       540,
+                       374
+                   ],
+        "note":  "",
+        "label":  "off_tab_open",
+        "file":  "060_off_tab_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  61,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       540,
+                       374
+                   ],
+        "note":  "find:contact details",
+        "label":  "off_f1",
+        "file":  "061_off_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Policy Violations Explained – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  62,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       540,
+                       374
+                   ],
+        "note":  "",
+        "label":  "off_f1_clean",
+        "file":  "062_off_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  63,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       540,
+                       374
+                   ],
+        "note":  "find:outside",
+        "label":  "off_f2",
+        "file":  "063_off_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Policy Violations Explained – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  64,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       540,
+                       374
+                   ],
+        "note":  "",
+        "label":  "off_f2_clean",
+        "file":  "064_off_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  65,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       540,
+                       374
+                   ],
+        "note":  "find:Contact info/URL in Gig images #1",
+        "label":  "img_tab",
+        "file":  "065_img_tab.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Policy Violations Explained – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  66,
+        "rects":  {
+                      "click":  {
+                                    "y":  374,
+                                    "x":  510
+                                }
+                  },
+        "cursor":  [
+                       510,
+                       374
+                   ],
+        "note":  "",
+        "label":  "img_tab_open",
+        "file":  "066_img_tab_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  67,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       510,
+                       374
+                   ],
+        "note":  "find:contact",
+        "label":  "img_f1",
+        "file":  "067_img_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Policy Violations Explained – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  68,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       510,
+                       374
+                   ],
+        "note":  "",
+        "label":  "img_f1_clean",
+        "file":  "068_img_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  69,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       510,
+                       374
+                   ],
+        "note":  "find:images",
+        "label":  "img_f2",
+        "file":  "069_img_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Policy Violations Explained – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  70,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       510,
+                       374
+                   ],
+        "note":  "",
+        "label":  "img_f2_clean",
+        "file":  "070_img_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  71,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       510,
+                       374
+                   ],
+        "note":  "find:Fake identity #1",
+        "label":  "fake_tab",
+        "file":  "071_fake_tab.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Policy Violations Explained – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  72,
+        "rects":  {
+                      "click":  {
+                                    "y":  621,
+                                    "x":  440
+                                }
+                  },
+        "cursor":  [
+                       440,
+                       621
+                   ],
+        "note":  "",
+        "label":  "fake_tab_open",
+        "file":  "072_fake_tab_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  73,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       621
+                   ],
+        "note":  "find:fake name",
+        "label":  "fake_f1",
+        "file":  "073_fake_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Policy Violations Explained – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  74,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       621
+                   ],
+        "note":  "",
+        "label":  "fake_f1_clean",
+        "file":  "074_fake_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  75,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       621
+                   ],
+        "note":  "find:location",
+        "label":  "fake_f2",
+        "file":  "075_fake_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Policy Violations Explained – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  76,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       621
+                   ],
+        "note":  "",
+        "label":  "fake_f2_clean",
+        "file":  "076_fake_f2_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Policy Violations Explained – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  77,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       621
+                   ],
+        "note":  "",
+        "label":  "res_top",
+        "file":  "077_res_top.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Policy Violations Explained – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  78,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       621
+                   ],
+        "note":  "",
+        "label":  "res_pg1",
+        "file":  "078_res_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Policy Violations Explained – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  79,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       621
+                   ],
+        "note":  "",
+        "label":  "res_pg2",
+        "file":  "079_res_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Policy Violations Explained – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  80,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       621
+                   ],
+        "note":  "",
+        "label":  "res_pg3",
+        "file":  "080_res_pg3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Policy Violations Explained – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  81,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       621
+                   ],
+        "note":  "",
+        "label":  "res_pg4",
+        "file":  "081_res_pg4.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  82,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       621
+                   ],
+        "note":  "find:reverse",
+        "label":  "wdx_f1",
+        "file":  "082_wdx_f1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Withdrawing your earnings \u0026 managing payout methods – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  83,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       621
+                   ],
+        "note":  "",
+        "label":  "wdx_f1_clean",
+        "file":  "083_wdx_f1_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  84,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       621
+                   ],
+        "note":  "find:PayPal",
+        "label":  "wdx_f2",
+        "file":  "084_wdx_f2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Withdrawing your earnings \u0026 managing payout methods – Fiverr Help Center - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  85,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       621
+                   ],
+        "note":  "",
+        "label":  "wdx_f2_clean",
+        "file":  "085_wdx_f2_clean.png"
+    }
+]
