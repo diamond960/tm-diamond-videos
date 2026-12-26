@@ -22,6 +22,7 @@ function txWin() {
   `<div class="tpg tp5" id="tp_gray"><div class="kick">STEP 2</div><div class="big">THE <span class='y'>GRAY BUTTON</span></div><div class="gbx"><div class="gck" id="g_ck">✓</div><b>I agree to the Terms</b></div><div class="gdl" id="g_dl">⬇ DOWNLOAD</div><i class="gil">Simple drawing, not the real page</i></div>` +
   pg("wiz", "STEP 3", "INSTALL <span class='y'>IT</span>", [ROW("wz1", "\ud83d\udcdc", "Next, then accept", "Tick the license box"), ROW("wz2", "\ud83d\udee0\ufe0f", "Next, then Install", "Normal settings are fine"), ROW("wz3", "\ud83c\udfc1", "Finish", "Restart if it asks")]) +
   pg("first", "STEP 4", "RUN <span class='y'>IT</span>", [ROW("fr1", "\u2795", "Create a New Virtual Machine", "On the Home tab"), ROW("fr2", "\ud83d\udcbf", "Choose the setup file (ISO)", "Windows or Ubuntu"), ROW("fr3", "\ud83d\udda5\ufe0f", "A second computer", "Inside your computer")]) +
+  `<div class="tpg tp5" id="tp_pip"><div class="kick">FREE</div><div class="big">A PC INSIDE <span class='y'>YOUR PC</span></div><div class="mon"><div class="mtx">YOUR PC</div><div class="vmw" id="vmw"><div class="vmt"><i></i><i></i><i></i>VIRTUAL MACHINE</div><div class="vmd">SECOND PC</div></div></div><div class="mst"></div></div>` +
   `<div id="cnt"><i>HOLD THE POWER BUTTON</i><b id="cnt_n">40</b><i>SECONDS</i></div></div>`;
 }
 const STEPH = ["$0", "FREE <span class='y'>ACCOUNT</span>", "GRAY <span class='y'>BUTTON</span>", "INSTALL <span class='y'>IT</span>", "ONE <span class='y'>CHECK</span>"];
@@ -41,7 +42,7 @@ function buildUI() {
  const sh = document.createElement("div"); sh.id = "shr"; sh.innerHTML = SHARE_HTML(); $("vp").appendChild(sh);
 }
 const VIS = (id, on) => { $(id).style.visibility = on ? "inherit" : "hidden"; };
-const TXP = ["acc", "dl", "gray", "wiz", "first"];
+const TXP = ["acc", "dl", "gray", "wiz", "first", "pip"];
 const REV = { ac: ["ac", 3], dw: ["dw", 3], wz: ["wz", 3], fr: ["fr", 3] };
 const SET0 = { tx: "acc", ac: "0", dw: "0", wz: "0", fr: "0", gb: "0", gpx: "rel", cnt: "0" };
 const SETF = {
@@ -66,6 +67,7 @@ function CUSTOM(t) {
    const kq = e && KEYS[e.v] ? clamp(age / 0.35) : 1; $("gp_keys").style.transform = `scale(${lerp(0.6, 1, eback(kq))})`;
    const fq = e && !KEYS[e.v] ? clamp(age / 0.3) : 1; $("gp_fact").style.transform = `translateY(${(1 - eio(fq)) * 24}px)`;
    const src = `gp/${e ? e.v : "rel"}.jpg`; if (src !== lastImg) { $("gp_img").src = src; lastImg = src; } }
+ { const e = evAt("tx", t), q = e && e.v === "pip" ? eback(clamp((t - e.t - 0.25) / 0.5)) : 0; $("vmw").style.transform = `scale(${q})`; }
  { const e = evAt("cnt", t), on = e && e.v === "1", a = on ? t - e.t : 0, nx = on ? (EV.set.cnt || []).find(x => x.t > e.t) : null, d = nx ? nx.t - e.t : 2.5; $("cnt").style.opacity = on ? clamp(a / 0.15) : 0; if (on) $("cnt_n").textContent = Math.max(0, Math.round(40 * (1 - clamp(a / (d - 0.25))))); }
  { const el = $("shr"), ci = S.findIndex(s2 => s2.seg === "cta" && SAY[S.indexOf(s2)].includes("send"));
    if (ci >= 0) { const a = S[ci].start - 0.05, b = Math.min(cSave - 0.45, S[ci].end + 0.08), tS = wordT(ci, "send", 0), tG = wordT(ci, SHARE.bw, 0);

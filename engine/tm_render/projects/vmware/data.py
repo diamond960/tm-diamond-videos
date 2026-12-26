@@ -35,7 +35,7 @@ seg("f3", [
 ], n=3, b1="STEP 3", name="Install")
 seg("f4", [
  ("x", "One check before you run it. Task Manager, Performance, CPU. Virtualization must say Enabled. If not, turn it on in your BIOS.", [*GP("tm", W("task", -0.2), P), SHOT("tmv", W("virtualization", -0.1), P)], 0.15),
- ("x", "Now click Create a New Virtual Machine, choose a Windows or Ubuntu setup file, and you've got a second computer, inside your computer.", [*TX("first", B(-0.1)), R("fr", 1, W("create", -0.1)), R("fr", 2, W("setup", -0.3)), R("fr", 3, W("second", -0.1))], 0.25),
+ ("x", "Now click Create a New Virtual Machine, choose a Windows or Ubuntu setup file, and you've got a second computer, inside your computer.", [*TX("first", B(-0.1)), R("fr", 1, W("create", -0.1)), R("fr", 2, W("setup", -0.3)), S("tx", "pip", W("second", -0.35), snd="whoosh")], 0.25),
 ], n=4, b1="STEP 4", name="Run it")
 seg("cta", [
  ("o", "Send this to the friend who still downloads cracked software.", []),
