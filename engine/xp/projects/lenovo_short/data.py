@@ -18,6 +18,6 @@ seg("f3", [
  ("x", "But careful. On some models, there's another small hole, and it does something completely different.", 0.25),
 ], n=3)
 seg("cta", [
- ("o", "I show you that one, and how to fix the black screen, in the full video on my YouTube. Search T M Diamond.", 0.25),
+ ("o", "I show you that one, and how to fix the black screen, in the full video on my YouTube. Search {TM Diamond.|T M Diamond.}", 0.25),
  ("o", "And send this to someone with a Lenovo, before theirs dies too.", 0.3),
 ])
