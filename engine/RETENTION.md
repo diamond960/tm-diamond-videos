@@ -1,5 +1,7 @@
 # RETENTION FRAMEWORK (owner's master prompt, 2026-12-26). Applies to EVERY video, Short and long. Overrides older length and ending rules everywhere.
 
+**READ engine/VISUAL_SOUND_RULES.md FIRST (owner 2026-12-27): no static cards, every sentence gets a visual, only sounds from his library, never the "pew". It overrides older card and sound rules below.**
+
 ## His own numbers (Windsor, last 30 days, read 2026-12-26)
 - December Shorts with 100+ views: average watch time 22-54 s whatever the length. Best kept: "Laptop Stuck on Windows Logo? Fix It in 3 Steps" (about 35 s long, 89% watched, 1,155 views). 70-120 s Shorts mostly keep 40-65%.
 - Long videos: 14-39% watched; most viewers leave in the first 1-2 minutes.

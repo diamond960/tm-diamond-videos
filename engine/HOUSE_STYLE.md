@@ -1,5 +1,7 @@
 # TM Diamond house style (permanent owner rules, from 2026-11-06)
 
+**READ engine/VISUAL_SOUND_RULES.md FIRST (owner 2026-12-27): no static cards, every sentence gets a visual, only sounds from his library, never the "pew". It overrides older card and sound rules below.**
+
 ## NEWEST OWNER RULES (2026-12-24) - these override anything older, in any file or task prompt
 1. NEVER CUT A VIDEO INTO PIECES unless he asks for it for that video. "If the video is supposed to be 1 minute or 2 minutes, let it be... if it is supposed to be 55 seconds, let it be 55 seconds. Don't divide it, don't cut it into different parts. If I want you to cut it, I will tell you." No Instagram clips, no 15-18 s parts, no ig_clips. One video = one file.
 2. SHORT VIDEO LAYOUT, ALWAYS: the tutorial (real screen) on top, HIS PRESENTER BELOW IT = the TM Diamond character in the RED HOODIE (engine/tm_render, render/char.js; reference projects part, cpu and vdesk). He is on screen from the first second to the last. Never a blurred background, never a video without the presenter, never another presenter in his place. Long videos: the same red-hoodie character, bottom right (project money27).

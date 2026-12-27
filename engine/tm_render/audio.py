@@ -27,31 +27,6 @@ def note(freq, dur, kind="pad"):
         return x * env(n, 0.35, 0.6) * 0.16
     x = np.sin(2 * np.pi * freq * t) + 0.3 * np.sin(4 * np.pi * freq * t)
     return x * np.exp(-t * 3.2) * env(n, 0.005, 0.1) * 0.22
-def whoosh(dur=0.5):
-    n = int(dur * SR); x = rng.randn(n); t = np.arange(n) / SR; x = lpf(x, 2500) * np.sin(np.pi * t / dur) ** 2; return x * 0.5
-def impact():
-    n = int(0.8 * SR); t = np.arange(n) / SR; b = np.sin(2 * np.pi * np.cumsum(40 + 80 * np.exp(-t * 12)) / SR) * np.exp(-t * 4); x = lpf(rng.randn(n), 1200) * np.exp(-t * 10); return (b * 0.9 + x * 0.5) * 0.8
-def pop():
-    n = int(0.09 * SR); t = np.arange(n) / SR; f = 500 + 900 * np.exp(-t * 60); return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 45) * 0.45
-def key():
-    n = int(0.04 * SR); t = np.arange(n) / SR; x = rng.randn(n); return (x - lpf(x, 2500)) * np.exp(-t * 180) * 0.5 + np.sin(2 * np.pi * 2200 * t) * np.exp(-t * 300) * 0.15
-def blip():
-    n = int(0.16 * SR); t = np.arange(n) / SR; f = 900 - 500 * t / 0.16; return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 18) * 0.35
-def ding():
-    n = int(0.6 * SR); t = np.arange(n) / SR; return (np.sin(2 * np.pi * 1318 * t) + 0.6 * np.sin(2 * np.pi * 1760 * t)) * np.exp(-t * 7) * 0.22
-def mclick():
-    n = int(0.05 * SR); t = np.arange(n) / SR; x = rng.randn(n)
-    return (lpf(x, 8000) - lpf(x, 2000)) * np.exp(-t * 260) * 0.8 + np.sin(2 * np.pi * 1800 * t) * np.exp(-t * 350) * 0.25
-def thock():
-    n = int(0.12 * SR); t = np.arange(n) / SR; x = rng.randn(n)
-    return (lpf(x, 3000) - lpf(x, 500)) * np.exp(-t * 90) * 0.8 + np.sin(2 * np.pi * (90 + 40 * np.exp(-t * 40)) * t) * np.exp(-t * 35) * 0.6
-def buzz():
-    n = int(0.32 * SR); t = np.arange(n) / SR
-    x = np.sign(np.sin(2 * np.pi * 98 * t)) * 0.5 + np.sign(np.sin(2 * np.pi * 147 * t)) * 0.3
-    return lpf(x, 1200) * env(n, 0.005, 0.12) * 0.5
-def chime():
-    n = int(1.2 * SR); t = np.arange(n) / SR
-    return sum(np.sin(2 * np.pi * f * t) * np.exp(-t * dd) * a for f, dd, a in [(1046.5, 4, 0.25), (1318.5, 4.5, 0.2), (1568, 5, 0.18), (2093, 6, 0.1)])
 # music: soft lofi groove
 mu = np.zeros(N); bpm = 92; beat = 60 / bpm
 CH = [[220.0, 261.63, 329.63, 392.0], [174.61, 220.0, 261.63, 329.63], [130.81, 196.0, 261.63, 329.63], [196.0, 246.94, 293.66, 392.0]]
@@ -76,13 +51,33 @@ mu = mu / max(1e-6, np.max(np.abs(mu))) * 0.9
 sf.write("music.wav", mu[:int(END * SR)], SR)
 fx = np.zeros(N)
 EV = json.load(open("sfx_events.json"))
-GEN = {"blip": blip, "click": mclick, "type": key, "thock": thock, "pop": pop, "whoosh": whoosh, "swoosh": lambda: whoosh(0.35), "impact": impact, "ding": ding, "chime": chime, "buzz": buzz}
-CACHE = {}
-for ev in EV:
-    k = ev["k"]
-    if k not in GEN: continue
-    sig = GEN[k]() if k == "type" else CACHE.setdefault(k, GEN[k]())
-    add(fx, ev["t"], sig, ev["g"])
+# OWNER 2026-12-27: no synthetic "pew/pop/blip" sounds, ever. Every effect is a real recording from HIS sound library (engine/xp/sfx).
+# Fewer sounds: the most useful one wins, nothing else within 0.8 s of it, and the same file is never used twice in a row for a kind.
+import os
+from scipy.signal import resample_poly
+LIB = next(x for x in [os.environ.get("SFXLIB", ""), "xp_sfx", os.path.join(os.path.dirname(os.path.abspath(__file__)), "../xp/sfx"), "/home/user/repo_of/engine/xp/sfx"] if x and os.path.isdir(x))
+#        files that fit the action                                              level dB, priority
+GEN = {"click": (["click", "trap-click"], -27, 6), "type": (["key press keypress-001", "key press keypress-002", "key press keypress-003"], -31, 6),
+       "pop": (["hover-tick", "paper-rustle", "land", "menu-open"], -33, 2), "blip": (["hover-tick", "toggle-on", "light-switch"], -33, 2),
+       "thock": (["land", "thud"], -29, 4), "whoosh": (["whoosh-soft", "whoosh-swing", "whoosh-reverse"], -31, 3), "swoosh": (["swoosh-left-right", "whoosh-soft"], -31, 3),
+       "impact": (["impact-boom", "whoosh-deep"], -24, 8), "ding": (["confirm", "notification-ding"], -28, 5), "chime": (["success-chime"], -27, 7), "buzz": (["thud"], -26, 6)}
+def load(f):
+    x, r = sf.read(os.path.join(LIB, f + ".wav"), always_2d=True); x = x.mean(1)
+    if r != SR: x = resample_poly(x, SR, r)
+    x = x[:int(1.6 * SR)].copy(); k = min(len(x), int(.12 * SR)); x[-k:] *= np.linspace(1, 0, k)
+    q = np.abs(x) > .02 * np.abs(x).max(); x = x[np.argmax(q):]; loud = x[np.abs(x) > .1 * np.abs(x).max()]
+    return x / np.sqrt(np.mean(loud ** 2))
+CACHE = {}; keep = []; nth = {}; used = {}
+for ev in sorted([e for e in EV if e["k"] in GEN and e["g"] > 0], key=lambda e: (-GEN[e["k"]][2], e["t"])):
+    gap = 0 if ev["k"] == "type" else .8
+    if ev["k"] == "type" or all(abs(ev["t"] - k["t"]) >= gap for k in keep if k["k"] != "type"): keep.append(ev)
+for ev in sorted(keep, key=lambda e: e["t"]):
+    fs, db, _ = GEN[ev["k"]]; i = nth[ev["k"]] = nth.get(ev["k"], -1) + 1; f = fs[i % len(fs)]
+    if f not in CACHE: CACHE[f] = load(f)
+    sig = CACHE[f] * 10 ** (db / 20); pk = np.abs(sig).max(); sig = sig * min(1, .35 / pk)
+    lead = int(np.argmax(np.abs(sig))) / SR if "oosh" in f else 0      # a whoosh peaks ON the movement
+    add(fx, max(0, ev["t"] - lead), sig, 1.0); used[f] = used.get(f, 0) + 1
+print("library sounds", sum(used.values()), "of", len(EV), used)
 fx /= max(1.0, np.max(np.abs(fx)) / 0.95)
 sf.write("sfx.wav", fx[:int(END * SR)], SR)
 print("audio ok", round(END, 2), len(EV))

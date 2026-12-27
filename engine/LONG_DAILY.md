@@ -1,5 +1,7 @@
 # Daily long video (owner 2026-12-24: "Schedule it Monday to Sunday. Long video, 12 minutes... something they will watch from beginning to the end... that will teach them something")
 
+**READ engine/VISUAL_SOUND_RULES.md FIRST (owner 2026-12-27): no static cards, every sentence gets a visual, only sounds from his library, never the "pew". It overrides older card and sound rules below.**
+
 **READ engine/RETENTION.md FIRST (owner 2026-12-26). It overrides the lengths and endings below: no minimum length, no recap, no "Save this" outro, stop after the payoff.**
 
 **Owner 2026-12-24 (newest): long videos are about MAKING MONEY ONLINE first. Do not cut them into clips. long/10 (help desk) is on hold - never upload it unless he says so.**
@@ -15,7 +17,7 @@ One long video a day, live 11:00 AM New York (16:00:00Z), about 12 minutes (11:0
 
 ## Making it
 - 1,800-2,000 spoken words at SPEED=1.0 = about 11.5-12.5 min. Check render/timeline_fixed.json "duration" (660-780 s) before rendering.
-- Copy projects/desk (data.py, ui.js, ui.css, crops.py, mk_act.py). Preload every screen as its own <img> (see GPN in ui.js) so screens never lag the words. Command words in data.py must exist in the spoken sentence (check before TTS).
+- NEW 2026-12-27: build long videos with engine/xp (xp/README.md, reference remote_v2), not with desk cards. Old way: copy projects/desk (data.py, ui.js, ui.css, crops.py, mk_act.py). Preload every screen as its own <img> (see GPN in ui.js) so screens never lag the words. Command words in data.py must exist in the spoken sentence (check before TTS).
 - Capture: capture/long10_02.ps1 is the pattern for Command Prompt (Consolas 28, dark mode, cls between commands; never name a function Cls - it is a PowerShell alias).
 - Sandbox: fetch files from raw.githubusercontent by commit SHA (git pull hung there on 2026-12-24). bash prep.sh takes about 10 min on a standard sandbox: run it in the background. Render with size xl: bash long.sh part K 5, two parts per background command.
 - Final file must be under 100 MB (Windsor upload limit).

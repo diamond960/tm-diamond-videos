@@ -1,5 +1,7 @@
 # Daily Short (owner rules as of 2026-12-24)
 
+**READ engine/VISUAL_SOUND_RULES.md FIRST (owner 2026-12-27): no static cards, every sentence gets a visual, only sounds from his library, never the "pew". It overrides older card and sound rules below.**
+
 **READ engine/RETENTION.md FIRST (owner 2026-12-26). It overrides the lengths and endings below: no minimum length, no recap, no "Save this" outro, stop after the payoff.**
 1. ONE video, ONE file. Its natural length: as long as the explanation needs (55 s, 1 min or 2 min are all fine). NEVER cut it into parts or Instagram clips unless he asks for it for that video.
 2. LAYOUT, always: step chips and the tutorial (real Windows screen, zoomed out) on top, the presenter below it = the TM Diamond character in the RED HOODIE, talking and pointing, from the first second to the last. Built with engine/tm_render (README.md there; reference projects/part, projects/cpu, projects/vdesk) in the Higgsfield sandbox. Never a blurred background, never without him, never another presenter in his place.
