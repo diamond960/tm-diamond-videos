@@ -6,19 +6,16 @@ ControlType.Text | Action | 296,236,174,17
 ControlType.Text | Finish | 296,278,174,17
 ControlType.Text | Finish | 296,257,174,17
 ControlType.Pane | Finish | 474,197,510,336
-ControlType.Text | When do you want the task to start? | 477,197,455,21
-ControlType.RadioButton | When a specific event is logged | 477,371,191,19
-ControlType.RadioButton | Daily | 477,221,51,19
-ControlType.RadioButton | When I log on | 477,346,99,19
-ControlType.RadioButton | Weekly | 477,246,63,19
-ControlType.RadioButton | When the computer starts | 477,321,162,19
-ControlType.RadioButton | Monthly | 477,271,70,19
-ControlType.RadioButton | One time | 477,296,74,19
+ControlType.Text | Use this wizard to quickly schedule a common task.  For more advanced options or settings such as multiple task actions or triggers, use the Create Task command in the Actions pane. | 477,197,504,30
+ControlType.Document | Use this wizard to quickly schedule a common task.  For more advanced options or settings such as multiple task actions or triggers, use the Create Task command in the Actions pane. | 553,259,428,161
+ControlType.Text | Description: | 477,264,70,15
+ControlType.Text | Name: | 477,235,42,15
+ControlType.Edit | Name: | 553,230,428,23
 ControlType.Button | < Back | 740,545,84,27
 ControlType.Button | Next > | 830,545,74,27
 ControlType.Button | Cancel | 910,545,74,27
 ControlType.Pane | Finish | 293,119,50,75
 ControlType.Pane | Finish | 343,119,644,75
-ControlType.Text | Task Trigger | 346,119,555,52
+ControlType.Text | Create a Basic Task | 346,119,555,52
 ControlType.TitleBar | Create Basic Task Wizard | 293,96,694,23
 ControlType.Button | Close | 954,89,34,30

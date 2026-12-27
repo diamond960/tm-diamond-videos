@@ -1,10 +1,10 @@
 ﻿ControlType.Window | Task Scheduler (Local) | -8,44,1296,636
 ControlType.Pane | Console Embedded Window | 0,75,1280,574
-ControlType.Pane | Task Scheduler Summary (Last refreshed: 12/27/2026 12:18:26 PM) | 186,605,853,42
-ControlType.Text | Last refreshed at 12/27/2026 12:18:26 PM | 195,619,220,15
+ControlType.Pane | Task Scheduler Summary (Last refreshed: 12/27/2026 12:26:29 PM) | 186,605,853,42
+ControlType.Text | Last refreshed at 12/27/2026 12:26:29 PM | 195,619,220,15
 ControlType.Button | Refresh | 935,614,95,24
-ControlType.Text | Task Scheduler Summary (Last refreshed: 12/27/2026 12:18:26 PM) | 186,77,353,15
-ControlType.Pane | Last refreshed at 12/27/2026 12:18:26 PM | 186,105,853,500
+ControlType.Text | Task Scheduler Summary (Last refreshed: 12/27/2026 12:26:29 PM) | 186,77,353,15
+ControlType.Pane | Last refreshed at 12/27/2026 12:26:29 PM | 186,105,853,500
 ControlType.Text | You can use Task Scheduler to create and manage common tasks that your computer will carry out automatically at the times you specify. To begin, click a command in the Action menu.
     
 Tasks are stored in folders in the Task Scheduler Library. To view or perform an operation on an individual task, select the task in the Task Scheduler Library and click on a command in the Action menu.
@@ -44,12 +44,12 @@ ControlType.Text | Multiple triggers defined | 564,700,150,19
 ControlType.Text | \GoogleSystem\GoogleUpdater | 714,700,150,19
 ControlType.DataItem | PcaPatchDbTask | 214,719,650,19
 ControlType.Text | PcaPatchDbTask | 214,719,200,19
-ControlType.Text | 12/27/2026 3:25:06 PM | 414,719,150,19
+ControlType.Text | 12/27/2026 3:40:07 PM | 414,719,150,19
 ControlType.Text | At 3:00 AM on 9/1/2008 - After triggered, repeat every 12:00:00 indefinitely. | 564,719,150,19
 ControlType.Text | \Microsoft\Windows\Application Experience | 714,719,150,19
 ControlType.DataItem | RefreshCache | 214,738,650,19
 ControlType.Text | RefreshCache | 214,738,200,19
-ControlType.Text | 12/27/2026 3:48:15 PM | 414,738,150,19
+ControlType.Text | 12/27/2026 4:43:35 PM | 414,738,150,19
 ControlType.Text | Multiple triggers defined | 564,738,150,19
 ControlType.Text | \Microsoft\Windows\Flighting\OneSettings | 714,738,150,19
 ControlType.DataItem | Firefox Default Browser Agent 308046B0AF4A39CB | 214,757,650,19
@@ -57,44 +57,44 @@ ControlType.Text | Firefox Default Browser Agent 308046B0AF4A39CB | 214,757,200,
 ControlType.Text | 12/28/2026 12:09:45 AM | 414,757,150,19
 ControlType.Text | At 12:09 AM every day | 564,757,150,19
 ControlType.Text | \Mozilla | 714,757,150,19
-ControlType.DataItem | Monitoring | 214,776,650,19
-ControlType.Text | Monitoring | 214,776,200,19
-ControlType.Text | 12/28/2026 3:26:17 AM | 414,776,150,19
+ControlType.DataItem | Device | 214,776,650,19
+ControlType.Text | Device | 214,776,200,19
+ControlType.Text | 12/28/2026 4:06:41 AM | 414,776,150,19
 ControlType.Text | Multiple triggers defined | 564,776,150,19
-ControlType.Text | \Microsoft\Windows\Hotpatch | 714,776,150,19
-ControlType.DataItem | Device | 214,795,650,19
-ControlType.Text | Device | 214,795,200,19
-ControlType.Text | 12/28/2026 3:03:37 AM | 414,795,150,19
+ControlType.Text | \Microsoft\Windows\Device Information | 714,776,150,19
+ControlType.DataItem | ScanForUpdates | 214,795,650,19
+ControlType.Text | ScanForUpdates | 214,795,200,19
+ControlType.Text | 12/28/2026 1:37:29 AM | 414,795,150,19
 ControlType.Text | Multiple triggers defined | 564,795,150,19
-ControlType.Text | \Microsoft\Windows\Device Information | 714,795,150,19
-ControlType.DataItem | Schedule Scan | 214,814,650,19
-ControlType.Text | Schedule Scan | 214,814,200,19
-ControlType.Text | 12/28/2026 7:38:58 AM | 414,814,150,19
-ControlType.Text | At 12:00 PM on 1/1/2019 - After triggered, repeat every 22:00:00 indefinitely. | 564,814,150,19
-ControlType.Text | \Microsoft\Windows\UpdateOrchestrator | 714,814,150,19
-ControlType.DataItem | ScanForUpdates | 214,833,650,19
-ControlType.Text | ScanForUpdates | 214,833,200,19
-ControlType.Text | 12/28/2026 6:24:13 PM | 414,833,150,19
-ControlType.Text | Multiple triggers defined | 564,833,150,19
-ControlType.Text | \Microsoft\Windows\InstallService | 714,833,150,19
+ControlType.Text | \Microsoft\Windows\InstallService | 714,795,150,19
+ControlType.DataItem | Monitoring | 214,814,650,19
+ControlType.Text | Monitoring | 214,814,200,19
+ControlType.Text | 12/28/2026 3:04:10 AM | 414,814,150,19
+ControlType.Text | Multiple triggers defined | 564,814,150,19
+ControlType.Text | \Microsoft\Windows\Hotpatch | 714,814,150,19
+ControlType.DataItem | Schedule Scan | 214,833,650,19
+ControlType.Text | Schedule Scan | 214,833,200,19
+ControlType.Text | 12/28/2026 7:32:53 AM | 414,833,150,19
+ControlType.Text | At 12:00 PM on 1/1/2019 - After triggered, repeat every 22:00:00 indefinitely. | 564,833,150,19
+ControlType.Text | \Microsoft\Windows\UpdateOrchestrator | 714,833,150,19
 ControlType.DataItem | Registration | 214,852,650,19
 ControlType.Text | Registration | 214,852,200,19
-ControlType.Text | 12/28/2026 12:15:30 PM | 414,852,150,19
+ControlType.Text | 12/28/2026 12:24:15 PM | 414,852,150,19
 ControlType.Text | Multiple triggers defined | 564,852,150,19
 ControlType.Text | \Microsoft\Windows\PushToInstall | 714,852,150,19
 ControlType.DataItem | USO_UxBroker | 214,871,650,19
 ControlType.Text | USO_UxBroker | 214,871,200,19
-ControlType.Text | 12/28/2026 8:17:53 PM | 414,871,150,19
+ControlType.Text | 12/28/2026 5:50:45 PM | 414,871,150,19
 ControlType.Text | Multiple triggers defined | 564,871,150,19
 ControlType.Text | \Microsoft\Windows\UpdateOrchestrator | 714,871,150,19
 ControlType.DataItem | IntegrityCheck | 214,890,650,19
 ControlType.Text | IntegrityCheck | 214,890,200,19
-ControlType.Text | 12/30/2026 8:08:19 PM | 414,890,150,19
+ControlType.Text | 12/30/2026 11:25:55 AM | 414,890,150,19
 ControlType.Text | At 12:00 PM on 1/1/2015 - After triggered, repeat every 6.00:00:00 indefinitely. | 564,890,150,19
 ControlType.Text | \Microsoft\Windows\DeviceDirectoryClient | 714,890,150,19
 ControlType.DataItem | Backup | 214,909,650,19
 ControlType.Text | Backup | 214,909,200,19
-ControlType.Text | 1/1/2027 1:30:42 PM | 414,909,150,19
+ControlType.Text | 1/2/2027 6:56:15 AM | 414,909,150,19
 ControlType.Text | Multiple triggers defined | 564,909,150,19
 ControlType.Text | \Microsoft\Windows\CloudRestore | 714,909,150,19
 ControlType.DataItem | PrinterCleanupTask | 214,928,650,19
@@ -441,7 +441,7 @@ ControlType.Text | \Microsoft\Windows\Work Folders | 714,2524,150,19
 ControlType.Text | Summary: 97 total | 212,616,580,22
 ControlType.Button | Active Tasks | 992,545,19,22
 ControlType.Text | Active Tasks | 197,547,74,20
-ControlType.ScrollBar | Last refreshed at 12/27/2026 12:18:26 PM | 1022,105,17,500
+ControlType.ScrollBar | Last refreshed at 12/27/2026 12:26:29 PM | 1022,105,17,500
 ControlType.Button | Back by small amount | 1022,105,17,17
 ControlType.Thumb | Thumb | 1022,122,17,322
 ControlType.Button | Forward by large amount | 1022,444,17,144

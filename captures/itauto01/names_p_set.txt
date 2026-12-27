@@ -1,44 +1,6 @@
-﻿ControlType.TabItem | General | 336,134,52,20
-ControlType.TabItem | Triggers | 388,134,54,20
-ControlType.TabItem | Actions | 442,134,52,20
-ControlType.TabItem | Conditions | 494,134,70,20
-ControlType.TabItem | Settings | 564,134,54,20
-ControlType.Text | Specify additional settings that affect the behavior of the task. | 347,162,332,15
-ControlType.CheckBox | A&llow task to be run on demand | 347,202,15,35
-ControlType.Pane | Specify additional settings that affect the behavior of the task. | 775,413,88,33
-ControlType.ComboBox | 30 days | 775,413,88,23
-ControlType.Edit | 30 days | 778,416,65,17
-ControlType.Button | Open | 847,414,15,21
-ControlType.CheckBox | Run task as soon as possible after a &scheduled start is missed | 347,237,15,32
-ControlType.Text | If the task is already running, then the following rule applies: | 347,450,560,25
-ControlType.Pane | If the task is already running, then the following rule applies: | 698,343,71,33
-ControlType.ComboBox | 3 days | 698,343,71,23
-ControlType.Edit | 3 days | 701,346,48,17
-ControlType.Button | Open | 753,344,15,21
-ControlType.Text | times | 733,312,36,27
-ControlType.CheckBox | If the running task does not end when requested, &force it to stop | 347,377,15,35
-ControlType.CheckBox | If the task is not scheduled to run again, &delete it after: | 347,412,15,35
-ControlType.Pane | times | 698,273,71,33
-ControlType.ComboBox | 1 minute | 698,273,71,23
-ControlType.Edit | 1 minute | 701,276,48,17
-ControlType.Button | Open | 753,274,15,21
-ControlType.Text | Attempt to restart up to: | 368,312,324,27
-ControlType.CheckBox | If the &task fails, restart every: | 347,272,15,35
-ControlType.Edit | Attempt to restart up to: | 698,309,29,23
-ControlType.CheckBox | Stop the tas&k if it runs longer than: | 347,342,15,35
-ControlType.ComboBox | times | 347,485,230,23
-ControlType.Text | times | 347,485,230,23
-ControlType.Button | Open | 561,486,15,21
-ControlType.Text | If the task is not scheduled to run again, delete it after: | 368,412,401,35
-ControlType.Text | Allow task to be run on demand | 368,202,324,35
-ControlType.Text | Run task as soon as possible after a scheduled start is missed | 368,237,495,32
-ControlType.Text | If the task fails, restart every: | 368,272,324,35
-ControlType.Text | Stop the task if it runs longer than: | 368,342,324,35
-ControlType.Text | If the running task does not end when requested, force it to stop | 368,377,495,35
-ControlType.TabItem | History (disabled) | 618,134,105,20
-ControlType.Button | Cancel | 859,538,87,25
-ControlType.Button | OK | 760,538,87,25
-ControlType.TitleBar | Daily maintenance Properties (Local Computer) | 325,100,630,23
-ControlType.MenuBar | System Menu Bar | 325,100,22,22
-ControlType.MenuItem | System | 325,100,22,22
-ControlType.Button | Close | 922,93,34,30
+﻿ControlType.Button | OK | 678,409,75,23
+ControlType.Text | The following characters are not valid:
+    
+\ / : * ? " < > | | 540,338,198,41
+ControlType.TitleBar | Task Scheduler | 529,292,239,23
+ControlType.Button | Close | 735,285,34,30

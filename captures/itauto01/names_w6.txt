@@ -1,26 +1,6 @@
-﻿ControlType.Text | Create a Basic Task | 296,194,174,17
-ControlType.Text | Finish | 296,320,174,17
-ControlType.Text | Trigger | 296,215,174,17
-ControlType.Text | Finish | 296,299,174,17
-ControlType.Text |     Daily | 296,236,174,17
-ControlType.Text |     Start a Program | 296,278,174,17
-ControlType.Text | Action | 296,257,174,17
-ControlType.Pane | Action | 474,197,510,336
-ControlType.Edit | Start a program; C:\IT\maintenance.bat  | 562,448,410,23
-ControlType.Edit | Daily; At 12:18 PM every day | 562,419,410,23
-ControlType.Text | Name: | 486,214,70,18
-ControlType.Text | Description: | 486,243,70,15
-ControlType.Text | Trigger: | 486,424,47,15
-ControlType.Text | Action: | 486,453,45,15
-ControlType.Edit | When you click Finish, the new task will be created and added to your Windows schedule.  | 562,209,410,23
-ControlType.Document | Action: | 562,238,410,175
-ControlType.Text | When you click Finish, the new task will be created and added to your Windows schedule.  | 486,506,486,15
-ControlType.CheckBox | Open the Properties dialog for this task when I click Finish | 486,484,330,19
-ControlType.Button | < Back | 740,545,84,27
-ControlType.Button | Finish | 830,545,74,27
-ControlType.Button | Cancel | 910,545,74,27
-ControlType.Pane | Action | 293,119,50,75
-ControlType.Pane | Action | 343,119,644,75
-ControlType.Text | Summary | 346,119,555,52
-ControlType.TitleBar | Create Basic Task Wizard | 293,96,694,23
-ControlType.Button | Close | 954,89,34,30
+﻿ControlType.Button | OK | 678,409,75,23
+ControlType.Text | The following characters are not valid:
+    
+\ / : * ? " < > | | 540,338,198,41
+ControlType.TitleBar | Task Scheduler | 529,292,239,23
+ControlType.Button | Close | 735,285,34,30

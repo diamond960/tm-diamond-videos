@@ -12,8 +12,8 @@
 
                   },
         "cursor":  [
-                       640,
-                       360
+                       104,
+                       104
                    ],
         "note":  "",
         "label":  "saveas_it",
@@ -32,8 +32,8 @@
 
                   },
         "cursor":  [
-                       640,
-                       360
+                       104,
+                       104
                    ],
         "note":  "",
         "label":  "saveas_name",

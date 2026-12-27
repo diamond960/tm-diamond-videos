@@ -8,21 +8,20 @@ ControlType.Pane | Control Host | 78,198,154,198
 ControlType.Tree | Namespace Tree Control | 78,198,154,198
 ControlType.ScrollBar | Vertical Scroll Bar | 215,198,17,198
 ControlType.Button | Back by small amount | 215,198,17,17
-ControlType.Button | Back by large amount | 215,215,17,88
-ControlType.Thumb | Thumb | 215,303,17,63
-ControlType.Button | Forward by large amount | 215,366,17,13
+ControlType.Thumb | Thumb | 215,215,17,63
+ControlType.Button | Forward by large amount | 215,278,17,101
 ControlType.Button | Forward by small amount | 215,379,17,17
-ControlType.TreeItem | Home | 129,-26,37,32
-ControlType.TreeItem | Gallery | 129,6,40,32
-ControlType.TreeItem | Desktop | 129,70,47,32
-ControlType.TreeItem | Downloads | 129,102,63,32
-ControlType.TreeItem | Documents | 129,134,65,32
-ControlType.TreeItem | Pictures | 129,166,46,32
-ControlType.TreeItem | Music | 129,198,36,32
-ControlType.TreeItem | Videos | 129,230,39,32
-ControlType.TreeItem | This PC | 129,294,44,32
-ControlType.TreeItem | Temp (D:) | 129,326,56,32
-ControlType.TreeItem | Network | 129,358,49,32
+ControlType.TreeItem | Home | 129,204,37,32
+ControlType.TreeItem | Gallery | 129,236,40,32
+ControlType.TreeItem | Desktop | 129,300,47,32
+ControlType.TreeItem | Downloads | 129,332,63,32
+ControlType.TreeItem | Documents | 129,364,65,32
+ControlType.TreeItem | Pictures | 129,396,46,32
+ControlType.TreeItem | Music | 129,428,36,32
+ControlType.TreeItem | Videos | 129,460,39,32
+ControlType.TreeItem | This PC | 129,524,44,32
+ControlType.TreeItem | Temp (D:) | 129,556,56,32
+ControlType.TreeItem | Network | 129,588,49,32
 ControlType.Pane | Shell Folder View | 236,198,464,198
 ControlType.List | Items View | 236,198,464,198
 ControlType.ScrollBar | Horizontal | 236,379,464,17
@@ -65,7 +64,7 @@ ControlType.Button | Drop Down Button | 467,512,15,21
 ControlType.Button | Save | 495,510,88,26
 ControlType.Button | Cancel | 595,510,88,26
 ControlType.ToolBar | Navigation buttons | 80,123,96,32
-ControlType.Button | Back to tm-diamond-videos (Alt + Left Arrow) | 80,123,35,32
+ControlType.Button | Back (Alt + Left Arrow) | 80,123,35,32
 ControlType.Button | Forward (Alt + Right Arrow) | 115,123,35,32
 ControlType.Button | Recent locations | 150,123,20,32
 ControlType.ToolBar | Up band | 176,123,36,36

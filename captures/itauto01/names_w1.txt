@@ -1,4 +1,5 @@
-﻿ControlType.Text | Create a Basic Task | 296,194,174,17
+﻿ControlType.Window | Create Basic Task Wizard | 285,88,710,495
+ControlType.Text | Create a Basic Task | 296,194,174,17
 ControlType.Text | Create a Basic Task | 296,320,174,17
 ControlType.Text | Trigger | 296,215,174,17
 ControlType.Text | Trigger | 296,299,174,17
@@ -19,3 +20,487 @@ ControlType.Pane | Finish | 343,119,644,75
 ControlType.Text | Create a Basic Task | 346,119,555,52
 ControlType.TitleBar | Create Basic Task Wizard | 293,96,694,23
 ControlType.Button | Close | 954,89,34,30
+ControlType.Window | Task Scheduler (Local) | -8,44,1296,636
+ControlType.Pane | Console Embedded Window | 0,75,1280,574
+ControlType.Pane | Task Scheduler Summary (Last refreshed: 12/27/2026 12:26:29 PM) | 186,605,853,42
+ControlType.Text | Last refreshed at 12/27/2026 12:26:29 PM | 195,619,220,15
+ControlType.Button | Refresh | 935,614,95,24
+ControlType.Text | Task Scheduler Summary (Last refreshed: 12/27/2026 12:26:29 PM) | 186,77,353,15
+ControlType.Pane | Last refreshed at 12/27/2026 12:26:29 PM | 186,105,853,500
+ControlType.Text | You can use Task Scheduler to create and manage common tasks that your computer will carry out automatically at the times you specify. To begin, click a command in the Action menu.
+    
+Tasks are stored in folders in the Task Scheduler Library. To view or perform an operation on an individual task, select the task in the Task Scheduler Library and click on a command in the Action menu.
+   | 246,149,752,90
+ControlType.Button | Overview of Task Scheduler | 992,116,19,22
+ControlType.Text | Overview of Task Scheduler | 197,118,154,20
+ControlType.Text | Status of tasks that have started in the following time period: | 209,298,552,21
+ControlType.DataGrid | Reading data, please wait... | 209,386,800,132
+ControlType.Header | Header | 211,388,796,24
+ControlType.HeaderItem | Task Name | 211,388,192,24
+ControlType.HeaderItem | Run Result | 419,388,59,24
+ControlType.HeaderItem | Run Start | 494,388,84,24
+ControlType.HeaderItem | Run End | 594,388,84,24
+ControlType.HeaderItem | Triggered By | 694,388,84,24
+ControlType.ComboBox | Summary: 0 total - 0 running, 0 succeeded, 0 stopped, 0 failed | 865,296,144,23
+ControlType.Text | Summary: 0 total - 0 running, 0 succeeded, 0 stopped, 0 failed | 865,296,144,23
+ControlType.Button | Open | 993,297,15,21
+ControlType.Text | Summary: 0 total - 0 running, 0 succeeded, 0 stopped, 0 failed | 209,328,702,22
+ControlType.Button | Task Status | 992,260,19,22
+ControlType.Text | Task Status | 197,262,68,20
+ControlType.Text | Active tasks are tasks that are currently enabled and have not expired. | 212,586,580,22
+ControlType.DataGrid | Summary: 97 total | 212,674,797,129
+ControlType.Header | Header | 214,676,776,24
+ControlType.HeaderItem | Task Name | 214,676,192,24
+ControlType.HeaderItem | Next Run Time | 422,676,134,24
+ControlType.HeaderItem | Triggers | 572,676,134,24
+ControlType.HeaderItem | Location | 722,676,134,24
+ControlType.ScrollBar | Summary: 97 total | 990,676,17,125
+ControlType.Button | Back by small amount | 990,676,17,17
+ControlType.Thumb | Thumb | 990,693,17,8
+ControlType.Button | Forward by large amount | 990,701,17,83
+ControlType.Button | Forward by small amount | 990,784,17,17
+ControlType.DataItem | GoogleUpdaterTaskSystem159.0.8140.0{42715102-4209-4064-950A-013C35159F18} | 214,700,650,19
+ControlType.Text | GoogleUpdaterTaskSystem159.0.8140.0{42715102-4209-4064-950A-013C35159F18} | 214,700,200,19
+ControlType.Text | 12/27/2026 1:13:22 PM | 414,700,150,19
+ControlType.Text | Multiple triggers defined | 564,700,150,19
+ControlType.Text | \GoogleSystem\GoogleUpdater | 714,700,150,19
+ControlType.DataItem | PcaPatchDbTask | 214,719,650,19
+ControlType.Text | PcaPatchDbTask | 214,719,200,19
+ControlType.Text | 12/27/2026 3:40:07 PM | 414,719,150,19
+ControlType.Text | At 3:00 AM on 9/1/2008 - After triggered, repeat every 12:00:00 indefinitely. | 564,719,150,19
+ControlType.Text | \Microsoft\Windows\Application Experience | 714,719,150,19
+ControlType.DataItem | RefreshCache | 214,738,650,19
+ControlType.Text | RefreshCache | 214,738,200,19
+ControlType.Text | 12/27/2026 4:43:35 PM | 414,738,150,19
+ControlType.Text | Multiple triggers defined | 564,738,150,19
+ControlType.Text | \Microsoft\Windows\Flighting\OneSettings | 714,738,150,19
+ControlType.DataItem | Firefox Default Browser Agent 308046B0AF4A39CB | 214,757,650,19
+ControlType.Text | Firefox Default Browser Agent 308046B0AF4A39CB | 214,757,200,19
+ControlType.Text | 12/28/2026 12:09:45 AM | 414,757,150,19
+ControlType.Text | At 12:09 AM every day | 564,757,150,19
+ControlType.Text | \Mozilla | 714,757,150,19
+ControlType.DataItem | Device | 214,776,650,19
+ControlType.Text | Device | 214,776,200,19
+ControlType.Text | 12/28/2026 4:06:41 AM | 414,776,150,19
+ControlType.Text | Multiple triggers defined | 564,776,150,19
+ControlType.Text | \Microsoft\Windows\Device Information | 714,776,150,19
+ControlType.DataItem | ScanForUpdates | 214,795,650,19
+ControlType.Text | ScanForUpdates | 214,795,200,19
+ControlType.Text | 12/28/2026 1:37:29 AM | 414,795,150,19
+ControlType.Text | Multiple triggers defined | 564,795,150,19
+ControlType.Text | \Microsoft\Windows\InstallService | 714,795,150,19
+ControlType.DataItem | Monitoring | 214,814,650,19
+ControlType.Text | Monitoring | 214,814,200,19
+ControlType.Text | 12/28/2026 3:04:10 AM | 414,814,150,19
+ControlType.Text | Multiple triggers defined | 564,814,150,19
+ControlType.Text | \Microsoft\Windows\Hotpatch | 714,814,150,19
+ControlType.DataItem | Schedule Scan | 214,833,650,19
+ControlType.Text | Schedule Scan | 214,833,200,19
+ControlType.Text | 12/28/2026 7:32:53 AM | 414,833,150,19
+ControlType.Text | At 12:00 PM on 1/1/2019 - After triggered, repeat every 22:00:00 indefinitely. | 564,833,150,19
+ControlType.Text | \Microsoft\Windows\UpdateOrchestrator | 714,833,150,19
+ControlType.DataItem | Registration | 214,852,650,19
+ControlType.Text | Registration | 214,852,200,19
+ControlType.Text | 12/28/2026 12:24:15 PM | 414,852,150,19
+ControlType.Text | Multiple triggers defined | 564,852,150,19
+ControlType.Text | \Microsoft\Windows\PushToInstall | 714,852,150,19
+ControlType.DataItem | USO_UxBroker | 214,871,650,19
+ControlType.Text | USO_UxBroker | 214,871,200,19
+ControlType.Text | 12/28/2026 5:50:45 PM | 414,871,150,19
+ControlType.Text | Multiple triggers defined | 564,871,150,19
+ControlType.Text | \Microsoft\Windows\UpdateOrchestrator | 714,871,150,19
+ControlType.DataItem | IntegrityCheck | 214,890,650,19
+ControlType.Text | IntegrityCheck | 214,890,200,19
+ControlType.Text | 12/30/2026 11:25:55 AM | 414,890,150,19
+ControlType.Text | At 12:00 PM on 1/1/2015 - After triggered, repeat every 6.00:00:00 indefinitely. | 564,890,150,19
+ControlType.Text | \Microsoft\Windows\DeviceDirectoryClient | 714,890,150,19
+ControlType.DataItem | Backup | 214,909,650,19
+ControlType.Text | Backup | 214,909,200,19
+ControlType.Text | 1/2/2027 6:56:15 AM | 414,909,150,19
+ControlType.Text | Multiple triggers defined | 564,909,150,19
+ControlType.Text | \Microsoft\Windows\CloudRestore | 714,909,150,19
+ControlType.DataItem | PrinterCleanupTask | 214,928,650,19
+ControlType.Text | PrinterCleanupTask | 214,928,200,19
+ControlType.Text | 1/24/2027 12:00:00 PM | 414,928,150,19
+ControlType.Text | At 12:00 PM every 30 days | 564,928,150,19
+ControlType.Text | \Microsoft\Windows\Printing | 714,928,150,19
+ControlType.DataItem | AikCertEnrollTask | 214,947,650,19
+ControlType.Text | AikCertEnrollTask | 214,947,200,19
+ControlType.Text | Custom Trigger | 564,947,150,19
+ControlType.Text | \Microsoft\Windows\CertificateServicesClient | 714,947,150,19
+ControlType.DataItem | BfeOnServiceStartTypeChange | 214,966,650,19
+ControlType.Text | BfeOnServiceStartTypeChange | 214,966,200,19
+ControlType.Text | Custom event filter | 564,966,150,19
+ControlType.Text | \Microsoft\Windows\Windows Filtering Platform | 714,966,150,19
+ControlType.DataItem | BitLocker Encrypt All Drives | 214,985,650,19
+ControlType.Text | BitLocker Encrypt All Drives | 214,985,200,19
+ControlType.Text | Custom Trigger | 564,985,150,19
+ControlType.Text | \Microsoft\Windows\BitLocker | 714,985,150,19
+ControlType.DataItem | BitLocker MDM policy Refresh | 214,1004,650,19
+ControlType.Text | BitLocker MDM policy Refresh | 214,1004,200,19
+ControlType.Text | Custom Trigger | 564,1004,150,19
+ControlType.Text | \Microsoft\Windows\BitLocker | 714,1004,150,19
+ControlType.DataItem | CacheTask | 214,1023,650,19
+ControlType.Text | CacheTask | 214,1023,200,19
+ControlType.Text | At log on of any user | 564,1023,150,19
+ControlType.Text | \Microsoft\Windows\Wininet | 714,1023,150,19
+ControlType.DataItem | Calibration Loader | 214,1042,650,19
+ControlType.Text | Calibration Loader | 214,1042,200,19
+ControlType.Text | Multiple triggers defined | 564,1042,150,19
+ControlType.Text | \Microsoft\Windows\WindowsColorSystem | 714,1042,150,19
+ControlType.DataItem | Cellular | 214,1061,650,19
+ControlType.Text | Cellular | 214,1061,200,19
+ControlType.Text | Custom Trigger | 564,1061,150,19
+ControlType.Text | \Microsoft\Windows\Management\Provisioning | 714,1061,150,19
+ControlType.DataItem | Configuration | 214,1080,650,19
+ControlType.Text | Configuration | 214,1080,200,19
+ControlType.Text | At system startup | 564,1080,150,19
+ControlType.Text | \Microsoft\Windows\Software Inventory Logging | 714,1080,150,19
+ControlType.DataItem | CryptoPolicyTask | 214,1099,650,19
+ControlType.Text | CryptoPolicyTask | 214,1099,200,19
+ControlType.Text | Custom Trigger | 564,1099,150,19
+ControlType.Text | \Microsoft\Windows\CertificateServicesClient | 714,1099,150,19
+ControlType.DataItem | Device Install Group Policy | 214,1118,650,19
+ControlType.Text | Device Install Group Policy | 214,1118,200,19
+ControlType.Text | Custom Trigger | 564,1118,150,19
+ControlType.Text | \Microsoft\Windows\Plug and Play | 714,1118,150,19
+ControlType.DataItem | Device Install Reboot Required | 214,1137,650,19
+ControlType.Text | Device Install Reboot Required | 214,1137,200,19
+ControlType.Text | Multiple triggers defined | 564,1137,150,19
+ControlType.Text | \Microsoft\Windows\Plug and Play | 714,1137,150,19
+ControlType.DataItem | Device User | 214,1156,650,19
+ControlType.Text | Device User | 214,1156,200,19
+ControlType.Text | At log on of any user | 564,1156,150,19
+ControlType.Text | \Microsoft\Windows\Device Information | 714,1156,150,19
+ControlType.DataItem | DirectXDatabaseUpdater | 214,1175,650,19
+ControlType.Text | DirectXDatabaseUpdater | 214,1175,200,19
+ControlType.Text | Multiple triggers defined | 564,1175,150,19
+ControlType.Text | \Microsoft\Windows\DirectX | 714,1175,150,19
+ControlType.DataItem | DXGIAdapterCache | 214,1194,650,19
+ControlType.Text | DXGIAdapterCache | 214,1194,200,19
+ControlType.Text | Multiple triggers defined | 564,1194,150,19
+ControlType.Text | \Microsoft\Windows\DirectX | 714,1194,150,19
+ControlType.DataItem | EDP App Launch Task | 214,1213,650,19
+ControlType.Text | EDP App Launch Task | 214,1213,200,19
+ControlType.Text | Custom Trigger | 564,1213,150,19
+ControlType.Text | \Microsoft\Windows\EDP | 714,1213,150,19
+ControlType.DataItem | EDP Auth Task | 214,1232,650,19
+ControlType.Text | EDP Auth Task | 214,1232,200,19
+ControlType.Text | Custom Trigger | 564,1232,150,19
+ControlType.Text | \Microsoft\Windows\EDP | 714,1232,150,19
+ControlType.DataItem | EDP Inaccessible Credentials Task | 214,1251,650,19
+ControlType.Text | EDP Inaccessible Credentials Task | 214,1251,200,19
+ControlType.Text | Custom Trigger | 564,1251,150,19
+ControlType.Text | \Microsoft\Windows\EDP | 714,1251,150,19
+ControlType.DataItem | EDP Policy Manager | 214,1270,650,19
+ControlType.Text | EDP Policy Manager | 214,1270,200,19
+ControlType.Text | Multiple triggers defined | 564,1270,150,19
+ControlType.Text | \Microsoft\Windows\AppID | 714,1270,150,19
+ControlType.DataItem | ExploitGuard MDM policy Refresh | 214,1289,650,19
+ControlType.Text | ExploitGuard MDM policy Refresh | 214,1289,200,19
+ControlType.Text | Multiple triggers defined | 564,1289,150,19
+ControlType.Text | \Microsoft\Windows\ExploitGuard | 714,1289,150,19
+ControlType.DataItem | ForceSynchronizeTime | 214,1308,650,19
+ControlType.Text | ForceSynchronizeTime | 214,1308,200,19
+ControlType.Text | Multiple triggers defined | 564,1308,150,19
+ControlType.Text | \Microsoft\Windows\Time Synchronization | 714,1308,150,19
+ControlType.DataItem | GovernedFeatureUsageProcessing | 214,1327,650,19
+ControlType.Text | GovernedFeatureUsageProcessing | 214,1327,200,19
+ControlType.Text | Custom Trigger | 564,1327,150,19
+ControlType.Text | \Microsoft\Windows\Flighting\FeatureConfig | 714,1327,150,19
+ControlType.DataItem | HandleCommand | 214,1346,650,19
+ControlType.Text | HandleCommand | 214,1346,200,19
+ControlType.Text | Custom Trigger | 564,1346,150,19
+ControlType.Text | \Microsoft\Windows\DeviceDirectoryClient | 714,1346,150,19
+ControlType.DataItem | HandleWnsCommand | 214,1365,650,19
+ControlType.Text | HandleWnsCommand | 214,1365,200,19
+ControlType.Text | Custom Trigger | 564,1365,150,19
+ControlType.Text | \Microsoft\Windows\DeviceDirectoryClient | 714,1365,150,19
+ControlType.DataItem | InitialConfiguration | 214,1384,650,19
+ControlType.Text | InitialConfiguration | 214,1384,200,19
+ControlType.Text | Multiple triggers defined | 564,1384,150,19
+ControlType.Text | \Microsoft\Windows\WindowsAI\Settings | 714,1384,150,19
+ControlType.DataItem | Initialization | 214,1403,650,19
+ControlType.Text | Initialization | 214,1403,200,19
+ControlType.Text | Custom Trigger | 564,1403,150,19
+ControlType.Text | \Microsoft\Windows\ReFsDedupSvc | 714,1403,150,19
+ControlType.DataItem | InputSettingsRestoreDataAvailable | 214,1422,650,19
+ControlType.Text | InputSettingsRestoreDataAvailable | 214,1422,200,19
+ControlType.Text | Custom Trigger | 564,1422,150,19
+ControlType.Text | \Microsoft\Windows\input | 714,1422,150,19
+ControlType.DataItem | Installation | 214,1441,650,19
+ControlType.Text | Installation | 214,1441,200,19
+ControlType.Text | At log on of any user - After triggered, repeat every 1.00:00:00 indefinitely. | 564,1441,150,19
+ControlType.Text | \Microsoft\Windows\LanguageComponentsInstaller | 714,1441,150,19
+ControlType.DataItem | KeyPreGenTask | 214,1460,650,19
+ControlType.Text | KeyPreGenTask | 214,1460,200,19
+ControlType.Text | Multiple triggers defined | 564,1460,150,19
+ControlType.Text | \Microsoft\Windows\CertificateServicesClient | 714,1460,150,19
+ControlType.DataItem | LocalUserSyncDataAvailable | 214,1479,650,19
+ControlType.Text | LocalUserSyncDataAvailable | 214,1479,200,19
+ControlType.Text | Custom Trigger | 564,1479,150,19
+ControlType.Text | \Microsoft\Windows\input | 714,1479,150,19
+ControlType.DataItem | LocateCommandUserSession | 214,1498,650,19
+ControlType.Text | LocateCommandUserSession | 214,1498,200,19
+ControlType.Text | Custom Trigger | 564,1498,150,19
+ControlType.Text | \Microsoft\Windows\DeviceDirectoryClient | 714,1498,150,19
+ControlType.DataItem | LoginCheck | 214,1517,650,19
+ControlType.Text | LoginCheck | 214,1517,200,19
+ControlType.Text | At log on of any user | 564,1517,150,19
+ControlType.Text | \Microsoft\Windows\PushToInstall | 714,1517,150,19
+ControlType.DataItem | Logon | 214,1536,650,19
+ControlType.Text | Logon | 214,1536,200,19
+ControlType.Text | At log on of any user | 564,1536,150,19
+ControlType.Text | \Microsoft\Windows\Management\Provisioning | 714,1536,150,19
+ControlType.DataItem | MobilityManager | 214,1555,650,19
+ControlType.Text | MobilityManager | 214,1555,200,19
+ControlType.Text | Custom event filter | 564,1555,150,19
+ControlType.Text | \Microsoft\Windows\Ras | 714,1555,150,19
+ControlType.DataItem | MoProfileManagement | 214,1574,650,19
+ControlType.Text | MoProfileManagement | 214,1574,200,19
+ControlType.Text | Multiple triggers defined | 564,1574,150,19
+ControlType.Text | \Microsoft\Windows\WlanSvc | 714,1574,150,19
+ControlType.DataItem | MouseSyncDataAvailable | 214,1593,650,19
+ControlType.Text | MouseSyncDataAvailable | 214,1593,200,19
+ControlType.Text | Custom Trigger | 564,1593,150,19
+ControlType.Text | \Microsoft\Windows\input | 714,1593,150,19
+ControlType.DataItem | MsCtfMonitor | 214,1612,650,19
+ControlType.Text | MsCtfMonitor | 214,1612,200,19
+ControlType.Text | At log on of any user | 564,1612,150,19
+ControlType.Text | \Microsoft\Windows\TextServicesFramework | 714,1612,150,19
+ControlType.DataItem | NcsiIdentifyUserProxies | 214,1631,650,19
+ControlType.Text | NcsiIdentifyUserProxies | 214,1631,200,19
+ControlType.Text | Multiple triggers defined | 564,1631,150,19
+ControlType.Text | \Microsoft\Windows\Network Connectivity Status Indicator | 714,1631,150,19
+ControlType.DataItem | OobeDiscovery | 214,1650,650,19
+ControlType.Text | OobeDiscovery | 214,1650,200,19
+ControlType.Text | Multiple triggers defined | 564,1650,150,19
+ControlType.Text | \Microsoft\Windows\WwanSvc | 714,1650,150,19
+ControlType.DataItem | PCR Prediction Framework Firmware Update Task | 214,1669,650,19
+ControlType.Text | PCR Prediction Framework Firmware Update Task | 214,1669,200,19
+ControlType.Text | Custom Trigger | 564,1669,150,19
+ControlType.Text | \Microsoft\Windows\PCRPF | 714,1669,150,19
+ControlType.DataItem | PenSyncDataAvailable | 214,1688,650,19
+ControlType.Text | PenSyncDataAvailable | 214,1688,200,19
+ControlType.Text | Custom Trigger | 564,1688,150,19
+ControlType.Text | \Microsoft\Windows\input | 714,1688,150,19
+ControlType.DataItem | primer | 214,1707,650,19
+ControlType.Text | primer | 214,1707,200,19
+ControlType.Text | At system startup | 564,1707,150,19
+ControlType.Text | \ | 714,1707,150,19
+ControlType.DataItem | ReconcileConfigs | 214,1726,650,19
+ControlType.Text | ReconcileConfigs | 214,1726,200,19
+ControlType.Text | Custom Trigger | 564,1726,150,19
+ControlType.Text | \Microsoft\Windows\Flighting\FeatureConfig | 714,1726,150,19
+ControlType.DataItem | ReconcileFeatures | 214,1745,650,19
+ControlType.Text | ReconcileFeatures | 214,1745,200,19
+ControlType.Text | Multiple triggers defined | 564,1745,150,19
+ControlType.Text | \Microsoft\Windows\Flighting\FeatureConfig | 714,1745,150,19
+ControlType.DataItem | ReconcileLanguageResources | 214,1764,650,19
+ControlType.Text | ReconcileLanguageResources | 214,1764,200,19
+ControlType.Text | At log on of any user - After triggered, repeat every 1.00:00:00 indefinitely. | 564,1764,150,19
+ControlType.Text | \Microsoft\Windows\LanguageComponentsInstaller | 714,1764,150,19
+ControlType.DataItem | RecoverabilityToastTask | 214,1783,650,19
+ControlType.Text | RecoverabilityToastTask | 214,1783,200,19
+ControlType.Text | On workstation unlock of any user | 564,1783,150,19
+ControlType.Text | \Microsoft\Windows\AccountHealth | 714,1783,150,19
+ControlType.DataItem | Refresh Group Policy Cache | 214,1802,650,19
+ControlType.Text | Refresh Group Policy Cache | 214,1802,200,19
+ControlType.Text | Custom Trigger | 564,1802,150,19
+ControlType.Text | \Microsoft\Windows\WindowsUpdate | 714,1802,150,19
+ControlType.DataItem | RegisterDeviceAccountChange | 214,1821,650,19
+ControlType.Text | RegisterDeviceAccountChange | 214,1821,200,19
+ControlType.Text | Multiple triggers defined | 564,1821,150,19
+ControlType.Text | \Microsoft\Windows\DeviceDirectoryClient | 714,1821,150,19
+ControlType.DataItem | RegisterDevicePolicyChange | 214,1840,650,19
+ControlType.Text | RegisterDevicePolicyChange | 214,1840,200,19
+ControlType.Text | Multiple triggers defined | 564,1840,150,19
+ControlType.Text | \Microsoft\Windows\DeviceDirectoryClient | 714,1840,150,19
+ControlType.DataItem | RegisterDeviceProtectionStateChanged | 214,1859,650,19
+ControlType.Text | RegisterDeviceProtectionStateChanged | 214,1859,200,19
+ControlType.Text | Custom Trigger | 564,1859,150,19
+ControlType.Text | \Microsoft\Windows\DeviceDirectoryClient | 714,1859,150,19
+ControlType.DataItem | RegisterDeviceSettingChange | 214,1878,650,19
+ControlType.Text | RegisterDeviceSettingChange | 214,1878,200,19
+ControlType.Text | Multiple triggers defined | 564,1878,150,19
+ControlType.Text | \Microsoft\Windows\DeviceDirectoryClient | 714,1878,150,19
+ControlType.DataItem | RegisterUserDevice | 214,1897,650,19
+ControlType.Text | RegisterUserDevice | 214,1897,200,19
+ControlType.Text | Multiple triggers defined | 564,1897,150,19
+ControlType.Text | \Microsoft\Windows\DeviceDirectoryClient | 714,1897,150,19
+ControlType.DataItem | RemoteMouseSyncDataAvailable | 214,1916,650,19
+ControlType.Text | RemoteMouseSyncDataAvailable | 214,1916,200,19
+ControlType.Text | Custom Trigger | 564,1916,150,19
+ControlType.Text | \Microsoft\Windows\input | 714,1916,150,19
+ControlType.DataItem | RemotePenSyncDataAvailable | 214,1935,650,19
+ControlType.Text | RemotePenSyncDataAvailable | 214,1935,200,19
+ControlType.Text | Custom Trigger | 564,1935,150,19
+ControlType.Text | \Microsoft\Windows\input | 714,1935,150,19
+ControlType.DataItem | RemoteTouchpadSyncDataAvailable | 214,1954,650,19
+ControlType.Text | RemoteTouchpadSyncDataAvailable | 214,1954,200,19
+ControlType.Text | Custom Trigger | 564,1954,150,19
+ControlType.Text | \Microsoft\Windows\input | 714,1954,150,19
+ControlType.DataItem | Report policies | 214,1973,650,19
+ControlType.Text | Report policies | 214,1973,200,19
+ControlType.Text | Multiple triggers defined | 564,1973,150,19
+ControlType.Text | \Microsoft\Windows\UpdateOrchestrator | 714,1973,150,19
+ControlType.DataItem | Restore | 214,1992,650,19
+ControlType.Text | Restore | 214,1992,200,19
+ControlType.Text | Custom Trigger | 564,1992,150,19
+ControlType.Text | \Microsoft\Windows\CloudRestore | 714,1992,150,19
+ControlType.DataItem | RestoreDevice | 214,2011,650,19
+ControlType.Text | RestoreDevice | 214,2011,200,19
+ControlType.Text | Custom Trigger | 564,2011,150,19
+ControlType.Text | \Microsoft\Windows\InstallService | 714,2011,150,19
+ControlType.DataItem | Schedule Scan Static Task | 214,2030,650,19
+ControlType.Text | Schedule Scan Static Task | 214,2030,200,19
+ControlType.Text | Multiple triggers defined | 564,2030,150,19
+ControlType.Text | \Microsoft\Windows\UpdateOrchestrator | 714,2030,150,19
+ControlType.DataItem | SdbinstMergeDbTask | 214,2049,650,19
+ControlType.Text | SdbinstMergeDbTask | 214,2049,200,19
+ControlType.Text | Multiple triggers defined | 564,2049,150,19
+ControlType.Text | \Microsoft\Windows\Application Experience | 714,2049,150,19
+ControlType.DataItem | SpaceAgentTask | 214,2068,650,19
+ControlType.Text | SpaceAgentTask | 214,2068,200,19
+ControlType.Text | Multiple triggers defined | 564,2068,150,19
+ControlType.Text | \Microsoft\Windows\SpacePort | 714,2068,150,19
+ControlType.DataItem | SpaceManagerTask | 214,2087,650,19
+ControlType.Text | SpaceManagerTask | 214,2087,200,19
+ControlType.Text | Multiple triggers defined | 564,2087,150,19
+ControlType.Text | \Microsoft\Windows\SpacePort | 714,2087,150,19
+ControlType.DataItem | Storage Tiers Management Initialization | 214,2106,650,19
+ControlType.Text | Storage Tiers Management Initialization | 214,2106,200,19
+ControlType.Text | Custom Trigger | 564,2106,150,19
+ControlType.Text | \Microsoft\Windows\Storage Tiers Management | 714,2106,150,19
+ControlType.DataItem | StorageCardEncryption Task | 214,2125,650,19
+ControlType.Text | StorageCardEncryption Task | 214,2125,200,19
+ControlType.Text | Custom Trigger | 564,2125,150,19
+ControlType.Text | \Microsoft\Windows\EDP | 714,2125,150,19
+ControlType.DataItem | Synchronize Language Settings | 214,2144,650,19
+ControlType.Text | Synchronize Language Settings | 214,2144,200,19
+ControlType.Text | Multiple triggers defined | 564,2144,150,19
+ControlType.Text | \Microsoft\Windows\International | 714,2144,150,19
+ControlType.DataItem | SynchronizeTime | 214,2163,650,19
+ControlType.Text | SynchronizeTime | 214,2163,200,19
+ControlType.Text | Custom Trigger | 564,2163,150,19
+ControlType.Text | \Microsoft\Windows\Time Synchronization | 714,2163,150,19
+ControlType.DataItem | syncpensettings | 214,2182,650,19
+ControlType.Text | syncpensettings | 214,2182,200,19
+ControlType.Text | Custom Trigger | 564,2182,150,19
+ControlType.Text | \Microsoft\Windows\input | 714,2182,150,19
+ControlType.DataItem | SyspartRepair | 214,2201,650,19
+ControlType.Text | SyspartRepair | 214,2201,200,19
+ControlType.Text | Custom Trigger | 564,2201,150,19
+ControlType.Text | \Microsoft\Windows\Chkdsk | 714,2201,150,19
+ControlType.DataItem | SystemTask | 214,2220,650,19
+ControlType.Text | SystemTask | 214,2220,200,19
+ControlType.Text | Multiple triggers defined | 564,2220,150,19
+ControlType.Text | \Microsoft\Windows\CertificateServicesClient | 714,2220,150,19
+ControlType.DataItem | TouchpadSyncDataAvailable | 214,2239,650,19
+ControlType.Text | TouchpadSyncDataAvailable | 214,2239,200,19
+ControlType.Text | Custom Trigger | 564,2239,150,19
+ControlType.Text | \Microsoft\Windows\input | 714,2239,150,19
+ControlType.DataItem | Tpm-HASCertRetr | 214,2258,650,19
+ControlType.Text | Tpm-HASCertRetr | 214,2258,200,19
+ControlType.Text | Custom Trigger | 564,2258,150,19
+ControlType.Text | \Microsoft\Windows\TPM | 714,2258,150,19
+ControlType.DataItem | Tpm-Maintenance | 214,2277,650,19
+ControlType.Text | Tpm-Maintenance | 214,2277,200,19
+ControlType.Text | Multiple triggers defined | 564,2277,150,19
+ControlType.Text | \Microsoft\Windows\TPM | 714,2277,150,19
+ControlType.DataItem | Tpm-PreAttestationHealthCheck | 214,2296,650,19
+ControlType.Text | Tpm-PreAttestationHealthCheck | 214,2296,200,19
+ControlType.Text | Custom Trigger | 564,2296,150,19
+ControlType.Text | \Microsoft\Windows\TPM | 714,2296,150,19
+ControlType.DataItem | UpdateLibrary | 214,2315,650,19
+ControlType.Text | UpdateLibrary | 214,2315,200,19
+ControlType.Text | Custom event filter | 564,2315,150,19
+ControlType.Text | \Microsoft\Windows\Windows Media Sharing | 714,2315,150,19
+ControlType.DataItem | UpdateUserPictureTask | 214,2334,650,19
+ControlType.Text | UpdateUserPictureTask | 214,2334,200,19
+ControlType.Text | Custom Trigger | 564,2334,150,19
+ControlType.Text | \Microsoft\Windows\Shell | 714,2334,150,19
+ControlType.DataItem | UpdateUserPictureTaskContained | 214,2353,650,19
+ControlType.Text | UpdateUserPictureTaskContained | 214,2353,200,19
+ControlType.Text | Custom Trigger | 564,2353,150,19
+ControlType.Text | \Microsoft\Windows\Shell | 714,2353,150,19
+ControlType.DataItem | UsageDataFlushing | 214,2372,650,19
+ControlType.Text | UsageDataFlushing | 214,2372,200,19
+ControlType.Text | Multiple triggers defined | 564,2372,150,19
+ControlType.Text | \Microsoft\Windows\Flighting\FeatureConfig | 714,2372,150,19
+ControlType.DataItem | UsageDataReceiver | 214,2391,650,19
+ControlType.Text | UsageDataReceiver | 214,2391,200,19
+ControlType.Text | Custom Trigger | 564,2391,150,19
+ControlType.Text | \Microsoft\Windows\Flighting\FeatureConfig | 714,2391,150,19
+ControlType.DataItem | UsageDataReporting | 214,2410,650,19
+ControlType.Text | UsageDataReporting | 214,2410,200,19
+ControlType.Text | Custom Trigger | 564,2410,150,19
+ControlType.Text | \Microsoft\Windows\Flighting\FeatureConfig | 714,2410,150,19
+ControlType.DataItem | UserTask | 214,2429,650,19
+ControlType.Text | UserTask | 214,2429,200,19
+ControlType.Text | Multiple triggers defined | 564,2429,150,19
+ControlType.Text | \Microsoft\Windows\CertificateServicesClient | 714,2429,150,19
+ControlType.DataItem | UserTask-Roam | 214,2448,650,19
+ControlType.Text | UserTask-Roam | 214,2448,200,19
+ControlType.Text | Multiple triggers defined | 564,2448,150,19
+ControlType.Text | \Microsoft\Windows\CertificateServicesClient | 714,2448,150,19
+ControlType.DataItem | UUS Failover Task | 214,2467,650,19
+ControlType.Text | UUS Failover Task | 214,2467,200,19
+ControlType.Text | Custom Trigger | 564,2467,150,19
+ControlType.Text | \Microsoft\Windows\UpdateOrchestrator | 714,2467,150,19
+ControlType.DataItem | WindowsActionDialog | 214,2486,650,19
+ControlType.Text | WindowsActionDialog | 214,2486,200,19
+ControlType.Text | Custom Trigger | 564,2486,150,19
+ControlType.Text | \Microsoft\Windows\Location | 714,2486,150,19
+ControlType.DataItem | Work Folders Logon Synchronization | 214,2505,650,19
+ControlType.Text | Work Folders Logon Synchronization | 214,2505,200,19
+ControlType.Text | At log on of any user | 564,2505,150,19
+ControlType.Text | \Microsoft\Windows\Work Folders | 714,2505,150,19
+ControlType.DataItem | Work Folders Maintenance Work | 214,2524,650,19
+ControlType.Text | Work Folders Maintenance Work | 214,2524,200,19
+ControlType.Text | At log on of any user | 564,2524,150,19
+ControlType.Text | \Microsoft\Windows\Work Folders | 714,2524,150,19
+ControlType.Text | Summary: 97 total | 212,616,580,22
+ControlType.Button | Active Tasks | 992,545,19,22
+ControlType.Text | Active Tasks | 197,547,74,20
+ControlType.ScrollBar | Last refreshed at 12/27/2026 12:26:29 PM | 1022,105,17,500
+ControlType.Button | Back by small amount | 1022,105,17,17
+ControlType.Thumb | Thumb | 1022,122,17,322
+ControlType.Button | Forward by large amount | 1022,444,17,144
+ControlType.Button | Forward by small amount | 1022,588,17,17
+ControlType.Pane | ActionsPaneView | 1046,99,232,548
+ControlType.Button | Task Scheduler (Local) | 1046,99,232,25
+ControlType.Button | Connect to Another Computer... | 1046,124,232,24
+ControlType.Button | Create Basic Task... | 1046,148,232,24
+ControlType.Button | Create Task... | 1046,172,232,24
+ControlType.Button | Import Task... | 1046,196,232,24
+ControlType.Button | Display All Running Tasks | 1046,220,232,24
+ControlType.Button | Enable All Tasks History | 1046,244,232,24
+ControlType.Button | AT Service Account Configuration | 1046,269,232,24
+ControlType.Menu | View | 1046,294,232,24
+ControlType.Button | Refresh | 1046,319,232,24
+ControlType.Button | Help | 1046,344,232,24
+ControlType.Tree | Console Embedded Scope | 0,75,181,574
+ControlType.TreeItem | Task Scheduler (Local) | 24,77,121,18
+ControlType.TreeItem | Task Scheduler Library | 43,95,121,18
+ControlType.List | Console Embedded Window Results | 195,75,380,202
+ControlType.Header | Console Embedded Results Header | 197,77,376,24
+ControlType.TitleBar | Task Scheduler (Local) | 0,52,1280,23
+ControlType.Button | Minimize | 0,23,19,19
+ControlType.Button | Restore | 19,23,19,19
+ControlType.Button | Close | 38,23,19,19
+ControlType.MenuItem | File | 2,23,34,22
+ControlType.MenuItem | Action | 36,23,51,22
+ControlType.MenuItem | View | 87,23,41,22
+ControlType.MenuItem | Help | 128,23,41,22
+ControlType.Button | Back | 2,47,23,22
+ControlType.Button | Forward | 25,47,23,22
+ControlType.Button | Show/Hide Console Tree | 56,47,23,22
+ControlType.Button | Help | 87,47,23,22
+ControlType.Button | Show/Hide Action Pane | 110,47,23,22
+ControlType.TitleBar | Task Scheduler | 0,0,1280,23
+ControlType.MenuBar | System Menu Bar | 0,0,22,22
+ControlType.MenuItem | System | 0,0,22,22
+ControlType.Button | Minimize | 1139,0,47,22
+ControlType.Button | Restore | 1186,0,46,22
+ControlType.Button | Close | 1232,0,48,22

@@ -1,138 +1,21 @@
-﻿ControlType.Window | Task Scheduler (Local)\Task Scheduler Library | -8,44,1296,636
-ControlType.Pane | Console Embedded Window | 0,75,1280,574
-ControlType.Pane | panelListView | 188,79,849,207
-ControlType.Header | Header | 191,82,845,24
-ControlType.HeaderItem | Name | 191,82,92,24
-ControlType.HeaderItem | Status | 299,82,41,24
-ControlType.HeaderItem | Triggers | 356,82,424,24
-ControlType.HeaderItem | Next Run Time | 796,82,120,24
-ControlType.HeaderItem | Last Run Time | 932,82,121,24
-ControlType.HeaderItem | Last Run Result | 1069,82,282,24
-ControlType.HeaderItem | Author | 1367,82,146,24
-ControlType.HeaderItem | Created | 1529,82,120,24
-ControlType.ScrollBar | Horizontal Scroll Bar | 191,266,843,17
-ControlType.Button | Back by small amount | 191,266,17,17
-ControlType.Thumb | Thumb | 208,266,466,17
-ControlType.Button | Forward by large amount | 674,266,343,17
-ControlType.Button | Forward by small amount | 1017,266,17,17
-ControlType.DataItem | Daily maintenance | 191,106,1466,19
-ControlType.Text | Daily maintenance | 191,106,100,19
-ControlType.Text | Ready | 291,106,57,19
-ControlType.Text | At 12:18 PM every day | 348,106,440,19
-ControlType.Text | 12/28/2026 12:18:54 PM | 788,106,136,19
-ControlType.Text | 11/30/1999 12:00:00 AM | 924,106,137,19
-ControlType.Text | The task has not yet run. (0x41303) | 1061,106,298,19
-ControlType.Text | runnervm8z2it\runneradmin | 1359,106,162,19
-ControlType.Text | 12/27/2026 12:19:13 PM | 1521,106,136,19
-ControlType.DataItem | HostedComputeAgent | 191,125,1466,19
-ControlType.Text | HostedComputeAgent | 191,125,100,19
-ControlType.Text | Running | 291,125,57,19
-ControlType.Text | 12/27/2026 12:12:02 PM | 924,125,137,19
-ControlType.Text | The task is currently running. (0x41301) | 1061,125,298,19
-ControlType.DataItem | MicrosoftEdgeUpdateBrowserReplacementTask | 191,144,1466,19
-ControlType.Text | MicrosoftEdgeUpdateBrowserReplacementTask | 191,144,100,19
-ControlType.Text | Disabled | 291,144,57,19
-ControlType.Text | At system startup | 348,144,440,19
-ControlType.Text | 12/14/2026 1:13:30 AM | 924,144,137,19
-ControlType.Text | The system cannot find the file specified. (0x80070002) | 1061,144,298,19
-ControlType.DataItem | MicrosoftEdgeUpdateTaskMachineCore{386EB828-4B9D-4E98-A4F6-79C7C2A84FCA} | 191,163,1466,19
-ControlType.Text | MicrosoftEdgeUpdateTaskMachineCore{386EB828-4B9D-4E98-A4F6-79C7C2A84FCA} | 191,163,100,19
-ControlType.Text | Disabled | 291,163,57,19
-ControlType.Text | Multiple triggers defined | 348,163,440,19
-ControlType.Text | 12/27/2026 9:40:12 PM | 788,163,136,19
-ControlType.Text | 12/13/2026 10:23:29 PM | 924,163,137,19
-ControlType.Text | The operation completed successfully. (0x0) | 1061,163,298,19
-ControlType.DataItem | MicrosoftEdgeUpdateTaskMachineUA{54B524B1-C376-4135-BEF5-4D347987C0A0} | 191,182,1466,19
-ControlType.Text | MicrosoftEdgeUpdateTaskMachineUA{54B524B1-C376-4135-BEF5-4D347987C0A0} | 191,182,100,19
-ControlType.Text | Disabled | 291,182,57,19
-ControlType.Text | At 9:10 PM every day - After triggered, repeat every 1 hour for a duration of 1 day. | 348,182,440,19
-ControlType.Text | 12/27/2026 1:10:12 PM | 788,182,136,19
-ControlType.Text | 12/14/2026 1:10:13 AM | 924,182,137,19
-ControlType.Text | The system cannot find the file specified. (0x80070002) | 1061,182,298,19
-ControlType.DataItem | primer | 191,201,1466,19
-ControlType.Text | primer | 191,201,100,19
-ControlType.Text | Ready | 291,201,57,19
-ControlType.Text | At system startup | 348,201,440,19
-ControlType.Text | 12/27/2026 12:10:42 PM | 924,201,137,19
-ControlType.Text | The operation completed successfully. (0x0) | 1061,201,298,19
-ControlType.Pane | panelPreview | 188,290,849,355
-ControlType.TabItem | General | 192,294,52,20
-ControlType.Group | Security options | 200,502,808,158
-ControlType.Text | When running the task, use the following user account:  | 209,527,792,15
-ControlType.Text | runneradmin | 209,546,790,15
-ControlType.CheckBox | runneradmin | 230,613,15,14
-ControlType.CheckBox | runneradmin | 209,637,15,14
-ControlType.RadioButton | runneradmin | 209,569,14,13
-ControlType.RadioButton | runneradmin | 209,591,14,13
-ControlType.Text | Run with highest privileges | 227,635,772,15
-ControlType.Text | Do not store password.  The task will only have access to local resources | 248,611,751,15
-ControlType.Text | Run whether user is logged on or not | 227,589,772,15
-ControlType.Text | Run only when user is logged on | 227,567,772,15
-ControlType.ComboBox | Configure for: | 390,665,618,23
-ControlType.Text | Configure for: | 390,665,618,23
-ControlType.Button | Open | 992,666,15,21
-ControlType.Text | Name: | 200,324,70,21
-ControlType.Edit | Name: | 276,321,732,23
-ControlType.Text | Author: | 200,375,70,15
-ControlType.Text | runnervm8z2it\runneradmin | 276,375,732,15
-ControlType.Text | Description: | 200,398,70,101
-ControlType.Document | Description: | 276,395,732,100
-ControlType.CheckBox | Run only when user is logged on | 200,670,15,14
-ControlType.Text | Hidden | 221,669,49,17
-ControlType.Text | Configure for: | 303,669,81,17
-ControlType.Text | Location: | 200,353,70,16
-ControlType.Edit | Location: | 276,351,732,16
-ControlType.ScrollBar | General | 1014,316,17,323
-ControlType.Button | Back by small amount | 1014,316,17,17
-ControlType.Thumb | Thumb | 1014,333,17,248
-ControlType.Button | Forward by large amount | 1014,581,17,41
-ControlType.Button | Forward by small amount | 1014,622,17,17
-ControlType.TabItem | Triggers | 244,294,54,20
-ControlType.TabItem | Actions | 298,294,52,20
-ControlType.TabItem | Conditions | 350,294,70,20
-ControlType.TabItem | Settings | 420,294,54,20
-ControlType.TabItem | History (disabled) | 474,294,105,20
-ControlType.Pane | ActionsPaneView | 1046,99,232,548
-ControlType.Button | Task Scheduler Library | 1046,99,232,25
-ControlType.Button | Create Basic Task... | 1046,124,232,24
-ControlType.Button | Create Task... | 1046,148,232,24
-ControlType.Button | Import Task... | 1046,172,232,24
-ControlType.Button | Display All Running Tasks | 1046,196,232,24
-ControlType.Button | Enable All Tasks History | 1046,220,232,24
-ControlType.Button | New Folder... | 1046,245,232,24
-ControlType.Menu | View | 1046,270,232,24
-ControlType.Button | Refresh | 1046,295,232,24
-ControlType.Button | Help | 1046,320,232,24
-ControlType.Button | Selected Item | 1046,349,232,25
-ControlType.Button | Run | 1046,374,232,24
-ControlType.Button | End | 1046,398,232,24
-ControlType.Button | Disable | 1046,422,232,24
-ControlType.Button | Export... | 1046,446,232,24
-ControlType.Button | Properties | 1046,470,232,24
-ControlType.Button | Delete | 1046,495,232,24
-ControlType.Button | Help | 1046,520,232,24
-ControlType.Tree | Console Embedded Scope | 0,75,181,574
-ControlType.TreeItem | Task Scheduler (Local) | 24,77,121,18
-ControlType.TreeItem | Task Scheduler Library | 43,95,121,18
-ControlType.List | Console Embedded Window Results | 195,75,380,202
-ControlType.Header | Console Embedded Results Header | 197,77,376,24
-ControlType.TitleBar | Task Scheduler (Local)\Task Scheduler Library | 0,52,1280,23
-ControlType.Button | Minimize | 0,23,19,19
-ControlType.Button | Restore | 19,23,19,19
-ControlType.Button | Close | 38,23,19,19
-ControlType.MenuItem | File | 2,23,34,22
-ControlType.MenuItem | Action | 36,23,51,22
-ControlType.MenuItem | View | 87,23,41,22
-ControlType.MenuItem | Help | 128,23,41,22
-ControlType.Button | Back | 2,47,23,22
-ControlType.Button | Forward | 25,47,23,22
-ControlType.Button | Up One Level | 56,47,23,22
-ControlType.Button | Show/Hide Console Tree | 79,47,23,22
-ControlType.Button | Help | 110,47,23,22
-ControlType.Button | Show/Hide Action Pane | 133,47,23,22
-ControlType.TitleBar | Task Scheduler | 0,0,1280,23
-ControlType.MenuBar | System Menu Bar | 0,0,22,22
-ControlType.MenuItem | System | 0,0,22,22
-ControlType.Button | Minimize | 1139,0,47,22
-ControlType.Button | Restore | 1186,0,46,22
-ControlType.Button | Close | 1232,0,48,22
+﻿ControlType.Text | Create a Basic Task | 296,194,174,17
+ControlType.Text | Create a Basic Task | 296,320,174,17
+ControlType.Text | Trigger | 296,215,174,17
+ControlType.Text | Trigger | 296,299,174,17
+ControlType.Text | Action | 296,236,174,17
+ControlType.Text | Finish | 296,278,174,17
+ControlType.Text | Finish | 296,257,174,17
+ControlType.Pane | Finish | 474,197,510,336
+ControlType.Text | Use this wizard to quickly schedule a common task.  For more advanced options or settings such as multiple task actions or triggers, use the Create Task command in the Actions pane. | 477,197,504,30
+ControlType.Document | Use this wizard to quickly schedule a common task.  For more advanced options or settings such as multiple task actions or triggers, use the Create Task command in the Actions pane. | 553,259,428,161
+ControlType.Text | Description: | 477,264,70,15
+ControlType.Text | Name: | 477,235,42,15
+ControlType.Edit | Name: | 553,230,428,23
+ControlType.Button | < Back | 740,545,84,27
+ControlType.Button | Next > | 830,545,74,27
+ControlType.Button | Cancel | 910,545,74,27
+ControlType.Pane | Finish | 293,119,50,75
+ControlType.Pane | Finish | 343,119,644,75
+ControlType.Text | Create a Basic Task | 346,119,555,52
+ControlType.TitleBar | Create Basic Task Wizard | 293,96,694,23
+ControlType.Button | Close | 954,89,34,30
