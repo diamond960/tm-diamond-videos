@@ -28,8 +28,7 @@ One long video a day, live 11:00 AM New York (16:00:00Z), about 12 minutes (11:0
 - The channel's own back catalogue is bigger than content/topics.json: check the live titles and descriptions (Windsor get_data) before choosing commands or topics.
 - Keep the final file at 95 MB or less (audio 128k).
 
-- RESERVED: the 2026-12-30 upload (resets 08:00Z) belongs to the VMware Short (yt_queue n=36, owner asked 2026-12-26). The long video for Dec 31 uploads on 2026-12-31 at 08:04Z and still goes live at 16:00Z that day.
-- RESERVED 2: the 2026-12-31 long slot (live 16:00Z) and that day's upload are long/16 (Mercor, owner asked 2026-12-26). Next free long slot: 2027-01-01T16:00Z.
+- UPLOAD DAYS (owner approved 2026-12-27; one upload a day, each at about 08:04Z by a scheduled message; do NOT upload these yourself): Dec 28 = long/13 v2 (live Dec 28), Dec 29 = long/14 Upwork (live Dec 29), Dec 30 = long/15 Fiverr (live Dec 30), Dec 31 = long/16 Mercor (live Dec 31), Jan 1 = VMware Short (live Jan 1, 7 PM New York). Next free long slot: 2027-01-02T16:00Z, uploaded that morning.
 
 ## Thumbnail
 - Always the owner's "pop" style: engine/thumb/pop/README.md (make.py). This replaces every older thumbnail template.
