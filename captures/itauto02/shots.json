@@ -1,0 +1,128 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  81,
+                   "w":  640,
+                   "h":  480,
+                   "title":  "Save As",
+                   "x":  68
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "saveas_it",
+        "file":  "001_saveas_it.png"
+    },
+    {
+        "fg":  {
+                   "y":  81,
+                   "w":  640,
+                   "h":  480,
+                   "title":  "Save As",
+                   "x":  68
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "saveas_name",
+        "file":  "002_saveas_name.png"
+    },
+    {
+        "fg":  {
+                   "y":  81,
+                   "w":  640,
+                   "h":  480,
+                   "title":  "Save As",
+                   "x":  68
+               },
+        "i":  3,
+        "rects":  {
+                      "type":  {
+                                   "y":  432,
+                                   "w":  494,
+                                   "h":  23,
+                                   "name":  "Save as type:",
+                                   "x":  201
+                               }
+                  },
+        "cursor":  [
+                       448,
+                       444
+                   ],
+        "note":  "{\"y\":432,\"w\":494,\"h\":23,\"name\":\"Save as type:\",\"x\":201}",
+        "label":  "saveas_list",
+        "file":  "003_saveas_list.png"
+    },
+    {
+        "fg":  {
+                   "y":  81,
+                   "w":  640,
+                   "h":  480,
+                   "title":  "Save As",
+                   "x":  68
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       448,
+                       444
+                   ],
+        "note":  "",
+        "label":  "saveas_all",
+        "file":  "004_saveas_all.png"
+    },
+    {
+        "fg":  {
+                   "y":  81,
+                   "w":  640,
+                   "h":  480,
+                   "title":  "Save As",
+                   "x":  68
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       448,
+                       444
+                   ],
+        "note":  "",
+        "label":  "saveas_all2",
+        "file":  "005_saveas_all2.png"
+    },
+    {
+        "fg":  {
+                   "y":  30,
+                   "w":  1100,
+                   "h":  620,
+                   "title":  "maintenance - Notepad",
+                   "x":  60
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       448,
+                       444
+                   ],
+        "note":  "",
+        "label":  "np_saved",
+        "file":  "006_np_saved.png"
+    }
+]
