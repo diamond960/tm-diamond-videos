@@ -1,0 +1,120 @@
+﻿ControlType.ToolBar | Command Module | 76,167,624,31
+ControlType.Button | &Help | 663,169,28,26
+ControlType.SplitButton | Details | 600,169,55,26
+ControlType.Button | View Slider | 627,169,18,26
+ControlType.Button | Organize | 79,169,91,26
+ControlType.Button | New folder | 170,169,88,26
+ControlType.Pane | Control Host | 78,198,154,198
+ControlType.Tree | Namespace Tree Control | 78,198,154,198
+ControlType.ScrollBar | Vertical Scroll Bar | 215,198,17,198
+ControlType.Button | Back by small amount | 215,198,17,17
+ControlType.Button | Back by large amount | 215,215,17,88
+ControlType.Thumb | Thumb | 215,303,17,63
+ControlType.Button | Forward by large amount | 215,366,17,13
+ControlType.Button | Forward by small amount | 215,379,17,17
+ControlType.TreeItem | Home | 129,-26,37,32
+ControlType.TreeItem | Gallery | 129,6,40,32
+ControlType.TreeItem | Desktop | 129,70,47,32
+ControlType.TreeItem | Downloads | 129,102,63,32
+ControlType.TreeItem | Documents | 129,134,65,32
+ControlType.TreeItem | Pictures | 129,166,46,32
+ControlType.TreeItem | Music | 129,198,36,32
+ControlType.TreeItem | Videos | 129,230,39,32
+ControlType.TreeItem | This PC | 129,294,44,32
+ControlType.TreeItem | Temp (D:) | 129,326,56,32
+ControlType.TreeItem | Network | 129,358,49,32
+ControlType.Pane | Shell Folder View | 236,198,464,198
+ControlType.List | Items View | 236,198,464,198
+ControlType.ScrollBar | Horizontal | 236,379,447,17
+ControlType.Button | Column left | 236,379,17,17
+ControlType.Custom | Position | 253,379,295,17
+ControlType.Button | Page right | 548,379,118,17
+ControlType.Button | Column right | 666,379,17,17
+ControlType.ScrollBar | Vertical | 683,198,17,181
+ControlType.Button | Line up | 683,198,17,17
+ControlType.Custom | Position | 683,215,17,30
+ControlType.Button | Page down | 683,245,17,117
+ControlType.Button | Line down | 683,362,17,17
+ControlType.Header | Header | 236,198,626,25
+ControlType.SplitButton | Name | 236,198,272,25
+ControlType.Button | Filter dropdown | 492,198,15,25
+ControlType.SplitButton | Date modified | 508,198,144,25
+ControlType.Button | Filter dropdown | 636,198,15,25
+ControlType.SplitButton | Type | 652,198,120,25
+ControlType.Button | Filter dropdown | 756,198,15,25
+ControlType.SplitButton | Size | 772,198,80,25
+ControlType.Button | Filter dropdown | 836,198,15,25
+ControlType.ListItem | .github | 250,229,598,24
+ControlType.Edit | Name | 272,232,236,19
+ControlType.Edit | Date modified | 508,232,144,19
+ControlType.Edit | Type | 652,232,120,19
+ControlType.Edit | Size | 772,232,80,19
+ControlType.ListItem | audit | 250,257,598,24
+ControlType.Edit | Name | 272,260,236,19
+ControlType.Edit | Date modified | 508,260,144,19
+ControlType.Edit | Type | 652,260,120,19
+ControlType.Edit | Size | 772,260,80,19
+ControlType.ListItem | capture | 250,285,598,24
+ControlType.Edit | Name | 272,288,236,19
+ControlType.Edit | Date modified | 508,288,144,19
+ControlType.Edit | Type | 652,288,120,19
+ControlType.Edit | Size | 772,288,80,19
+ControlType.ListItem | captures | 250,313,598,24
+ControlType.Edit | Name | 272,316,236,19
+ControlType.Edit | Date modified | 508,316,144,19
+ControlType.Edit | Type | 652,316,120,19
+ControlType.Edit | Size | 772,316,80,19
+ControlType.ListItem | channel | 250,341,598,24
+ControlType.Edit | Name | 272,344,236,19
+ControlType.Edit | Date modified | 508,344,144,19
+ControlType.Edit | Type | 652,344,120,19
+ControlType.Edit | Size | 772,344,80,19
+ControlType.ListItem | cleanup02 | 250,369,598,24
+ControlType.Edit | Name | 272,372,236,19
+ControlType.Edit | Date modified | 508,372,144,19
+ControlType.Edit | Type | 652,372,120,19
+ControlType.Edit | Size | 772,372,80,19
+ControlType.Text | File name: | 86,407,115,23
+ControlType.ComboBox | File name: | 201,407,494,23
+ControlType.Edit | File name: | 204,410,471,17
+ControlType.List | File name: | 0,23,494,122
+ControlType.Button | Drop Down Button | 679,408,15,21
+ControlType.Text | Save as type: | 86,432,115,23
+ControlType.ComboBox | Save as type: | 201,432,494,23
+ControlType.List | Save as type: | 0,23,494,32
+ControlType.ListItem | Text Documents (*.txt) | 1,24,492,15
+ControlType.ListItem | All Files  | 1,39,492,15
+ControlType.Button | Drop Down Button | 679,433,15,21
+ControlType.Tree | Save Fields | 86,461,604,30
+ControlType.Button | Hide Folders | 86,515,90,22
+ControlType.Text | Encoding: | 275,515,53,15
+ControlType.ComboBox | Encoding: | 333,511,150,23
+ControlType.List | Encoding: | 0,23,150,77
+ControlType.ListItem | ANSI | 1,24,148,15
+ControlType.ListItem | UTF-16 LE | 1,39,148,15
+ControlType.ListItem | UTF-16 BE | 1,54,148,15
+ControlType.ListItem | UTF-8 | 1,69,148,15
+ControlType.ListItem | UTF-8 with BOM | 1,84,148,15
+ControlType.Button | Drop Down Button | 467,512,15,21
+ControlType.Button | Save | 495,510,88,26
+ControlType.Button | Cancel | 595,510,88,26
+ControlType.ToolBar | Navigation buttons | 80,123,96,32
+ControlType.Button | Back (Alt + Left Arrow) | 80,123,35,32
+ControlType.Button | Forward (Alt + Right Arrow) | 115,123,35,32
+ControlType.Button | Recent locations | 150,123,20,32
+ControlType.ToolBar | Up band | 176,123,36,36
+ControlType.Button | Up to "tm-diamond-videos" (Alt + Up Arrow) | 176,123,33,33
+ControlType.ProgressBar | Loading | 214,122,259,34
+ControlType.ToolBar | Address: D:\a\tm-diamond-videos\tm-diamond-videos | 220,122,185,34
+ControlType.SplitButton | All locations | 220,122,35,33
+ControlType.SplitButton | ‎tm-diamond-videos | 255,122,55,33
+ControlType.SplitButton | ‎tm-diamond-videos | 310,122,59,33
+ControlType.ToolBar | Address band | 405,122,68,34
+ControlType.Button | Previous Locations | 405,122,34,34
+ControlType.Button | Refresh "tm-diamond-videos" (F5) | 439,122,34,34
+ControlType.Edit | Search Box | 492,131,158,15
+ControlType.Button | Search | 654,121,28,36
+ControlType.TitleBar | Save As | 76,89,624,23
+ControlType.MenuBar | System Menu Bar | 76,89,22,22
+ControlType.MenuItem | System | 76,89,22,22
+ControlType.Button | Close | 667,82,34,30

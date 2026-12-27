@@ -1,0 +1,27 @@
+﻿ControlType.Text | Create a Basic Task | 296,194,174,17
+ControlType.Text | Create a Basic Task | 296,320,174,17
+ControlType.Text | Trigger | 296,215,174,17
+ControlType.Text | Finish | 296,299,174,17
+ControlType.Text |     Daily | 296,236,174,17
+ControlType.Text | Finish | 296,278,174,17
+ControlType.Text | Action | 296,257,174,17
+ControlType.Pane | Action | 474,197,510,336
+ControlType.Text | Recur every: | 486,243,71,15
+ControlType.Text | days | 602,243,31,15
+ControlType.Edit | Recur every: | 563,238,33,23
+ControlType.Pane | Start: | 515,200,206,23
+ControlType.ComboBox | 12/27/2026 | 515,200,100,23
+ControlType.ComboBox | 12:18:54 PM | 621,200,100,23
+ControlType.Spinner | Spin | 702,202,17,19
+ControlType.Button | Forward | 702,202,17,9
+ControlType.Button | Backward | 702,211,17,10
+ControlType.CheckBox | Synchronize across time zones | 727,202,186,19
+ControlType.Text | Start: | 477,205,34,15
+ControlType.Button | < Back | 740,545,84,27
+ControlType.Button | Next > | 830,545,74,27
+ControlType.Button | Cancel | 910,545,74,27
+ControlType.Pane | Action | 293,119,50,75
+ControlType.Pane | Action | 343,119,644,75
+ControlType.Text | Daily | 346,119,555,52
+ControlType.TitleBar | Create Basic Task Wizard | 293,96,694,23
+ControlType.Button | Close | 954,89,34,30

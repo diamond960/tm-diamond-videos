@@ -1,0 +1,37 @@
+﻿ControlType.TabItem | General | 336,134,52,20
+ControlType.TabItem | Triggers | 388,134,54,20
+ControlType.TabItem | Actions | 442,134,52,20
+ControlType.TabItem | Conditions | 494,134,70,20
+ControlType.Text | Specify the conditions that, along with the trigger, determine whether the task should run.  The task will not run  if any condition specified here is not true. | 347,162,586,30
+ControlType.ComboBox | Specify the conditions that, along with the trigger, determine whether the task should run.  The task will not run  if any condition specified here is not true. | 362,415,571,23
+ControlType.Button | Open | 917,416,15,21
+ControlType.Text | Network | 406,384,526,1
+ControlType.CheckBox | Start only if the following network connection is available: | 347,391,586,19
+ControlType.Text | Network | 347,375,52,15
+ControlType.Text | Idle | 347,192,40,15
+ControlType.CheckBox | Wake the computer to run this task | 347,354,586,19
+ControlType.Text | Idle | 394,201,538,1
+ControlType.Text | Power | 394,303,538,1
+ControlType.CheckBox | Start the task only if the computer is idle for: | 347,208,316,19
+ControlType.CheckBox | Stop if the computer switches to battery power | 362,332,571,19
+ControlType.Text | Power | 347,294,40,15
+ControlType.Pane | Power | 666,207,203,20
+ControlType.ComboBox | 10 minutes | 666,207,203,23
+ControlType.Edit | 10 minutes | 669,210,180,17
+ControlType.Button | Open | 853,208,15,21
+ControlType.CheckBox | Start the task only if the computer is on AC power | 347,310,586,19
+ControlType.Text | Wait for idle for: | 405,232,258,15
+ControlType.Pane | Wait for idle for: | 666,231,203,19
+ControlType.ComboBox | 1 hour | 666,231,203,23
+ControlType.Edit | 1 hour | 669,234,180,17
+ControlType.Button | Open | 853,232,15,21
+ControlType.CheckBox | Stop if the computer ceases to be idle | 362,251,571,19
+ControlType.CheckBox | Restart if the idle state resumes | 377,273,556,19
+ControlType.TabItem | Settings | 564,134,54,20
+ControlType.TabItem | History (disabled) | 618,134,105,20
+ControlType.Button | Cancel | 859,538,87,25
+ControlType.Button | OK | 760,538,87,25
+ControlType.TitleBar | Daily maintenance Properties (Local Computer) | 325,100,630,23
+ControlType.MenuBar | System Menu Bar | 325,100,22,22
+ControlType.MenuItem | System | 325,100,22,22
+ControlType.Button | Close | 922,93,34,30

@@ -1,0 +1,23 @@
+﻿ControlType.Text | Create a Basic Task | 296,194,174,17
+ControlType.Text | Finish | 296,320,174,17
+ControlType.Text | Trigger | 296,215,174,17
+ControlType.Text | Finish | 296,299,174,17
+ControlType.Text |     Daily | 296,236,174,17
+ControlType.Text |     Start a Program | 296,278,174,17
+ControlType.Text | Action | 296,257,174,17
+ControlType.Pane | Action | 474,197,510,336
+ControlType.Edit | Start in (optional): | 831,299,135,23
+ControlType.Text | Start in (optional): | 492,304,102,15
+ControlType.Text | Program/script: | 492,218,90,15
+ControlType.Edit | Add arguments (optional): | 831,270,135,23
+ControlType.Text | Add arguments (optional): | 492,275,147,15
+ControlType.Edit | Program/script: | 492,239,378,23
+ControlType.Button | Browse... | 876,239,90,25
+ControlType.Button | < Back | 740,545,84,27
+ControlType.Button | Next > | 830,545,74,27
+ControlType.Button | Cancel | 910,545,74,27
+ControlType.Pane | Action | 293,119,50,75
+ControlType.Pane | Action | 343,119,644,75
+ControlType.Text | Start a Program | 346,119,555,52
+ControlType.TitleBar | Create Basic Task Wizard | 293,96,694,23
+ControlType.Button | Close | 954,89,34,30

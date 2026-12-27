@@ -1,0 +1,676 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  30,
+                   "w":  1100,
+                   "h":  620,
+                   "title":  "*Untitled - Notepad",
+                   "x":  60
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "np_text",
+        "file":  "001_np_text.png"
+    },
+    {
+        "fg":  {
+                   "y":  81,
+                   "w":  640,
+                   "h":  480,
+                   "title":  "Save As",
+                   "x":  68
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "saveas",
+        "file":  "002_saveas.png"
+    },
+    {
+        "fg":  {
+                   "y":  30,
+                   "w":  1100,
+                   "h":  620,
+                   "title":  "maintenance - Notepad",
+                   "x":  60
+               },
+        "i":  3,
+        "rects":  {
+                      "type":  {
+                                   "y":  432,
+                                   "w":  494,
+                                   "h":  23,
+                                   "name":  "Save as type:",
+                                   "x":  201
+                               }
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "{\"y\":432,\"w\":494,\"h\":23,\"name\":\"Save as type:\",\"x\":201}",
+        "label":  "saveas_all",
+        "file":  "003_saveas_all.png"
+    },
+    {
+        "fg":  {
+                   "y":  30,
+                   "w":  1100,
+                   "h":  620,
+                   "title":  "maintenance - Notepad",
+                   "x":  60
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "np_saved",
+        "file":  "004_np_saved.png"
+    },
+    {
+        "fg":  {
+                   "y":  40,
+                   "w":  1000,
+                   "h":  600,
+                   "title":  "IT - File Explorer",
+                   "x":  120
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "folder",
+        "file":  "005_folder.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "start_ts",
+        "file":  "006_start_ts.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Scheduler",
+                   "x":  -8
+               },
+        "i":  7,
+        "rects":  {
+                      "cb":  {
+                                 "y":  148,
+                                 "w":  232,
+                                 "h":  24,
+                                 "name":  "Create Basic Task...",
+                                 "x":  1046
+                             }
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "{\"y\":148,\"w\":232,\"h\":24,\"name\":\"Create Basic Task...\",\"x\":1046}",
+        "label":  "ts",
+        "file":  "007_ts.png"
+    },
+    {
+        "fg":  {
+                   "y":  88,
+                   "w":  710,
+                   "h":  495,
+                   "title":  "Create Basic Task Wizard",
+                   "x":  285
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1162,
+                       160
+                   ],
+        "note":  "",
+        "label":  "w1",
+        "file":  "008_w1.png"
+    },
+    {
+        "fg":  {
+                   "y":  88,
+                   "w":  710,
+                   "h":  495,
+                   "title":  "Create Basic Task Wizard",
+                   "x":  285
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1162,
+                       160
+                   ],
+        "note":  "",
+        "label":  "w1_named",
+        "file":  "009_w1_named.png"
+    },
+    {
+        "fg":  {
+                   "y":  88,
+                   "w":  710,
+                   "h":  495,
+                   "title":  "Create Basic Task Wizard",
+                   "x":  285
+               },
+        "i":  10,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       867,
+                       558
+                   ],
+        "note":  "",
+        "label":  "w2",
+        "file":  "010_w2.png"
+    },
+    {
+        "fg":  {
+                   "y":  88,
+                   "w":  710,
+                   "h":  495,
+                   "title":  "Create Basic Task Wizard",
+                   "x":  285
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       502,
+                       230
+                   ],
+        "note":  "",
+        "label":  "w2_daily",
+        "file":  "011_w2_daily.png"
+    },
+    {
+        "fg":  {
+                   "y":  88,
+                   "w":  710,
+                   "h":  495,
+                   "title":  "Create Basic Task Wizard",
+                   "x":  285
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       867,
+                       558
+                   ],
+        "note":  "",
+        "label":  "w3",
+        "file":  "012_w3.png"
+    },
+    {
+        "fg":  {
+                   "y":  88,
+                   "w":  710,
+                   "h":  495,
+                   "title":  "Create Basic Task Wizard",
+                   "x":  285
+               },
+        "i":  13,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       867,
+                       558
+                   ],
+        "note":  "",
+        "label":  "w4",
+        "file":  "013_w4.png"
+    },
+    {
+        "fg":  {
+                   "y":  88,
+                   "w":  710,
+                   "h":  495,
+                   "title":  "Create Basic Task Wizard",
+                   "x":  285
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       867,
+                       558
+                   ],
+        "note":  "",
+        "label":  "w5",
+        "file":  "014_w5.png"
+    },
+    {
+        "fg":  {
+                   "y":  88,
+                   "w":  710,
+                   "h":  495,
+                   "title":  "Create Basic Task Wizard",
+                   "x":  285
+               },
+        "i":  15,
+        "rects":  {
+                      "ed":  {
+                                 "y":  239,
+                                 "w":  378,
+                                 "h":  23,
+                                 "name":  "Program/script:",
+                                 "x":  492
+                             }
+                  },
+        "cursor":  [
+                       681,
+                       250
+                   ],
+        "note":  "{\"y\":239,\"w\":378,\"h\":23,\"name\":\"Program/script:\",\"x\":492}",
+        "label":  "w5_path",
+        "file":  "015_w5_path.png"
+    },
+    {
+        "fg":  {
+                   "y":  88,
+                   "w":  710,
+                   "h":  495,
+                   "title":  "Create Basic Task Wizard",
+                   "x":  285
+               },
+        "i":  16,
+        "rects":  {
+                      "op":  {
+                                 "y":  484,
+                                 "w":  330,
+                                 "h":  19,
+                                 "name":  "Open the Properties dialog for this task when I click Finish",
+                                 "x":  486
+                             },
+                      "fin":  {
+                                  "y":  545,
+                                  "w":  74,
+                                  "h":  27,
+                                  "name":  "Finish",
+                                  "x":  830
+                              }
+                  },
+        "cursor":  [
+                       651,
+                       494
+                   ],
+        "note":  "{\"y\":484,\"w\":330,\"h\":19,\"name\":\"Open the Properties dialog for this task when I click Finish\",\"x\":486}",
+        "label":  "w6_open",
+        "file":  "016_w6_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  92,
+                   "w":  646,
+                   "h":  487,
+                   "title":  "Daily maintenance Properties (Local Computer)",
+                   "x":  317
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       867,
+                       558
+                   ],
+        "note":  "",
+        "label":  "p_general",
+        "file":  "017_p_general.png"
+    },
+    {
+        "fg":  {
+                   "y":  92,
+                   "w":  646,
+                   "h":  487,
+                   "title":  "Daily maintenance Properties (Local Computer)",
+                   "x":  317
+               },
+        "i":  18,
+        "rects":  {
+                      "hp":  {
+                                 "y":  468,
+                                 "w":  576,
+                                 "h":  19,
+                                 "name":  "Run with highest privileges ",
+                                 "x":  353
+                             }
+                  },
+        "cursor":  [
+                       641,
+                       478
+                   ],
+        "note":  "{\"y\":468,\"w\":576,\"h\":19,\"name\":\"Run with highest privileges \",\"x\":353}",
+        "label":  "p_general_hp",
+        "file":  "018_p_general_hp.png"
+    },
+    {
+        "fg":  {
+                   "y":  92,
+                   "w":  646,
+                   "h":  487,
+                   "title":  "Daily maintenance Properties (Local Computer)",
+                   "x":  317
+               },
+        "i":  19,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       415,
+                       144
+                   ],
+        "note":  "",
+        "label":  "p_triggers",
+        "file":  "019_p_triggers.png"
+    },
+    {
+        "fg":  {
+                   "y":  92,
+                   "w":  646,
+                   "h":  487,
+                   "title":  "Daily maintenance Properties (Local Computer)",
+                   "x":  317
+               },
+        "i":  20,
+        "rects":  {
+                      "ac":  {
+                                 "y":  310,
+                                 "w":  586,
+                                 "h":  19,
+                                 "name":  "Start the task only if the computer is on AC power",
+                                 "x":  347
+                             }
+                  },
+        "cursor":  [
+                       529,
+                       144
+                   ],
+        "note":  "{\"y\":310,\"w\":586,\"h\":19,\"name\":\"Start the task only if the computer is on AC power\",\"x\":347}",
+        "label":  "p_cond",
+        "file":  "020_p_cond.png"
+    },
+    {
+        "fg":  {
+                   "y":  92,
+                   "w":  646,
+                   "h":  487,
+                   "title":  "Daily maintenance Properties (Local Computer)",
+                   "x":  317
+               },
+        "i":  21,
+        "rects":  {
+                      "ac":  {
+                                 "y":  310,
+                                 "w":  586,
+                                 "h":  19,
+                                 "name":  "Start the task only if the computer is on AC power",
+                                 "x":  347
+                             }
+                  },
+        "cursor":  [
+                       640,
+                       320
+                   ],
+        "note":  "{\"y\":310,\"w\":586,\"h\":19,\"name\":\"Start the task only if the computer is on AC power\",\"x\":347}",
+        "label":  "p_cond_off",
+        "file":  "021_p_cond_off.png"
+    },
+    {
+        "fg":  {
+                   "y":  92,
+                   "w":  646,
+                   "h":  487,
+                   "title":  "Daily maintenance Properties (Local Computer)",
+                   "x":  317
+               },
+        "i":  22,
+        "rects":  {
+                      "ms":  {
+                                 "y":  237,
+                                 "w":  15,
+                                 "h":  32,
+                                 "name":  "Run task as soon as possible after a \u0026scheduled start is missed",
+                                 "x":  347
+                             }
+                  },
+        "cursor":  [
+                       591,
+                       144
+                   ],
+        "note":  "{\"y\":237,\"w\":15,\"h\":32,\"name\":\"Run task as soon as possible after a \\u0026scheduled start is missed\",\"x\":347}",
+        "label":  "p_set",
+        "file":  "022_p_set.png"
+    },
+    {
+        "fg":  {
+                   "y":  92,
+                   "w":  646,
+                   "h":  487,
+                   "title":  "Daily maintenance Properties (Local Computer)",
+                   "x":  317
+               },
+        "i":  23,
+        "rects":  {
+                      "ms":  {
+                                 "y":  237,
+                                 "w":  15,
+                                 "h":  32,
+                                 "name":  "Run task as soon as possible after a \u0026scheduled start is missed",
+                                 "x":  347
+                             }
+                  },
+        "cursor":  [
+                       354,
+                       253
+                   ],
+        "note":  "{\"y\":237,\"w\":15,\"h\":32,\"name\":\"Run task as soon as possible after a \\u0026scheduled start is missed\",\"x\":347}",
+        "label":  "p_set_on",
+        "file":  "023_p_set_on.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Scheduler",
+                   "x":  -8
+               },
+        "i":  24,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       804,
+                       550
+                   ],
+        "note":  "",
+        "label":  "p_ok",
+        "file":  "024_p_ok.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Scheduler",
+                   "x":  -8
+               },
+        "i":  25,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       104,
+                       104
+                   ],
+        "note":  "",
+        "label":  "lib",
+        "file":  "025_lib.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Scheduler",
+                   "x":  -8
+               },
+        "i":  26,
+        "rects":  {
+                      "run":  {
+                                  "y":  119,
+                                  "w":  145,
+                                  "h":  22,
+                                  "name":  "Run",
+                                  "x":  927
+                              },
+                      "row":  {
+                                  "y":  106,
+                                  "w":  1466,
+                                  "h":  19,
+                                  "name":  "Daily maintenance",
+                                  "x":  191
+                              }
+                  },
+        "cursor":  [
+                       924,
+                       116
+                   ],
+        "note":  "{\"y\":119,\"w\":145,\"h\":22,\"name\":\"Run\",\"x\":927}",
+        "label":  "lib_ctx",
+        "file":  "026_lib_ctx.png"
+    },
+    {
+        "fg":  {
+                   "y":  26,
+                   "w":  1129,
+                   "h":  635,
+                   "title":  "C:\\Windows\\SYSTEM32\\cmd.exe",
+                   "x":  18
+               },
+        "i":  27,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       130
+                   ],
+        "note":  "",
+        "label":  "running",
+        "file":  "027_running.png"
+    },
+    {
+        "fg":  {
+                   "y":  148,
+                   "w":  137,
+                   "h":  20,
+                   "title":  "",
+                   "x":  1000
+               },
+        "i":  28,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       130
+                   ],
+        "note":  "",
+        "label":  "lib_after",
+        "file":  "028_lib_after.png"
+    },
+    {
+        "fg":  {
+                   "y":  30,
+                   "w":  1100,
+                   "h":  620,
+                   "title":  "log.txt - Notepad",
+                   "x":  60
+               },
+        "i":  29,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       130
+                   ],
+        "note":  "",
+        "label":  "log",
+        "file":  "029_log.png"
+    },
+    {
+        "fg":  {
+                   "y":  40,
+                   "w":  1000,
+                   "h":  600,
+                   "title":  "IT - File Explorer",
+                   "x":  120
+               },
+        "i":  30,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1000,
+                       130
+                   ],
+        "note":  "",
+        "label":  "folder_after",
+        "file":  "030_folder_after.png"
+    }
+]

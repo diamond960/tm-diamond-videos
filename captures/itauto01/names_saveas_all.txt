@@ -1,0 +1,24 @@
+﻿ControlType.Document | Text Editor | 68,81,1084,538
+ControlType.ScrollBar | Horizontal Scroll Bar | 68,602,1067,17
+ControlType.Button | Back by small amount | 68,602,17,17
+ControlType.Button | Forward by small amount | 1118,602,17,17
+ControlType.ScrollBar | Vertical Scroll Bar | 1135,81,17,521
+ControlType.Button | Back by small amount | 1135,81,17,17
+ControlType.Button | Forward by small amount | 1135,585,17,17
+ControlType.StatusBar | Status Bar | 68,619,1084,23
+ControlType.Edit |   Ln 1, Col 1 | 724,621,138,21
+ControlType.Edit |  100% | 864,621,48,21
+ControlType.Edit |  Windows (CRLF) | 914,621,118,21
+ControlType.Edit |  UTF-8 | 1034,621,102,21
+ControlType.TitleBar | maintenance - Notepad | 68,38,1084,23
+ControlType.MenuBar | System Menu Bar | 68,38,22,22
+ControlType.MenuItem | System | 68,38,22,22
+ControlType.Button | Minimize | 1013,31,47,30
+ControlType.Button | Maximize | 1060,31,46,30
+ControlType.Button | Close | 1106,31,47,30
+ControlType.MenuBar | Application | 68,61,1084,19
+ControlType.MenuItem | File | 68,61,32,19
+ControlType.MenuItem | Edit | 100,61,34,19
+ControlType.MenuItem | Format | 134,61,52,19
+ControlType.MenuItem | View | 186,61,39,19
+ControlType.MenuItem | Help | 225,61,39,19

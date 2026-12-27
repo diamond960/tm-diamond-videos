@@ -1,0 +1,33 @@
+﻿ControlType.TabItem | General | 336,134,52,20
+ControlType.Group | Security options | 344,321,592,175
+ControlType.Text | When running the task, use the following user account:  | 353,346,576,15
+ControlType.Button | Change User or Group... | 784,363,143,25
+ControlType.Text | runneradmin | 353,368,426,17
+ControlType.CheckBox | Do not store password.  The task will only have access to local computer resources. | 373,441,556,19
+ControlType.CheckBox | Run with highest privileges  | 353,468,576,19
+ControlType.RadioButton | Run only when user is logged on | 353,391,576,19
+ControlType.RadioButton | Run whether user is logged on or not | 353,416,576,19
+ControlType.ComboBox | Configure for: | 534,501,402,23
+ControlType.Text | Configure for: | 534,501,402,23
+ControlType.Button | Open | 920,502,15,21
+ControlType.Text | Name: | 344,165,70,20
+ControlType.Text | Configure for: | 447,505,81,17
+ControlType.Edit | Name: | 420,162,516,23
+ControlType.Text | Author: | 344,216,70,15
+ControlType.Text | runnervm8z2it\runneradmin | 420,216,516,15
+ControlType.Text | Description: | 344,240,70,75
+ControlType.Document | Description: | 420,237,516,78
+ControlType.CheckBox | Hidden | 344,503,72,19
+ControlType.Text | Location: | 344,193,70,15
+ControlType.Edit | Location: | 420,191,516,17
+ControlType.TabItem | Triggers | 388,134,54,20
+ControlType.TabItem | Actions | 442,134,52,20
+ControlType.TabItem | Conditions | 494,134,70,20
+ControlType.TabItem | Settings | 564,134,54,20
+ControlType.TabItem | History (disabled) | 618,134,105,20
+ControlType.Button | Cancel | 859,538,87,25
+ControlType.Button | OK | 760,538,87,25
+ControlType.TitleBar | Daily maintenance Properties (Local Computer) | 325,100,630,23
+ControlType.MenuBar | System Menu Bar | 325,100,22,22
+ControlType.MenuItem | System | 325,100,22,22
+ControlType.Button | Close | 922,93,34,30

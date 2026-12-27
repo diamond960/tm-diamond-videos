@@ -1,0 +1,20 @@
+﻿ControlType.Text | Create a Basic Task | 296,194,174,17
+ControlType.Text | Create a Basic Task | 296,320,174,17
+ControlType.Text | Trigger | 296,215,174,17
+ControlType.Text | Finish | 296,299,174,17
+ControlType.Text |     Daily | 296,236,174,17
+ControlType.Text | Finish | 296,278,174,17
+ControlType.Text | Action | 296,257,174,17
+ControlType.Pane | Action | 474,197,510,336
+ControlType.Text | What action do you want the task to perform? | 486,209,480,25
+ControlType.RadioButton | Display a message (deprecated) | 486,309,192,20
+ControlType.RadioButton | Start a program | 486,259,182,19
+ControlType.RadioButton | Send an e-mail (deprecated) | 486,284,192,19
+ControlType.Button | < Back | 740,545,84,27
+ControlType.Button | Next > | 830,545,74,27
+ControlType.Button | Cancel | 910,545,74,27
+ControlType.Pane | Action | 293,119,50,75
+ControlType.Pane | Action | 343,119,644,75
+ControlType.Text | Action | 346,119,555,52
+ControlType.TitleBar | Create Basic Task Wizard | 293,96,694,23
+ControlType.Button | Close | 954,89,34,30
