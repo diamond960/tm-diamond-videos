@@ -12,3 +12,5 @@
 
 ## Thumbnail
 - Always the owner's "pop" style: engine/thumb/pop/README.md (make.py). This replaces every older thumbnail template.
+
+**ALWAYS TWO VIDEOS PER TOPIC (owner 2026-12-27): see the end of LONG_DAILY.md. The Short ends by sending people to the long video on his YouTube.**

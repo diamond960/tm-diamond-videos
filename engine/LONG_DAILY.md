@@ -28,7 +28,11 @@ One long video a day, live 11:00 AM New York (16:00:00Z), about 12 minutes (11:0
 - The channel's own back catalogue is bigger than content/topics.json: check the live titles and descriptions (Windsor get_data) before choosing commands or topics.
 - Keep the final file at 95 MB or less (audio 128k).
 
-- UPLOAD DAYS (owner approved 2026-12-27; one upload a day, each at about 08:04Z by a scheduled message; do NOT upload these yourself): Dec 28 = long/13 v2 (live Dec 28), Dec 29 = long/14 Upwork (live Dec 29), Dec 30 = long/15 Fiverr (live Dec 30), Dec 31 = long/16 Mercor (live Dec 31), Jan 1 = VMware Short (live Jan 1, 7 PM New York). Next free long slot: 2027-01-02T16:00Z, uploaded that morning.
+- UPLOAD DAYS (owner approved 2026-12-27; one upload a day, each at about 08:04Z by a scheduled message; do NOT upload these yourself): Dec 28 = long/13 v2 (live Dec 28), Dec 29 = long/14 Upwork (live Dec 29), Dec 30 = long/15 Fiverr (live Dec 30), Dec 31 = long/16 Mercor (live Dec 31), Jan 1 = VMware Short (live Jan 1, 7 PM New York). Jan 2 = long/17 Lenovo laptop won't power on (owner dropped the topic 2026-12-27; live Jan 2, 11 AM New York). Next free long slot: 2027-01-03T16:00Z, uploaded that morning.
 
 ## Thumbnail
 - Always the owner's "pop" style: engine/thumb/pop/README.md (make.py). This replaces every older thumbnail template.
+
+
+## ALWAYS TWO VIDEOS PER TOPIC (owner 2026-12-27)
+Every topic = one LONG video for YouTube AND one SHORT 9:16 video for Instagram, TikTok and Facebook. The Short is its own complete video (not a cut of the long one), gives real help, and near the end asks people to go to his YouTube (TM Diamond) and watch the long video. Deliver both files with captions; say the Short should be posted after the long one is live.
