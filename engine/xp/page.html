@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(fonts/Anton.ttf)}@font-face{font-family:Mont;src:url(fonts/Montserrat.ttf);font-weight:100 900}@font-face{font-family:JB;src:url(fonts/JetBrainsMono.ttf);font-weight:100 800}
+*{margin:0;box-sizing:border-box}body{width:1920px;height:1080px;overflow:hidden;background:#050811;position:relative}#cv{position:absolute;left:0;top:0}
+#pres{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0;filter:drop-shadow(0 0 26px rgba(0,0,0,.55))}
+#cap{position:absolute;left:0;right:0;bottom:40px;text-align:center;font:900 44px/1.25 Mont;text-transform:uppercase;color:#fff;letter-spacing:.3px}
+#cap b{display:inline-block;padding:9px 28px 10px;border-radius:18px;background:rgba(5,9,20,.74);font-weight:900}#cap .now{color:#FFD60A}
+#tag{position:absolute;left:34px;top:28px;display:flex;align-items:center;gap:12px;font:900 22px Mont;color:#fff;text-shadow:0 2px 10px #000;opacity:.92}#tag i{font-style:normal;width:44px;height:44px;border-radius:11px;background:#FFD60A;color:#111;display:grid;place-items:center;text-shadow:none;font-size:19px}
+#prog{position:absolute;left:0;bottom:0;height:6px;background:#FFD60A}</style></head><body>
+<canvas id="cv" width="1920" height="1080"></canvas><div id="pres"></div><div id="tag"><i>TM</i>TM DIAMOND</div><div id="cap"></div><div id="prog"></div>
+<script src="data.js"></script><script src="lib/d3-array.min.js"></script><script src="lib/d3-geo.min.js"></script><script src="lib/topojson-client.min.js"></script><script src="lib/geo50.js"></script><script src="lib/geo110.js"></script>
+<script src="char.js"></script><script src="act.js"></script><script src="stage.js"></script><script src="scenes.js"></script><script>BOOT()</script></body></html>
