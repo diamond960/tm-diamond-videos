@@ -17,3 +17,4 @@ Lists and other: CMD / PowerShell command lists, IT toolkit, iPhone proxy, iPhon
 - Is Mercor legit / how Nigerians get paid on Mercor (countries, jobs, AI interview, ID, naira payout, fake recruiters): long/16, project engine/tm_render/projects/mercor16, made 2026-12-26, goes live 2026-12-31
 
 - Automate daily IT maintenance (one .bat file + Task Scheduler: temp, Defender update + quick scan, free space log, AC power tick): Short n=37, project engine/tm_render/projects/itauto, made 2026-12-27
+Laptop repair by brand: Lenovo laptop won't turn on / power drain / reset hole / Novo button / black screen (long/17 + Short, 2026-12-27).
