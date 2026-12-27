@@ -1,0 +1,13 @@
+@echo off
+echo ==== %date% %time% ==== >> C:\IT\log.txt
+
+rem 1. Clear temp files
+del /q /f /s "%TEMP%\*" >nul 2>&1
+
+rem 2. Update the antivirus, then quick scan
+cd /d "%ProgramFiles%\Windows Defender"
+MpCmdRun.exe -SignatureUpdate >> C:\IT\log.txt
+MpCmdRun.exe -Scan -ScanType 1 >> C:\IT\log.txt
+
+rem 3. Write down the free space
+fsutil volume diskfree C: >> C:\IT\log.txt

@@ -906,6 +906,38 @@
    ],
    "version": "v2 retention 2026-12-26 (replaces the 114 s cut)",
    "publish_at": "2026-12-31T00:00:00Z"
+  },
+  {
+   "n": 37,
+   "title": "Make Your PC Clean Itself Every Day (Task Scheduler) #shorts",
+   "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/ba335966-a197-4463-9688-6407ebae4292.mp4",
+   "thumbnail_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/1b7b0fd0-4440-4f89-8da4-b8124bab5226.jpg",
+   "status": "upload_pending (Windsor 1 upload a day; long videos first)",
+   "date": null,
+   "video_id": null,
+   "url": null,
+   "project": "engine/tm_render/projects/itauto",
+   "captures": [
+    "captures/itauto01",
+    "captures/itauto02"
+   ],
+   "length_s": 92.6,
+   "description": "How to automate daily IT maintenance on Windows 11 with one small file and Task Scheduler. No extra apps.\n\n1. Make a folder: C:\\IT\n2. Open this file, copy all the lines, and paste them in Notepad:\nhttps://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/03afef0e-e4d7-42e0-bebf-6bdcf7804a8c.txt\n3. File → Save As → C:\\IT → name: maintenance.bat → Save as type: All Files → Save\n4. Windows key → Task Scheduler → Create Basic Task → Daily → pick a time → Start a program → Browse → maintenance.bat → tick \"Open the Properties dialog\" → Finish\n5. General: tick \"Run with highest privileges\"\n6. Conditions: untick \"Start the task only if the computer is on AC power\"\n7. Settings: tick \"Run task as soon as possible after a scheduled start is missed\" → OK\n8. Task Scheduler Library → right-click your task → Run. Then open C:\\IT\\log.txt\n\nGood to know: save your work in other apps first, because step 1 of the file clears temp files. Another antivirus installed? Windows Defender may be off, so delete the lines under number 2.\n\nMore PC tips on TM_Diamond.\n\n#windows11 #itsupport #taskscheduler\n",
+   "tags": [
+    "automate it maintenance",
+    "automate daily maintenance windows 11",
+    "task scheduler windows 11",
+    "how to use task scheduler",
+    "batch file",
+    "windows maintenance script",
+    "automate windows tasks",
+    "it support",
+    "clean pc automatically",
+    "windows defender scan command",
+    "windows 11 tips",
+    "command prompt"
+   ],
+   "version": "v1 2026-12-27"
   }
  ]
 }
