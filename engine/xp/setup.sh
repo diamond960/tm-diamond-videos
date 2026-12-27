@@ -6,3 +6,11 @@ a=json.load(open('act.json')); json.dump
 open(R+'data.js','w').write('var TLD=%s,FEATD=%s,SCD=%s;window.ACT_OVERRIDE=%s;'%(open(R+'timeline_fixed.json').read(),open(R+'feat.json').read(),open('scene.json').read(),json.dumps(a)))
 P
 echo SETUP
+cp $X/common.js render/
+if [ -n "$VERT" ]; then python3 - <<'P'
+p='render/index.html';s=open(p).read()
+s=s.replace('width:1920px;height:1080px','width:1080px;height:1920px').replace('width="1920" height="1080"','width="1080" height="1920"').replace('</style>','#cap{bottom:auto;top:1046px;font-size:46px}#tag{left:0;right:0;justify-content:center;top:46px;font-size:28px}#prog{height:9px;bottom:auto;top:0}</style><script>window.VPORT=[1080,1920]</script>')
+open(p,'w').write(s)
+P
+fi
+echo READY
