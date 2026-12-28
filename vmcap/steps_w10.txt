@@ -1,0 +1,15 @@
+def boot(): 
+    for i in range(16): key('ret', w=.6)
+def bootf8():
+    for i in range(9): key('ret', w=.6); 
+    for i in range(60): key('f8', w=.12)
+boot()
+for i in range(6): time.sleep(8)
+shot('boot'); key('shift', 'f10'); time.sleep(3); shot('cmd')
+typ('X:\\sources\\recovery\\recenv.exe'); key('ret'); time.sleep(7); shot('rec')
+key('ret'); time.sleep(3); shot('opt'); key('ret'); time.sleep(3); shot('adv')
+key('tab'); shot('adv'); key('down'); shot('adv')
+cmd('human-monitor-command', **{'command-line': 'nmi'})
+for i in range(24): shot('crash'); time.sleep(.7)
+cmd('system_reset'); time.sleep(1); bootf8()
+for i in range(10): shot('f8'); time.sleep(2)

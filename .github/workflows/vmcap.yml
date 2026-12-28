@@ -1,14 +1,15 @@
 name: Capture real Windows recovery and crash screens (VM)
 on:
   push:
-    paths: ['vmcap/*.py']
+    paths: ['vmcap/*']
 permissions:
   contents: write
-concurrency: { group: vmcap, cancel-in-progress: true }
+concurrency: { group: vmcap, cancel-in-progress: false }
 jobs:
   vm:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
+    strategy: { fail-fast: false, matrix: { v: [w10, w11] } }
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 5, sparse-checkout: "vmcap\n" }
@@ -19,13 +20,13 @@ jobs:
           sudo apt-get update -qq; sudo apt-get install -y -qq qemu-system-x86 ovmf qemu-utils imagemagick > /dev/null; ls -la /dev/kvm; df -h / /mnt
       - name: Windows installation media (Microsoft evaluation download, only its built-in repair tools are used)
         run: |
-          curl -fSL --retry 3 -o win.iso "$(cat vmcap/iso.txt)" -sS -w '%{http_code} %{size_download} %{url_effective}\n'; ls -la win.iso
+          curl -fSL --retry 3 -o win.iso "$(cat vmcap/${{ matrix.v }}.txt)" -sS -w '%{http_code} %{size_download} %{url_effective}\n'; ls -la win.iso
       - name: Run
-        run: python3 vmcap/run.py
+        run: python3 vmcap/run.py ${{ matrix.v }}
       - name: Commit
         if: always()
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git sparse-checkout add captures/vm || true; mkdir -p captures/vm; cp -r out/* captures/vm/ || true
-          git add -A captures/vm; git diff --cached --quiet && exit 0
+          git sparse-checkout add captures/vm_${{ matrix.v }} || true; mkdir -p captures/vm_${{ matrix.v }}; cp -r out/* captures/vm_${{ matrix.v }}/ || true
+          git add -A captures/vm_${{ matrix.v }}; git diff --cached --quiet && exit 0
           git commit -qm "Real Windows recovery screens"; for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep 7; done

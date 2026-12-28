@@ -1,4 +1,4 @@
-import subprocess, socket, json, time, os, shutil
+import sys, subprocess, socket, json, time, os, shutil
 os.makedirs('out', exist_ok=True); T0 = time.time()
 subprocess.run('qemu-img create -f qcow2 d.qcow2 40G; cp /usr/share/OVMF/OVMF_VARS_4M.fd vars.fd', shell=True)
 q = subprocess.Popen('qemu-system-x86_64 -machine q35 -accel kvm -cpu host -smp 4 -m 8G -drive if=pflash,format=raw,readonly=on,file=/usr/share/OVMF/OVMF_CODE_4M.fd -drive if=pflash,format=raw,file=vars.fd -device VGA,edid=on,xres=1280,yres=720,vgamem_mb=64 -device qemu-xhci -device usb-tablet -device usb-kbd -device ahci,id=a -drive id=cd,if=none,media=cdrom,file=win.iso -device ide-cd,drive=cd,bus=a.0,bootindex=0 -drive id=hd,if=none,file=d.qcow2 -device ide-hd,drive=hd,bus=a.1 -nic none -display none -qmp unix:q.sock,server=on,wait=off'.split())
@@ -29,5 +29,5 @@ def click(x, y, w=1.0):
     ev({'type': 'abs', 'data': {'axis': 'x', 'value': int(x / 1280 * 32767)}}, {'type': 'abs', 'data': {'axis': 'y', 'value': int(y / 720 * 32767)}}); time.sleep(.15)
     for d in (True, False): ev({'type': 'btn', 'data': {'down': d, 'button': 'left'}}); time.sleep(.1)
     time.sleep(w)
-exec(open('vmcap/steps.txt').read())
+exec(open('vmcap/steps_%s.txt' % sys.argv[1]).read())
 q.kill()
