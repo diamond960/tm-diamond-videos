@@ -1,0 +1,51 @@
+﻿ControlType.Window | Settings | 1024,21,188,32
+ControlType.Button | Minimize Settings | 1074,21,46,32
+ControlType.Button | Maximize Settings | 1120,21,46,32
+ControlType.Button | Close Settings | 1166,21,46,32
+ControlType.Window | Settings | 68,21,1144,631
+ControlType.Text | Settings | 118,37,906,16
+ControlType.Edit | Search box, Find a setting | 382,29,516,32
+ControlType.Button | Back | 72,27,40,36
+ControlType.Button | runneradmin Local Account | 73,70,290,75
+ControlType.Image | User profile picture | 84,78,60,60
+ControlType.Text | runneradmin | 156,91,83,19
+ControlType.Text | Local Account | 156,110,83,16
+ControlType.ListItem | System | 84,164,280,36
+ControlType.ListItem | Bluetooth & devices | 84,204,280,36
+ControlType.ListItem | Network & internet | 84,244,280,36
+ControlType.ListItem | Personalization | 84,284,280,36
+ControlType.ListItem | Apps | 84,324,280,36
+ControlType.ListItem | Accounts | 84,364,280,36
+ControlType.ListItem | Time & language | 84,404,280,36
+ControlType.ListItem | Accessibility | 84,444,280,36
+ControlType.ListItem | Privacy & security | 84,484,280,36
+ControlType.ListItem | Windows Update | 84,524,280,36
+ControlType.Button | Windows Update | 393,75,218,38
+ControlType.Text | Windows Update | 393,75,218,38
+ControlType.Text | You're up to date | 508,158,524,24
+ControlType.Text | Last checked: ‎12/‎14/‎2026, ‏‎2:34 AM 
+ | 508,182,524,20
+ControlType.Button | Check for updates | 1052,173,136,32
+ControlType.Group | More options | 394,242,794,385
+ControlType.Text | More options | 394,242,794,19
+ControlType.Text | Get the latest updates as soon as they're available | 453,286,308,19
+ControlType.Hyperlink | Be among the first to get the latest non-security updates, fixes, and improvements as they roll out. Learn more | 988,306,64,18
+ControlType.Text | Learn more | 989,307,62,16
+ControlType.Button | Get the latest updates as soon as they're available | 1099,284,72,40
+ControlType.Group | Pause updates | 394,342,794,69
+ControlType.Text | Pause updates | 453,367,90,19
+ControlType.SplitButton | Pause for 1 week | 1011,362,160,30
+ControlType.Group | Update history | 394,414,794,69
+ControlType.Text | Update history | 453,439,91,19
+ControlType.Button | Update history | 1147,433,32,32
+ControlType.Group | Advanced options | 394,486,794,69
+ControlType.Text | Advanced options | 453,503,112,19
+ControlType.Text | Delivery optimization, optional updates, active hours, other update settings | 453,522,408,16
+ControlType.Button | Advanced options | 1147,505,32,32
+ControlType.Group | Windows Insider Program | 394,558,794,69
+ControlType.Text | Windows Insider Program | 453,575,160,19
+ControlType.Text | Get preview builds of Windows to share feedback on new features and updates | 453,594,429,16
+ControlType.Button | Windows Insider Program | 1147,577,32,32
+ControlType.TitleBar | Settings | 68,28,1144,23
+ControlType.MenuBar | System Menu Bar | 68,28,22,22
+ControlType.MenuItem | System | 68,28,22,22

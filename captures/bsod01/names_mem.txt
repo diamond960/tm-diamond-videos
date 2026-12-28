@@ -1,0 +1,10 @@
+﻿ControlType.Image | MainInstructionIcon | 437,178,32,32
+ControlType.Text | Check your computer for memory problems | 479,178,306,21
+ControlType.Text | Memory problems can cause your computer to lose information or stop working.  | 479,214,348,30
+ControlType.Button | Restart now and check for problems (recommended) | 479,259,348,93
+ControlType.Button | Check for problems the next time I start my computer | 479,352,348,62
+ControlType.Button | Cancel | 755,433,72,23
+ControlType.TitleBar | Windows Memory Diagnostic | 427,145,410,23
+ControlType.MenuBar | System Menu Bar | 427,145,22,22
+ControlType.MenuItem | System | 427,145,22,22
+ControlType.Button | Close | 804,138,34,30

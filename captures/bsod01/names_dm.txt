@@ -1,0 +1,45 @@
+﻿ControlType.Window | Device Manager | 160,82,960,568
+ControlType.Pane | Console Embedded Window | 168,113,944,506
+ControlType.Tree | Computer | 170,115,940,502
+ControlType.TreeItem | runnervm8z2it | 211,115,80,18
+ControlType.TreeItem | Computer | 230,133,58,18
+ControlType.TreeItem | Disk drives | 230,151,60,18
+ControlType.TreeItem | Display adapters | 230,169,90,18
+ControlType.TreeItem | Human Interface Devices | 230,187,136,18
+ControlType.TreeItem | Keyboards | 230,205,59,18
+ControlType.TreeItem | Mice and other pointing devices | 230,223,174,18
+ControlType.TreeItem | Monitors | 230,241,52,18
+ControlType.TreeItem | Network adapters | 230,259,97,18
+ControlType.TreeItem | Other devices | 230,277,76,18
+ControlType.TreeItem | Unknown device | 249,295,92,18
+ControlType.TreeItem | Portable Devices | 230,313,91,18
+ControlType.TreeItem | Ports (COM & LPT) | 230,331,106,18
+ControlType.TreeItem | Print queues | 230,349,70,18
+ControlType.TreeItem | Processors | 230,367,60,18
+ControlType.TreeItem | Software components | 230,385,120,18
+ControlType.TreeItem | Software devices | 230,403,92,18
+ControlType.TreeItem | Storage controllers | 230,421,103,18
+ControlType.TreeItem | System devices | 230,439,84,18
+ControlType.List | Console Embedded Window Results | 363,113,380,202
+ControlType.Header | Console Embedded Results Header | 365,115,376,24
+ControlType.TitleBar | Device Manager | 168,90,944,23
+ControlType.Button | Minimize | 168,61,19,19
+ControlType.Button | Restore | 187,61,19,19
+ControlType.Button | Close | 206,61,19,19
+ControlType.MenuItem | File | 170,61,34,22
+ControlType.MenuItem | Action | 204,61,51,22
+ControlType.MenuItem | View | 255,61,41,22
+ControlType.MenuItem | Help | 296,61,41,22
+ControlType.Button | Back | 170,85,23,22
+ControlType.Button | Forward | 193,85,23,22
+ControlType.Button | Show/Hide Console Tree | 224,85,23,22
+ControlType.Button | Help | 255,85,23,22
+ControlType.Button | Show/Hide Action Pane | 278,85,23,22
+ControlType.Button | Add drivers | 309,85,23,22
+ControlType.Button | Scan for hardware changes | 340,85,23,22
+ControlType.TitleBar | Device Manager | 168,38,944,23
+ControlType.MenuBar | System Menu Bar | 168,38,22,22
+ControlType.MenuItem | System | 168,38,22,22
+ControlType.Button | Minimize | 973,31,47,30
+ControlType.Button | Maximize | 1020,31,46,30
+ControlType.Button | Close | 1066,31,47,30

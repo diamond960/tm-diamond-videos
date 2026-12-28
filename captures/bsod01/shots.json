@@ -1,0 +1,911 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "desk",
+        "file":  "001_desk.png"
+    },
+    {
+        "fg":  {
+                   "y":  20,
+                   "w":  1160,
+                   "h":  640,
+                   "title":  "Settings",
+                   "x":  60
+               },
+        "i":  2,
+        "rects":  {
+                      "hit":  {
+                                  "y":  173,
+                                  "w":  136,
+                                  "h":  32,
+                                  "name":  "Check for updates",
+                                  "x":  1052
+                              }
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "wu",
+        "file":  "002_wu.png"
+    },
+    {
+        "fg":  {
+                   "y":  20,
+                   "w":  1160,
+                   "h":  640,
+                   "title":  "Settings",
+                   "x":  60
+               },
+        "i":  3,
+        "rects":  {
+                      "hit":  {
+                                  "y":  75,
+                                  "w":  189,
+                                  "h":  38,
+                                  "name":  "Update history",
+                                  "x":  653
+                              }
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "wuh",
+        "file":  "003_wuh.png"
+    },
+    {
+        "fg":  {
+                   "y":  20,
+                   "w":  1160,
+                   "h":  640,
+                   "title":  "Settings",
+                   "x":  60
+               },
+        "i":  4,
+        "rects":  {
+                      "hit":  {
+                                  "y":  330,
+                                  "w":  130,
+                                  "h":  32,
+                                  "name":  "Restart now",
+                                  "x":  1041
+                              }
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "rec",
+        "file":  "004_rec.png"
+    },
+    {
+        "fg":  {
+                   "y":  20,
+                   "w":  1160,
+                   "h":  640,
+                   "title":  "Settings",
+                   "x":  60
+               },
+        "i":  5,
+        "rects":  {
+                      "hit":  {
+                                  "y":  330,
+                                  "w":  130,
+                                  "h":  32,
+                                  "name":  "Restart now",
+                                  "x":  1041
+                              }
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "rec2",
+        "file":  "005_rec2.png"
+    },
+    {
+        "fg":  {
+                   "y":  20,
+                   "w":  1160,
+                   "h":  640,
+                   "title":  "Settings",
+                   "x":  60
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "wuh_end",
+        "file":  "006_wuh_end.png"
+    },
+    {
+        "fg":  {
+                   "y":  20,
+                   "w":  1160,
+                   "h":  640,
+                   "title":  "Settings",
+                   "x":  60
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       791,
+                       246
+                   ],
+        "note":  "",
+        "label":  "wu_uninstall",
+        "file":  "007_wu_uninstall.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  8,
+        "rects":  {
+                      "dm":  null
+                  },
+        "cursor":  [
+                       791,
+                       246
+                   ],
+        "note":  "",
+        "label":  "winx",
+        "file":  "008_winx.png"
+    },
+    {
+        "fg":  {
+                   "y":  30,
+                   "w":  960,
+                   "h":  620,
+                   "title":  "Device Manager",
+                   "x":  160
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       791,
+                       246
+                   ],
+        "note":  "",
+        "label":  "dm",
+        "file":  "009_dm.png"
+    },
+    {
+        "fg":  {
+                   "y":  30,
+                   "w":  960,
+                   "h":  620,
+                   "title":  "Device Manager",
+                   "x":  160
+               },
+        "i":  10,
+        "rects":  {
+                      "dev":  {
+                                  "y":  187,
+                                  "w":  135,
+                                  "h":  18,
+                                  "name":  "Microsoft Hyper-V Video",
+                                  "x":  249
+                              }
+                  },
+        "cursor":  [
+                       275,
+                       178
+                   ],
+        "note":  "",
+        "label":  "dm_open",
+        "file":  "010_dm_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  30,
+                   "w":  960,
+                   "h":  620,
+                   "title":  "Device Manager",
+                   "x":  160
+               },
+        "i":  11,
+        "rects":  {
+                      "upd":  {
+                                  "y":  199,
+                                  "w":  234,
+                                  "h":  22,
+                                  "name":  "Update driver",
+                                  "x":  319
+                              },
+                      "uni":  {
+                                  "y":  243,
+                                  "w":  234,
+                                  "h":  22,
+                                  "name":  "Uninstall device",
+                                  "x":  319
+                              }
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "dm_menu",
+        "file":  "011_dm_menu.png"
+    },
+    {
+        "fg":  {
+                   "y":  109,
+                   "w":  414,
+                   "h":  462,
+                   "title":  "Microsoft Hyper-V Video Properties",
+                   "x":  433
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "dm_prop",
+        "file":  "012_dm_prop.png"
+    },
+    {
+        "fg":  {
+                   "y":  109,
+                   "w":  414,
+                   "h":  462,
+                   "title":  "Microsoft Hyper-V Video Properties",
+                   "x":  433
+               },
+        "i":  13,
+        "rects":  {
+                      "roll":  {
+                                   "y":  406,
+                                   "w":  105,
+                                   "h":  24,
+                                   "name":  "Roll Back Driver",
+                                   "x":  462
+                               }
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "dm_driver",
+        "file":  "013_dm_driver.png"
+    },
+    {
+        "fg":  {
+                   "y":  137,
+                   "w":  426,
+                   "h":  336,
+                   "title":  "Windows Memory Diagnostic",
+                   "x":  419
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "mem",
+        "file":  "014_mem.png"
+    },
+    {
+        "fg":  {
+                   "y":  46,
+                   "w":  800,
+                   "h":  600,
+                   "title":  "Reliability Monitor",
+                   "x":  250
+               },
+        "i":  15,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "rel",
+        "file":  "015_rel.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  16,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:w",
+        "label":  "ms_type",
+        "file":  "016_ms_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:i",
+        "label":  "ms_type",
+        "file":  "017_ms_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  18,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:n",
+        "label":  "ms_type",
+        "file":  "018_ms_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  19,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:d",
+        "label":  "ms_type",
+        "file":  "019_ms_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  20,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:o",
+        "label":  "ms_type",
+        "file":  "020_ms_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  21,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:w",
+        "label":  "ms_type",
+        "file":  "021_ms_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  22,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:s",
+        "label":  "ms_type",
+        "file":  "022_ms_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  23,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed: ",
+        "label":  "ms_type",
+        "file":  "023_ms_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  24,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:m",
+        "label":  "ms_type",
+        "file":  "024_ms_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  25,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:e",
+        "label":  "ms_type",
+        "file":  "025_ms_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  26,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:m",
+        "label":  "ms_type",
+        "file":  "026_ms_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  27,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:o",
+        "label":  "ms_type",
+        "file":  "027_ms_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  28,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:r",
+        "label":  "ms_type",
+        "file":  "028_ms_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  29,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:y",
+        "label":  "ms_type",
+        "file":  "029_ms_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  30,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "ms_found",
+        "file":  "030_ms_found.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Troubleshooting Windows unexpected restarts and stop code errors | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  31,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "ms_100",
+        "file":  "031_ms_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Troubleshooting Windows unexpected restarts and stop code errors | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  32,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "ms_pg1",
+        "file":  "032_ms_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Troubleshooting Windows unexpected restarts and stop code errors | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  33,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "ms_pg2",
+        "file":  "033_ms_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Troubleshooting Windows unexpected restarts and stop code errors | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  34,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "ms_pg3",
+        "file":  "034_ms_pg3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Troubleshooting Windows unexpected restarts and stop code errors | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  35,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "ms_pg4",
+        "file":  "035_ms_pg4.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Troubleshooting Windows unexpected restarts and stop code errors | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  36,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "ms_pg5",
+        "file":  "036_ms_pg5.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  37,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "find:24H2 and later",
+        "label":  "ms_new",
+        "file":  "037_ms_new.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Troubleshooting Windows unexpected restarts and stop code errors | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  38,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "ms_new_clean",
+        "file":  "038_ms_new_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  39,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "find:23H2 and older",
+        "label":  "ms_old",
+        "file":  "039_ms_old.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Troubleshooting Windows unexpected restarts and stop code errors | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  40,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "ms_old_clean",
+        "file":  "040_ms_old_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Find your BitLocker recovery key | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  41,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "bl_100",
+        "file":  "041_bl_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  42,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "find:aka.ms/myrecoverykey",
+        "label":  "bl_key",
+        "file":  "042_bl_key.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Find your BitLocker recovery key | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  43,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "bl_key_clean",
+        "file":  "043_bl_key_clean.png"
+    }
+]

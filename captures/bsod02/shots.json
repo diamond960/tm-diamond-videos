@@ -1,0 +1,2288 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "adm_desktop",
+        "file":  "001_adm_desktop.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "adm_start",
+        "file":  "002_adm_start.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:c",
+        "label":  "adm_search_type",
+        "file":  "003_adm_search_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:o",
+        "label":  "adm_search_type",
+        "file":  "004_adm_search_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:m",
+        "label":  "adm_search_type",
+        "file":  "005_adm_search_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:m",
+        "label":  "adm_search_type",
+        "file":  "006_adm_search_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:a",
+        "label":  "adm_search_type",
+        "file":  "007_adm_search_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:n",
+        "label":  "adm_search_type",
+        "file":  "008_adm_search_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:d",
+        "label":  "adm_search_type",
+        "file":  "009_adm_search_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  10,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed: ",
+        "label":  "adm_search_type",
+        "file":  "010_adm_search_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:p",
+        "label":  "adm_search_type",
+        "file":  "011_adm_search_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:r",
+        "label":  "adm_search_type",
+        "file":  "012_adm_search_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  13,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:o",
+        "label":  "adm_search_type",
+        "file":  "013_adm_search_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:m",
+        "label":  "adm_search_type",
+        "file":  "014_adm_search_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  15,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:p",
+        "label":  "adm_search_type",
+        "file":  "015_adm_search_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  16,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "typed:t",
+        "label":  "adm_search_type",
+        "file":  "016_adm_search_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       316,
+                       196
+                   ],
+        "note":  "",
+        "label":  "adm_search",
+        "file":  "017_adm_search.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  18,
+        "rects":  {
+                      "runas":  {
+                                    "y":  409,
+                                    "w":  180,
+                                    "h":  26,
+                                    "name":  "fallback position",
+                                    "x":  640
+                                }
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "",
+        "label":  "adm_hover",
+        "file":  "018_adm_hover.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  19,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "",
+        "label":  "adm_open_small",
+        "file":  "019_adm_open_small.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  20,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "",
+        "label":  "adm_open",
+        "file":  "020_adm_open.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  21,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "",
+        "label":  "dism_clean",
+        "file":  "021_dism_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  22,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:D",
+        "label":  "dism_type",
+        "file":  "022_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  23,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:I",
+        "label":  "dism_type",
+        "file":  "023_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  24,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:S",
+        "label":  "dism_type",
+        "file":  "024_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  25,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:M",
+        "label":  "dism_type",
+        "file":  "025_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  26,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed: ",
+        "label":  "dism_type",
+        "file":  "026_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  27,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:/",
+        "label":  "dism_type",
+        "file":  "027_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  28,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:O",
+        "label":  "dism_type",
+        "file":  "028_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  29,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:n",
+        "label":  "dism_type",
+        "file":  "029_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  30,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:l",
+        "label":  "dism_type",
+        "file":  "030_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  31,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:i",
+        "label":  "dism_type",
+        "file":  "031_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  32,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:n",
+        "label":  "dism_type",
+        "file":  "032_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  33,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:e",
+        "label":  "dism_type",
+        "file":  "033_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  34,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed: ",
+        "label":  "dism_type",
+        "file":  "034_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  35,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:/",
+        "label":  "dism_type",
+        "file":  "035_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  36,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:C",
+        "label":  "dism_type",
+        "file":  "036_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  37,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:l",
+        "label":  "dism_type",
+        "file":  "037_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  38,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:e",
+        "label":  "dism_type",
+        "file":  "038_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  39,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:a",
+        "label":  "dism_type",
+        "file":  "039_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  40,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:n",
+        "label":  "dism_type",
+        "file":  "040_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  41,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:u",
+        "label":  "dism_type",
+        "file":  "041_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  42,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:p",
+        "label":  "dism_type",
+        "file":  "042_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  43,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:-",
+        "label":  "dism_type",
+        "file":  "043_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  44,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:I",
+        "label":  "dism_type",
+        "file":  "044_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  45,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:m",
+        "label":  "dism_type",
+        "file":  "045_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  46,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:a",
+        "label":  "dism_type",
+        "file":  "046_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  47,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:g",
+        "label":  "dism_type",
+        "file":  "047_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  48,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:e",
+        "label":  "dism_type",
+        "file":  "048_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  49,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed: ",
+        "label":  "dism_type",
+        "file":  "049_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  50,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:/",
+        "label":  "dism_type",
+        "file":  "050_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  51,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:R",
+        "label":  "dism_type",
+        "file":  "051_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  52,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:e",
+        "label":  "dism_type",
+        "file":  "052_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  53,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:s",
+        "label":  "dism_type",
+        "file":  "053_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  54,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:t",
+        "label":  "dism_type",
+        "file":  "054_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  55,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:o",
+        "label":  "dism_type",
+        "file":  "055_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  56,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:r",
+        "label":  "dism_type",
+        "file":  "056_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  57,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:e",
+        "label":  "dism_type",
+        "file":  "057_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  58,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:H",
+        "label":  "dism_type",
+        "file":  "058_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  59,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:e",
+        "label":  "dism_type",
+        "file":  "059_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  60,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:a",
+        "label":  "dism_type",
+        "file":  "060_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  61,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:l",
+        "label":  "dism_type",
+        "file":  "061_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  62,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:t",
+        "label":  "dism_type",
+        "file":  "062_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  63,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:h",
+        "label":  "dism_type",
+        "file":  "063_dism_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - DISM  /Online /Cleanup-Image /RestoreHealth",
+                   "x":  -8
+               },
+        "i":  64,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=2",
+        "label":  "dism_run",
+        "file":  "064_dism_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - DISM  /Online /Cleanup-Image /RestoreHealth",
+                   "x":  -8
+               },
+        "i":  65,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=6",
+        "label":  "dism_run",
+        "file":  "065_dism_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - DISM  /Online /Cleanup-Image /RestoreHealth",
+                   "x":  -8
+               },
+        "i":  66,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=12",
+        "label":  "dism_run",
+        "file":  "066_dism_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - DISM  /Online /Cleanup-Image /RestoreHealth",
+                   "x":  -8
+               },
+        "i":  67,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=25",
+        "label":  "dism_run",
+        "file":  "067_dism_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - DISM  /Online /Cleanup-Image /RestoreHealth",
+                   "x":  -8
+               },
+        "i":  68,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=45",
+        "label":  "dism_run",
+        "file":  "068_dism_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - DISM  /Online /Cleanup-Image /RestoreHealth",
+                   "x":  -8
+               },
+        "i":  69,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=70",
+        "label":  "dism_run",
+        "file":  "069_dism_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - DISM  /Online /Cleanup-Image /RestoreHealth",
+                   "x":  -8
+               },
+        "i":  70,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=100",
+        "label":  "dism_run",
+        "file":  "070_dism_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - DISM  /Online /Cleanup-Image /RestoreHealth",
+                   "x":  -8
+               },
+        "i":  71,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=150",
+        "label":  "dism_run",
+        "file":  "071_dism_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - DISM  /Online /Cleanup-Image /RestoreHealth",
+                   "x":  -8
+               },
+        "i":  72,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=220",
+        "label":  "dism_run",
+        "file":  "072_dism_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - DISM  /Online /Cleanup-Image /RestoreHealth",
+                   "x":  -8
+               },
+        "i":  73,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=300",
+        "label":  "dism_run",
+        "file":  "073_dism_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  74,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "",
+        "label":  "dism_result",
+        "file":  "074_dism_result.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  75,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:s",
+        "label":  "sfc_type",
+        "file":  "075_sfc_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  76,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:f",
+        "label":  "sfc_type",
+        "file":  "076_sfc_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  77,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:c",
+        "label":  "sfc_type",
+        "file":  "077_sfc_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  78,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed: ",
+        "label":  "sfc_type",
+        "file":  "078_sfc_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  79,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:/",
+        "label":  "sfc_type",
+        "file":  "079_sfc_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  80,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:s",
+        "label":  "sfc_type",
+        "file":  "080_sfc_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  81,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:c",
+        "label":  "sfc_type",
+        "file":  "081_sfc_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  82,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:a",
+        "label":  "sfc_type",
+        "file":  "082_sfc_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  83,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:n",
+        "label":  "sfc_type",
+        "file":  "083_sfc_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  84,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:n",
+        "label":  "sfc_type",
+        "file":  "084_sfc_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  85,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:o",
+        "label":  "sfc_type",
+        "file":  "085_sfc_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  86,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:w",
+        "label":  "sfc_type",
+        "file":  "086_sfc_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - sfc  /scannow",
+                   "x":  -8
+               },
+        "i":  87,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=3",
+        "label":  "sfc_run",
+        "file":  "087_sfc_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - sfc  /scannow",
+                   "x":  -8
+               },
+        "i":  88,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=8",
+        "label":  "sfc_run",
+        "file":  "088_sfc_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - sfc  /scannow",
+                   "x":  -8
+               },
+        "i":  89,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=20",
+        "label":  "sfc_run",
+        "file":  "089_sfc_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - sfc  /scannow",
+                   "x":  -8
+               },
+        "i":  90,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=45",
+        "label":  "sfc_run",
+        "file":  "090_sfc_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  91,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "",
+        "label":  "sfc_result",
+        "file":  "091_sfc_result.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  92,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:c",
+        "label":  "chk_type",
+        "file":  "092_chk_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  93,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:h",
+        "label":  "chk_type",
+        "file":  "093_chk_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  94,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:k",
+        "label":  "chk_type",
+        "file":  "094_chk_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  95,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:d",
+        "label":  "chk_type",
+        "file":  "095_chk_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  96,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:s",
+        "label":  "chk_type",
+        "file":  "096_chk_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  97,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:k",
+        "label":  "chk_type",
+        "file":  "097_chk_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  98,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed: ",
+        "label":  "chk_type",
+        "file":  "098_chk_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  99,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:C",
+        "label":  "chk_type",
+        "file":  "099_chk_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  100,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed::",
+        "label":  "chk_type",
+        "file":  "100_chk_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  101,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed: ",
+        "label":  "chk_type",
+        "file":  "101_chk_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  102,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:/",
+        "label":  "chk_type",
+        "file":  "102_chk_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  103,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:s",
+        "label":  "chk_type",
+        "file":  "103_chk_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  104,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:c",
+        "label":  "chk_type",
+        "file":  "104_chk_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  105,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:a",
+        "label":  "chk_type",
+        "file":  "105_chk_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  106,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "typed:n",
+        "label":  "chk_type",
+        "file":  "106_chk_type.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - chkdsk  C: /scan",
+                   "x":  -8
+               },
+        "i":  107,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=2",
+        "label":  "chk_run",
+        "file":  "107_chk_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - chkdsk  C: /scan",
+                   "x":  -8
+               },
+        "i":  108,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=6",
+        "label":  "chk_run",
+        "file":  "108_chk_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - chkdsk  C: /scan",
+                   "x":  -8
+               },
+        "i":  109,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=12",
+        "label":  "chk_run",
+        "file":  "109_chk_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - chkdsk  C: /scan",
+                   "x":  -8
+               },
+        "i":  110,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=25",
+        "label":  "chk_run",
+        "file":  "110_chk_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - chkdsk  C: /scan",
+                   "x":  -8
+               },
+        "i":  111,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=50",
+        "label":  "chk_run",
+        "file":  "111_chk_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - chkdsk  C: /scan",
+                   "x":  -8
+               },
+        "i":  112,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=100",
+        "label":  "chk_run",
+        "file":  "112_chk_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt - chkdsk  C: /scan",
+                   "x":  -8
+               },
+        "i":  113,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "t=200",
+        "label":  "chk_run",
+        "file":  "113_chk_run.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Administrator: Command Prompt",
+                   "x":  -8
+               },
+        "i":  114,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       730,
+                       422
+                   ],
+        "note":  "",
+        "label":  "chk_result",
+        "file":  "114_chk_result.png"
+    }
+]

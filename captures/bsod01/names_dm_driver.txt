@@ -1,0 +1,28 @@
+﻿ControlType.Button | OK | 677,533,75,23
+ControlType.Button | Cancel | 758,533,75,23
+ControlType.TabItem | General | 449,149,49,18
+ControlType.TabItem | Driver | 498,149,42,18
+ControlType.Text | Microsoft Hyper-V Video | 507,184,312,28
+ControlType.Text | Driver Provider: | 507,228,83,13
+ControlType.Edit | Driver Provider: | 601,228,225,20
+ControlType.Text | Driver Date: | 507,250,83,13
+ControlType.Edit | Driver Date: | 601,250,225,20
+ControlType.Text | Driver Version: | 507,273,83,13
+ControlType.Edit | Driver Version: | 601,273,225,20
+ControlType.Text | Digital Signer: | 507,296,83,13
+ControlType.Document | Digital Signer: | 601,296,225,26
+ControlType.Button | Driver Details | 462,332,105,24
+ControlType.Text | View details about the installed driver files. | 588,338,231,26
+ControlType.Button | Update Driver | 462,369,105,24
+ControlType.Text | Update the driver for this device. | 588,375,231,26
+ControlType.Button | Roll Back Driver | 462,406,105,24
+ControlType.Text | If the device fails after updating the driver, roll back to the previously installed driver. | 588,406,231,26
+ControlType.Button | Disable Device | 462,447,105,24
+ControlType.Text | Disable the device. | 588,453,231,26
+ControlType.Button | Uninstall Device | 462,488,105,24
+ControlType.Text | Uninstall the device from the system (Advanced). | 588,494,231,26
+ControlType.TabItem | Details | 540,149,44,18
+ControlType.TabItem | Events | 584,149,45,18
+ControlType.TabItem | Resources | 629,149,63,18
+ControlType.TitleBar | Microsoft Hyper-V Video Properties | 441,117,398,23
+ControlType.Button | Close | 806,110,34,30

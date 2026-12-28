@@ -1,0 +1,56 @@
+﻿ControlType.ToolBar | Navigation buttons | 262,88,96,32
+ControlType.Button | Back (Alt + Left Arrow) | 262,88,35,32
+ControlType.Button | Forward (Alt + Right Arrow) | 297,88,35,32
+ControlType.Button | Recent locations | 332,88,20,32
+ControlType.ToolBar | Up band | 358,88,36,36
+ControlType.Button | Up to "Security and Maintenance" (Alt + Up Arrow) | 358,88,33,33
+ControlType.ProgressBar | Loading | 396,87,419,34
+ControlType.ToolBar | Address: Control Panel\System and Security\Security and Maintenance\Reliability Monitor | 402,87,345,34
+ControlType.SplitButton | All locations | 402,87,35,33
+ControlType.SplitButton | Security and Maintenance | 437,87,160,33
+ControlType.MenuItem | Reliability Monitor | 597,87,105,33
+ControlType.ToolBar | Address band | 747,87,68,34
+ControlType.Button | Previous Locations | 747,87,34,34
+ControlType.Button | Refresh "Reliability Monitor" (F5) | 781,87,34,34
+ControlType.Edit | Search Box | 834,96,158,15
+ControlType.Button | Search | 996,86,28,36
+ControlType.Pane | Reliability Monitor | 258,132,784,506
+ControlType.Text | Review your computer's reliability and problem history | 268,132,764,40
+ControlType.Text | The stability index assesses your system's overall stability on a scale from 1 to 10. By selecting a specific period in time, you may review the specific hardware and software problems that have impacted your system. | 268,179,764,37
+ControlType.Text | View by:  | 268,223,47,15
+ControlType.Hyperlink | ViewByDays | 315,223,26,15
+ControlType.Text |  |  | 341,223,9,15
+ControlType.Hyperlink | ViewByWeeks | 350,223,34,15
+ControlType.Text | Last updated:  | 717,223,74,15
+ControlType.Text | ‎12/‎28/‎2026 12:00 AM | 791,223,122,15
+ControlType.Hyperlink | ScrollLeft | 269,350,18,14
+ControlType.Image | Graph | 304,245,589,225
+ControlType.Hyperlink | ScrollRight | 894,350,18,14
+ControlType.Text | Information | 913,403,119,67
+ControlType.Text | Warnings | 913,388,119,15
+ControlType.Text | Miscellaneous failures | 913,373,119,15
+ControlType.Text | Windows failures | 913,358,119,15
+ControlType.Text | Application failures | 913,343,119,15
+ControlType.Text | Reliability details for:  | 268,477,112,15
+ControlType.Text | ‎12/‎28/‎2026 | 380,477,652,15
+ControlType.DataGrid | Reliability listview | 269,496,762,98
+ControlType.Header | Header | 269,496,762,24
+ControlType.HeaderItem | Source | 269,496,222,24
+ControlType.HeaderItem | Summary | 507,496,214,24
+ControlType.HeaderItem | Date | 737,496,124,24
+ControlType.HeaderItem | Action | 877,496,99,24
+ControlType.Group | Informational events | 269,520,762,44
+ControlType.DataItem | Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.206.0) - Current Channel (Broad) | 269,541,715,19
+ControlType.Text | Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.206.0) - Current Channel (Broad) | 285,541,214,19
+ControlType.Text | Successful Windows Update | 499,541,230,19
+ControlType.Text | ‎12/‎28/‎2026 1:07 AM | 729,541,140,19
+ControlType.Text | View technical details | 869,541,115,19
+ControlType.Hyperlink | ExportLink | 285,605,136,17
+ControlType.Hyperlink | View all problem reports | 421,605,148,15
+ControlType.Button | OK | 962,605,70,23
+ControlType.TitleBar | Reliability Monitor | 258,54,784,23
+ControlType.MenuBar | System Menu Bar | 258,54,22,22
+ControlType.MenuItem | System | 258,54,22,22
+ControlType.Button | Minimize | 903,47,47,30
+ControlType.Button | Maximize | 950,47,46,30
+ControlType.Button | Close | 996,47,47,30

@@ -1,0 +1,34 @@
+﻿ControlType.Window | Settings | 1024,21,188,32
+ControlType.Button | Minimize Settings | 1074,21,46,32
+ControlType.Button | Maximize Settings | 1120,21,46,32
+ControlType.Button | Close Settings | 1166,21,46,32
+ControlType.Window | Settings | 68,21,1144,631
+ControlType.Text | Settings | 118,37,906,16
+ControlType.Edit | Search box, Find a setting | 382,29,516,32
+ControlType.Button | Back | 72,27,40,36
+ControlType.Button | runneradmin Local Account | 73,70,290,75
+ControlType.Image | User profile picture | 84,78,60,60
+ControlType.Text | runneradmin | 156,91,83,19
+ControlType.Text | Local Account | 156,110,83,16
+ControlType.ListItem | System | 84,164,280,36
+ControlType.ListItem | Bluetooth & devices | 84,204,280,36
+ControlType.ListItem | Network & internet | 84,244,280,36
+ControlType.ListItem | Personalization | 84,284,280,36
+ControlType.ListItem | Apps | 84,324,280,36
+ControlType.ListItem | Accounts | 84,364,280,36
+ControlType.ListItem | Time & language | 84,404,280,36
+ControlType.ListItem | Accessibility | 84,444,280,36
+ControlType.ListItem | Privacy & security | 84,484,280,36
+ControlType.ListItem | Windows Update | 84,524,280,36
+ControlType.Button | Windows Update | 392,72,260,44
+ControlType.Text | Windows Update | 393,75,218,38
+ControlType.Button | Update history | 652,72,231,44
+ControlType.Text | Update history | 653,75,189,38
+ControlType.Button | Uninstall updates | 884,75,221,38
+ControlType.Text | Uninstall updates | 884,75,221,38
+ControlType.Text | You won't be able to uninstall some updates. Uninstalling updates may put your PC at risk.  Learn more | 394,133,635,19
+ControlType.Hyperlink | You won't be able to uninstall some updates. Uninstalling updates may put your PC at risk. Learn more | 958,133,70,18
+ControlType.Text | No updates found. | 396,192,792,19
+ControlType.TitleBar | Settings | 68,28,1144,23
+ControlType.MenuBar | System Menu Bar | 68,28,22,22
+ControlType.MenuItem | System | 68,28,22,22
