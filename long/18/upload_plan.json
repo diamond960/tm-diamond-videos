@@ -1,0 +1,32 @@
+{
+ "title": "Blue Screen of Death Fix: Windows 10 & 11 (Do This First)",
+ "publish_at": "2027-01-03T16:00:00Z",
+ "status": "ready; upload 2027-01-03T08:04Z from the main chat",
+ "project": "engine/xp/projects/bsod",
+ "channel": "UCo-u6dnY0JZ6yHOxxhmsSOw",
+ "windsor_account": "128108",
+ "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/f567dc00-22a1-4cae-a088-f01f2e2fadcd.mp4",
+ "thumbnail_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/d2e43d44-feb5-4510-9b38-00f750fa2429.jpg",
+ "description": "Blue Screen of Death in Windows 10 or Windows 11? Don't wipe your PC yet. The crash screen is a clue, and the moment it crashes tells you where to look first: a bad driver, broken Windows files, bad memory, a dying drive or heat. There's no single fix for all of them, so this goes from the free and safe checks to the last resort.\n\nOn Windows 11 version 24H2 and newer the same crash screen is black.\n\nChapters:\n0:00 The crash, and why it's a clue\n0:20 Find your stop code\n0:46 The question that saves you hours\n1:06 Unplug everything you added\n1:29 Drivers: Device Manager and Roll Back\n1:54 Uninstall a bad Windows update\n2:08 Windows won't open: get to Safe Mode\n2:42 It asks for a BitLocker key\n3:02 Two commands that repair Windows files\n3:45 Check the drive, the memory and heat\n4:18 Startup Repair, System Restore, Reset\n4:45 When it's hardware\n\nStep by step:\n1. Take a photo of the stop code, and of the file name next to \"What failed\" if there is one.\n2. Unplug everything you added: printer, USB drives, dock. Undo the newest change.\n3. Right-click Start, Device Manager. Look for the yellow sign. Update that driver, or use Roll Back Driver if the crash began after an update.\n4. Settings, Windows Update, Update history, Uninstall updates. Only the newest one, only if that's when it started. Install it again later.\n5. Windows won't open: Troubleshoot, Advanced options, Startup Settings, Restart, then press 4 for Safe Mode.\n6. Command Prompt as administrator, one at a time:\nDISM /Online /Cleanup-Image /RestoreHealth\nsfc /scannow\n7. Check the drive: chkdsk C: /scan\nIf it reports errors, copy your important files somewhere safe first.\n8. Search for Windows Memory Diagnostic, Restart now.\n9. Last options in the blue menu: Startup Repair, System Restore, then Reset this PC (Keep my files). Make a backup first. A reset removes your apps.\n\nAsked for a BitLocker key? Get it at https://aka.ms/myrecoverykey with your Microsoft account.\n\nStill crashing after a reset, or the memory test finds errors? That points to hardware. Take your stop code to a technician.\n\nWindows 10: Microsoft ended normal support on October 14, 2025. The steps still work, but plan your move to a supported version.\n\nSources (checked December 27, 2026):\n• Microsoft, unexpected restarts and stop code errors: https://support.microsoft.com/en-us/windows/experience/performance-optimization/troubleshooting-windows-unexpected-restarts-and-stop-code-errors\n• Microsoft, Windows startup settings: https://support.microsoft.com/en-us/windows/windows-startup-settings-1af6ec8c-4d4a-4b23-adb7-e76eef0b847f\n• Microsoft, Windows recovery environment: https://support.microsoft.com/en-us/windows/experience/backup-recovery/windows-recovery-environment\n• Microsoft, System File Checker: https://support.microsoft.com/en-us/windows/experience/backup-recovery/use-the-system-file-checker-tool-to-repair-missing-or-corrupted-system-files\n\nI'm not connected to Microsoft. Back up your files before you change recovery settings.\n\nWhat's your stop code? Put it in the comments and say when it crashes.\n\nSubscribe to TM_Diamond for step-by-step tutorials.\n\n#bluescreen #windows11 #techtips",
+ "tags": [
+  "blue screen of death",
+  "blue screen of death fix",
+  "how to fix blue screen of death windows 11",
+  "blue screen windows 10 fix",
+  "bsod",
+  "bsod fix",
+  "windows 11 blue screen",
+  "black screen of death windows 11",
+  "stop code windows 11",
+  "stop code error fix",
+  "your device ran into a problem",
+  "safe mode windows 11",
+  "sfc scannow",
+  "dism restorehealth",
+  "windows memory diagnostic"
+ ],
+ "category_id": "28",
+ "made_for_kids": false,
+ "privacy_status": "private",
+ "length": "5:10"
+}
