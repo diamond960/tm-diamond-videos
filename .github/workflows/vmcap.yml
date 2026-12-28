@@ -9,7 +9,7 @@ jobs:
   vm:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
-    strategy: { fail-fast: false, matrix: { v: [w10, w11] } }
+    strategy: { fail-fast: false, matrix: { v: [w11] } }
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 5, sparse-checkout: "vmcap\n" }
@@ -27,6 +27,6 @@ jobs:
         if: always()
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git sparse-checkout add captures/vm_${{ matrix.v }} || true; mkdir -p captures/vm_${{ matrix.v }}; cp -r out/* captures/vm_${{ matrix.v }}/ || true
-          git add -A captures/vm_${{ matrix.v }}; git diff --cached --quiet && exit 0
+          git sparse-checkout add captures/vm_${{ matrix.v }}s || true; mkdir -p captures/vm_${{ matrix.v }}s; cp -r out/* captures/vm_${{ matrix.v }}s/ || true
+          git add -A captures/vm_${{ matrix.v }}s; git diff --cached --quiet && exit 0
           git commit -qm "Real Windows recovery screens"; for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep 7; done

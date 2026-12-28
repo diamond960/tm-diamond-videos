@@ -1,18 +1,18 @@
-def boot():
-    for i in range(16): key('ret', w=.6)
-boot()
-for i in range(5): time.sleep(8)
-shot('boot'); key('shift', 'f10'); time.sleep(3); shot('cmd')
-typ('X:\\sources\\recovery\\recenv.exe'); key('ret'); time.sleep(8); shot('rec')
-key('ret'); time.sleep(3); shot('opt'); key('ret'); time.sleep(3); shot('adv')
-for i in range(5): key('down'); shot('adv')
-for i in range(6): key('tab', w=.3); shot('advtab')
-key('home'); shot('advhome')
-click(330, 340, 4); shot('clickcmd'); time.sleep(3); shot('clickcmd')
-cmd('system_reset'); time.sleep(1)
-for i in range(9): key('ret', w=.6)
-for i in range(60): key('f8', w=.12)
-for i in range(10): shot('f8'); time.sleep(2)
-cmd('system_reset'); time.sleep(22); shot('shell'); key('esc'); time.sleep(6); shot('shell')
-typ('FS0:'); key('ret'); time.sleep(1); typ('\\efi\\microsoft\\boot\\memtest.efi'); key('ret'); time.sleep(2); shot('mem')
-for i in range(12): time.sleep(5); shot('mem')
+for i in range(16): key('ret', w=.6)
+time.sleep(40); key('shift', 'f10'); time.sleep(3)
+def line(t, w=1.5): typ(t); key('ret', w=w)
+line('diskpart', 5)
+for l in ['select disk 0', 'clean', 'convert gpt', 'create partition primary size=8000', 'format fs=fat32 quick', 'assign letter=s', 'exit']: line(l, 4)
+shot('part')
+for d in 'cde':
+    line(d + ':', .5); line('robocopy ' + d + ':\\ s:\\ /e /xd ' + d + ':\\sources /r:0 /w:0', 12); line('xcopy ' + d + ':\\sources\\boot.wim s:\\sources\\ /y', 1); key('ret', w=25)
+shot('copy'); line('s:', .5); line('cls'); line('dir s:\\ s:\\sources', 2); shot('dir')
+line('attrib -r s:\\efi\\microsoft\\boot\\bcd'); line('cls')
+B = 'bcdedit /store s:\\efi\\microsoft\\boot\\bcd '
+line(B + '/set {default} onetimeadvancedoptions true', 2); line(B + '/bootsequence {memdiag}', 2); line(B + '/enum all', 3); shot('bcd')
+cmd('system_reset')
+for i in range(45): time.sleep(1); shot('mem') if i > 9 and i % 2 == 0 else None
+cmd('system_reset')
+for i in range(40): time.sleep(1); shot('ss') if i > 9 and i % 3 == 0 else None
+key('4', w=1); 
+for i in range(14): time.sleep(5); shot('safe')
