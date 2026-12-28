@@ -28,7 +28,7 @@ One long video a day, live 11:00 AM New York (16:00:00Z), about 12 minutes (11:0
 - The channel's own back catalogue is bigger than content/topics.json: check the live titles and descriptions (Windsor get_data) before choosing commands or topics.
 - Keep the final file at 95 MB or less (audio 128k).
 
-- UPLOAD DAYS (owner approved 2026-12-27; one upload a day, each at about 08:04Z by a scheduled message; do NOT upload these yourself): Dec 28 = long/13 v2 (live Dec 28), Dec 29 = long/14 Upwork (live Dec 29), Dec 30 = long/15 Fiverr (live Dec 30), Dec 31 = long/16 Mercor (live Dec 31), Jan 1 = VMware Short (live Jan 1, 7 PM New York). Jan 2 = long/17 Lenovo laptop won't power on (owner dropped the topic 2026-12-27; live Jan 2, 11 AM New York). Next free long slot: 2027-01-03T16:00Z, uploaded that morning. Jan 3 = long/18 Blue Screen of Death (live Jan 3 11 AM NY). NEXT FREE DAY: Jan 4 2027.
+- UPLOAD DAYS (owner approved 2026-12-27; one upload a day, each at about 08:04Z by a scheduled message; do NOT upload these yourself): Dec 28 = long/13 v2 (live Dec 28), Dec 29 = long/14 Upwork (live Dec 29), Dec 30 = long/15 Fiverr (live Dec 30), Dec 31 = long/16 Mercor (live Dec 31), Jan 1 = VMware Short (live Jan 1, 7 PM New York). Jan 2 = long/17 Lenovo laptop won't power on (owner dropped the topic 2026-12-27; live Jan 2, 11 AM New York).. Jan 3 = long/18 Blue Screen of Death (live Jan 3 11 AM NY). Next free long slot: 2027-01-04T16:00Z, uploaded that morning.
 
 ## Thumbnail
 - Always the owner's "pop" style: engine/thumb/pop/README.md (make.py). This replaces every older thumbnail template.
