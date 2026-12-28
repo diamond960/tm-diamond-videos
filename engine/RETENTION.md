@@ -19,3 +19,13 @@
 ## Before making it, write down (in the project folder or the commit): weakest opening, strongest moment (= the opening), what was cut, where people would leave, the open loop and where it closes, the payoff.
 ## Before delivering, watch it as a stranger about to swipe: would I stop in second 1? Any repeat? Does the middle sag? Does it end right after the payoff? Fix, then deliver. Don't send him an analysis, send the improved video.
 Reference: projects/vmware and projects/office (v2, 2026-12-26). Later: compare average_view_percentage of videos made after 2026-12-26 with the numbers above; never invent a result.
+
+## MASTER INSTRUCTIONS (Prince, Dec 27 2026): retention-first, applies to EVERY new YouTube video
+Why: his 8:40 video held viewers 2:50 (32.7%) with a big drop at the opening. Fix story, words and visuals BEFORE production; more effects do not fix a weak script.
+Workflow, in order: 1 understand topic + viewer, 2 research and verify on official pages (invent nothing), 3 hook, 4 structure, 5 script, 6 visual plan next to every sentence, 7 mark the boring parts, 8 fix them, 9 collect real footage/screens, 10 natural narration, 11 edit, 12 sync, 13 watch the WHOLE final video as a first-time viewer, 14 fix weak parts, 15 deliver.
+- First 30 s: show the problem happening + what they will be able to do. No greeting, logo, "in this video", empty promise.
+- Narration sounds like a friend explaining: contractions, short and long lines mixed, no "Step one:" announcements, no textbook tone, no filler, never read out what is already visible.
+- Show the actual setting/button/command while explaining it, highlighted at the moment it is named. Explain a command before it is run.
+- Honest curiosity only; every section gives value; length = what the content needs; no generic stock footage.
+- Short satisfying ending. Never promise viral results or percentages. If something can't be done, say so and give the best alternative.
+- Tech fixes: no single cure claimed; warn before anything that touches files, settings or recovery.

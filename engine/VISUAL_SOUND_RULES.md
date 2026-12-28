@@ -17,3 +17,7 @@
 ## Which engine
 - LONG videos: engine/xp (README there; reference projects/remote_v2). One scene per sentence.
 - SHORTS: engine/tm_render keeps his layout (real screen on top, red-hoodie presenter below), now with library sounds. Replace drawn info cards with real screens, objects and maps wherever possible.
+
+## Voice and real screens (Dec 27 2026)
+- VOICE: use `engine/tm_render/tts_cb.py` (Chatterbox Turbo, reference = the same TM voice), not tts.py: livelier pitch, every line transcribed and redone if wrong, cached in cb_cache. Setup in the Higgsfield sandbox: venv with chatterbox-tts, HF_HOME on /home/user, ref.wav = 13 s of the existing narration. ~12 s per line on CPU: split long scripts over several 15-min background runs (cached). If it can't be installed, fall back to tts.py and say so.
+- REAL WINDOWS SCREENS: Settings/apps/commands = GitHub Actions windows runner capture; crash screens, recovery menus, Safe Mode list, memory test = `.github/workflows/vmcap.yml` (Windows evaluation ISO in QEMU, steps in vmcap/). Show them with `scr()` (camera pan/zoom, cursor, highlight) and `typeReveal()` for typed commands. Never fake a result: if a screen can't be captured, draw it clearly as a drawing.

@@ -18,3 +18,5 @@ Lists and other: CMD / PowerShell command lists, IT toolkit, iPhone proxy, iPhon
 
 - Automate daily IT maintenance (one .bat file + Task Scheduler: temp, Defender update + quick scan, free space log, AC power tick): Short n=37, project engine/tm_render/projects/itauto, made 2026-12-27
 Laptop repair by brand: Lenovo laptop won't turn on / power drain / reset hole / Novo button / black screen (long/17 + Short, 2026-12-27).
+
+Blue Screen of Death full guide, Windows 10/11: stop code, unplug, drivers, uninstall update, Safe Mode, DISM/SFC, chkdsk, memory test, recovery (long/18 + Short, 2026-12-27).
