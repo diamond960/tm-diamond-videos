@@ -1,6 +1,7 @@
 // Blue Screen of Death (long). Screens are real: Windows 10/11 repair media and crash in a test PC, Windows captures, Microsoft pages.
 const EMO = ["plug","mouse","clip","ear","eyes","pointd","bolt","toolbox","usb","mech","keyb","fire","stop","warn","check","cross","phone","glass","lock","shield","folder","bulb","worker","workerf","boss","bossf","inmail","camera","memo","house","printer","game","bed","therm","boom","puzzle","broom","zzz","brain","pkg","cal","window","relief","scream","speech","key","chat","wrench","wind","cash","think","moon","trash"];
-const FLG = [], SHOTS = Object.fromEntries("blue black opt adv desk wu wuh uninst winx dm dmopen dmmenu dmdrv mem msfound bl cmdf t0 d1 d2 d3 d4 d5 s1 s2 s3 s4 s5 c1 c2 c3 c4 ms EXTRA".split(" ").map(k => [k, k + ".png"]));
+const SSV = [400, 290, 1.75], SS4 = [164, 285, 180, 23];
+const FLG = [], SHOTS = Object.fromEntries("blue black opt adv desk wu wuh uninst winx dm dmopen dmmenu dmdrv mem msfound bl cmdf t0 d1 d2 d3 d4 d5 s1 s2 s3 s4 s5 c1 c2 c3 c4 ms memt ssm".split(" ").map(k => [k, k + ".png"]));
 const BL = [40, 80, 170], TE = [30, 110, 120], RD = [150, 35, 45], PU = [90, 60, 170], OR = [150, 90, 40], GR = [30, 120, 80], DK = [34, 40, 66];
 const usbk = (c, x, y, s, r) => usbS(c, x, y, s, r);
 const crashFx = (c, t, a) => { const p = ap(t, a, .35); if (p > 0 && p < 1) A(c, 1 - p, () => { for (let i = 0; i < 14; i++) { c.fillStyle = i % 3 ? "rgba(255,255,255,.5)" : "rgba(255,214,10,.6)"; c.fillRect((Math.sin(i * 91 + Math.floor(t * 30)) * .5 + .5) * W - 300, (i * 83 + t * 900) % H, 700, 6 + i % 4 * 9); } }); };

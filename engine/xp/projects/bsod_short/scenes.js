@@ -1,5 +1,6 @@
 // Blue screen Short 9:16: real screens on top (y 130-1010), red-hoodie presenter below.
 const EMO = ["plug","mouse","printer","usb","keyb","check","cross","phone","glass","warn","pointd","relief","puzzle","folder","boss","worker","workerf","scream","inmail","trash"];
+const SSV = [400, 290, 1.75], SS4 = [164, 285, 180, 23];
 const FLG = [], SHOTS = Object.fromEntries("blue black opt desk winx dmopen dmdrv t0 s1 s3 s5 cmdf ssm".split(" ").map(k => [k, k + ".png"])); const BL = [40, 80, 170], TE = [30, 110, 120], RD = [150, 35, 45], PU = [90, 60, 170], GR = [30, 120, 80], DK = [34, 40, 66], M = 540;
 const V = { x: 36, y: 200, w: 1008, h: 760 }; const step = (c, n, t, a) => badge(c, n, 96, 150, .8 * eq((t - a) / .4));
 { const dn = Q(0, "dont");
