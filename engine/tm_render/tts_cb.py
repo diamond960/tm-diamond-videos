@@ -2,7 +2,7 @@
 # Every line is spoken, transcribed and compared with the script; a wrong or broken take is redone (up to 5), the best one is kept.
 # REF env = wav whose voice is used ("default" = the model's own voice). A finished line is cached, so the script can be re-run after a timeout.
 import json, sys, os, re, hashlib, difflib, time, numpy as np, soundfile as sf, torch
-torch.set_num_threads(4); torch.backends.nnpack.set_flags(False)
+torch.set_num_threads(4); torch.backends.nnpack.set_flags(False); torch.backends.mkldnn.set_flags(os.environ.get('MKL', '0') == '1')
 from chatterbox.tts_turbo import ChatterboxTurboTTS
 from faster_whisper import WhisperModel
 REF = os.environ.get("REF", "default"); SPEED = float(os.environ.get("SPEED", "1.0")); GAP = float(os.environ.get("GAPK", "1.0"))
@@ -25,17 +25,18 @@ def level(x):
 def say(txt, key):
     c = f"cb_cache/{key}.npy"
     if os.path.exists(c): return np.load(c)
-    best = None
-    for k in range(5):
+    best = None; n = 0; T0 = time.time()
+    for k in range(12):
         torch.manual_seed(100 + k)
-        try: y = model().generate(txt, temperature=.8 if k < 3 else .65).squeeze().numpy().astype(np.float32)
-        except Exception as e: print("retry", k, str(e)[:50], flush=True); continue
+        try: y = model().generate(txt, temperature=.8 if k < 6 else .65).squeeze().numpy().astype(np.float32)
+        except Exception as e: print("retry", k, str(e)[:40], round(time.time() - T0), flush=True); continue
         y = trim(y); d = len(y) / SR
         got = " ".join(g.text for g in W.transcribe(np.interp(np.arange(0, len(y), 1.5), np.arange(len(y)), y).astype(np.float32), language="en", beam_size=1)[0])
         r = difflib.SequenceMatcher(None, norm(txt), norm(got)).ratio(); wps = len(txt.split()) / d; r2 = r - (.2 if wps < 1.6 or wps > 4.6 else 0)
         if best is None or r2 > best[0]: best = (r2, y, got)
-        if r2 > .94: break
-    print(round(best[0], 2), "|", txt[:60], "|", best[2][:60] if best[0] < .94 else "", flush=True)
+        n += 1
+        if r2 > .94 or n == 4: break
+    print(round(best[0], 2), "|", txt[:60], "|", best[2][:60] if best[0] < .94 else "", round(time.time() - T0), "s", flush=True)
     y = level(best[1]); np.save(c, y); return y
 out = [np.zeros(int(.12 * SR), np.float32)]; t = .12; sents = []
 for e in S:
