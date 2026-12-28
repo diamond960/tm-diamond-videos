@@ -51,7 +51,7 @@ const crashFx = (c, t, a) => { const p = ap(t, a, .35); if (p > 0 && p < 1) A(c,
 { const a = st(13), fn = Q(13, "fine");
  scene(a - .05, "cut", 0, (c, t) => { bg(c, t, BL); scr(c, "dmdrv", t, [[0, 610, 380, 2.1], [a + .7, 600, 415, 3]], { hl: [[a, 1e9, 460, 404, 330, 34, "#8d9bbd"]] }); if (t > fn - .1) stamp(c, "MOVE ON", 1300, 740, ap(t, fn - .05, .28), 130, GRN); });
  snd(fn, "thud", -5); }
-{ const a = st(14), wu = Q(14, "windows", 2), uh = Q(14, "history"), un = Q(14, "uninstall"), on = Q(14, "only"), sec = Q(14, "security"), bk = Q(14, "back");
+{ const a = st(14), wu = Q(14, "windows", 1), uh = Q(14, "history"), un = Q(14, "uninstall"), on = Q(14, "only"), sec = Q(14, "security"), bk = Q(14, "back");
  scene(a - .05, "left", .5, (c, t) => { bg(c, t, PU); const k = eio(ap(t, on - .3, .6)); scr(c, [[-9, "wu"], [uh + .45, "wuh"], [un + .75, "uninst"]], t, [[0, 640, 340, 1.05], [wu, 640, 340, 1.05], [uh, 760, 400, 1.5], [un, 720, 260, 1.5], [un + 1.4, 640, 260, 1.35]], { cur: [[a + .3, 900, 560], [uh + .2, 700, 448, 1], [un + .4, 640, 246, 1]], hl: [[uh - .3, uh + .4, 394, 414, 794, 66], [un - .1, un + .65, 394, 211, 794, 66], [sec - .3, 1e9, 392, 130, 660, 32, RED]] }); if (t > on - .1 && t < sec - .6) pill(c, "Only the newest one", 960, 860, 58, { a: eq((t - on) / .4) * (1 - ap(t, sec - .9, .3)) }); if (t > sec - .3) { em(c, "shield", 1560, 720, 260 * eq((t - sec) / .4)); pill(c, "Put it back later", 960, 860, 58, { bd: GRN, a: eq((t - bk + .2) / .4) }); } });
  snd(uh + .2, "click", 7); snd(un + .4, "click", 7); snd(on, "hover-tick", 4); snd(sec, "thud", -6); }
 // ================= 4. SAFE MODE =================
