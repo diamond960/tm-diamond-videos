@@ -10,7 +10,7 @@ seg("hook", [
 ])
 seg("f1", [
  ("x", "Job one. A website is down, and the reason is hiding in a file.", 0.25),
- ("x", "This page is [JSLinux.|J S Linux.] It's a real Linux computer, running inside a web page. Lots of servers run Linux, so this is the thing to practice on.", 0.3),
+ ("x", "This page is [JSLinux.|J S Linux.] Go to the second row, and tap click here. And that's a real Linux computer, running inside a web page. Lots of servers run Linux, so this is the thing to practice on.", 0.3),
  ("x", "Tap the black part, and your keyboard comes up. Too small? Pinch to zoom.", 0.3),
  ("x", "I put a practice log in here. A log is the diary a server keeps. Let's open it.", 0.2),
  ("x", "[400|Four hundred] lines. Nobody's reading all that.", 0.3),

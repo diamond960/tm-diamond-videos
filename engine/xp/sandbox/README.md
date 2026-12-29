@@ -1,0 +1,3 @@
+Rebuild the render sandbox after its 24-hour wipe (about 5 minutes; run boot.sh as ONE background command on size xl).
+Then: v2.sh PROJECT DIR (voice, two workers, re-run until VOICE_OK; ~7 s per line), fake.sh PROJECT DIR (estimated timing to preview scenes before the voice is ready), pv.sh DIR NAME COLS WIDTH QUALITY t... (contact sheet).
+Phone captures: Playwright, devices['Pixel 7'], viewport 412x860, deviceScaleFactor 4, one PNG per state (before typing, after typing, after Enter), saved to one folder = CAPTURES_DIR. A desktop page on a phone: CDP Emulation.setPageScaleFactor = pinch zoom.

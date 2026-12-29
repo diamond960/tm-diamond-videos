@@ -29,3 +29,12 @@ Workflow, in order: 1 understand topic + viewer, 2 research and verify on offici
 - Honest curiosity only; every section gives value; length = what the content needs; no generic stock footage.
 - Short satisfying ending. Never promise viral results or percentages. If something can't be done, say so and give the best alternative.
 - Tech fixes: no single cure claimed; warn before anything that touches files, settings or recovery.
+
+## PATTERN CHANGE (Dec 29 2026, from his real retention curves; owner: "you can change my editing pattern if that is not the best")
+Numbers: "30 CMD Commands" (list) kept 38% at 0:22 and 8% at 1:53. "Atlas Capture, real or fake?" (one test) kept 81% at 0:32 and 38% at 1:24. So:
+- Build every long video as ONE test / one question with a visible scoreboard, not a list of tips. Something can fail, and the failure is honest and useful.
+- Second 0-2 = the result already happening on a real screen. Then "who told you that?" (presenter with giant words beside his head). Then the scoreboard promise.
+- ONE WORLD: a desk (common.js: world, camK, deskTop, phoneW, sticky, fixbook). The camera travels between real screen, notes and props; no slide after slide, no icon grids. Cutaway scenes only when the subject really changes.
+- Real screens are the hero and are captured live (phone-size pages with Playwright in the sandbox: engine/xp/sandbox/README.md). Commands are typed letter by letter; the full command is always readable.
+- Presenter: big (M) for the 3-4 statement lines, small corner (LC) while teaching, away when the screen needs the room.
+- Reference: engine/xp/projects/itphone (long/19) and itphone_short.
