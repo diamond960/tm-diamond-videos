@@ -2,7 +2,7 @@
 # Every line is spoken, transcribed and compared with the script; a wrong or broken take is redone (up to 5), the best one is kept.
 # REF env = wav whose voice is used ("default" = the model's own voice). A finished line is cached, so the script can be re-run after a timeout.
 import json, sys, os, re, hashlib, difflib, time, numpy as np, soundfile as sf, torch
-torch.set_num_threads(4); torch.backends.nnpack.set_flags(False); torch.backends.mkldnn.set_flags(os.environ.get('MKL', '0') == '1')
+torch.set_num_threads(int(os.environ.get('TH','4'))); torch.backends.nnpack.set_flags(False); torch.backends.mkldnn.set_flags(os.environ.get('MKL', '0') == '1')
 from chatterbox.tts_turbo import ChatterboxTurboTTS
 from faster_whisper import WhisperModel
 REF = os.environ.get("REF", "default"); SPEED = float(os.environ.get("SPEED", "1.0")); GAP = float(os.environ.get("GAPK", "1.0"))
@@ -38,12 +38,19 @@ def say(txt, key):
         if r2 > .94 or n == 4: break
     print(round(best[0], 2), "|", txt[:60], "|", best[2][:60] if best[0] < .94 else "", round(time.time() - T0), "s", flush=True)
     y = level(best[1]); np.save(c, y); return y
-out = [np.zeros(int(.12 * SR), np.float32)]; t = .12; sents = []
-for e in S:
-    parts = [p for p in re.split(r"(?<=[.?!])\s+", pron(e["say"])) if p]; g = []
+def groups(say):
+    parts = [p for p in re.split(r"(?<=[.?!])\s+", pron(say)) if p]; g = []
     for p in parts:                      # very short bits stay with a neighbour: they sound more natural together
         if g and (len(g[-1].split()) < 5 or len(p.split()) < 3) and len(g[-1]) + len(p) < 190: g[-1] += " " + p
         else: g.append(p)
+    return g
+if os.environ.get("PART"):               # PART=i/n TH=2: fill the cache in parallel, then run once without PART
+    i, n = map(int, os.environ["PART"].split("/")); G = [p for e in S for p in groups(e["say"])]
+    for p in G[i::n]: say(p, hashlib.md5(f"{REF}|{p}".encode()).hexdigest())
+    print("PARTFILLED", i, len(G)); sys.exit()
+out = [np.zeros(int(.12 * SR), np.float32)]; t = .12; sents = []
+for e in S:
+    g = groups(e["say"])
     ys = []
     for i, p in enumerate(g):
         y = say(p, hashlib.md5(f"{REF}|{p}".encode()).hexdigest())
