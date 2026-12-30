@@ -1,0 +1,58 @@
+﻿
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : runnervm8z2it
+   Primary Dns Suffix  . . . . . . . : 
+   Node Type . . . . . . . . . . . . : Hybrid
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+   DNS Suffix Search List. . . . . . : eesqwjhx3htedfwuryiunx4moh.phxx.internal.cloudapp.net
+
+Ethernet adapter Ethernet 3:
+
+   Connection-specific DNS Suffix  . : eesqwjhx3htedfwuryiunx4moh.phxx.internal.cloudapp.net
+   Description . . . . . . . . . . . : Microsoft Hyper-V Network Adapter #3
+   Physical Address. . . . . . . . . : 7C-1E-52-05-78-F1
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::ee4d:7403:9289:53ad%14(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 10.1.0.10(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Lease Obtained. . . . . . . . . . : Wednesday, December 30, 2026 3:41:27 PM
+   Lease Expires . . . . . . . . . . : Saturday, February 5, 2163 10:17:54 PM
+   Default Gateway . . . . . . . . . : 10.1.0.1
+   DHCP Server . . . . . . . . . . . : 168.63.129.16
+   DHCPv6 IAID . . . . . . . . . . . : 243015250
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-B1-0C-B0-00-0D-3A-8F-C5-1A
+   DNS Servers . . . . . . . . . . . : 168.63.129.16
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Test Cable:
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter #2
+   Physical Address. . . . . . . . . : 00-15-5D-00-0A-00
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::49e5:6bb3:b074:fe95%21(Preferred) 
+   Autoconfiguration IPv4 Address. . : 169.254.226.99(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.0.0
+   Default Gateway . . . . . . . . . : 
+   DHCPv6 IAID . . . . . . . . . . . : 352327005
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-B1-0C-B0-00-0D-3A-8F-C5-1A
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter vEthernet (nat):
+
+   Connection-specific DNS Suffix  . : 
+   Description . . . . . . . . . . . : Hyper-V Virtual Ethernet Adapter
+   Physical Address. . . . . . . . . : 00-15-5D-C3-B5-BF
+   DHCP Enabled. . . . . . . . . . . : No
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::9f0d:7216:3bb8:3e5a%11(Preferred) 
+   IPv4 Address. . . . . . . . . . . : 172.31.208.1(Preferred) 
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . : 
+   DHCPv6 IAID . . . . . . . . . . . : 184554845
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-32-B1-0C-B0-00-0D-3A-8F-C5-1A
+   NetBIOS over Tcpip. . . . . . . . : Enabled
