@@ -938,6 +938,31 @@
     "command prompt"
    ],
    "version": "v1 2026-12-27"
+  },
+  {
+   "n": 38,
+   "title": "Printer Not Printing? Ask This One Question First #shorts",
+   "video_url": "https://raw.githubusercontent.com/diamond960/tm-diamond-videos/8c526b23437289047843b37a8028331e5955514a/m20/short20.mp4",
+   "thumbnail_url": "https://raw.githubusercontent.com/diamond960/tm-diamond-videos/8c526b23437289047843b37a8028331e5955514a/m20/thumb916.jpg",
+   "description": "Printer not printing on Windows 11? One question finds the problem: what exactly happens when you click Print?\n\nIf a box asks you where to save the file, your PC is using Microsoft Print to PDF, not your real printer.\n\nHow to fix it:\n1. Open the Print window\n2. Click the printer name\n3. Choose your real printer\n4. Click Print\n\nThe full video with all 7 troubleshooting questions is on this channel.\n\nThe people and Windows screens shown are recreated examples.\n\n#shorts #printer #windows11",
+   "tags": [
+    "printer not printing",
+    "printer not printing windows 11",
+    "microsoft print to pdf",
+    "how to fix printer",
+    "printer asks to save file",
+    "it support",
+    "tech support",
+    "windows 11 tips",
+    "help desk"
+   ],
+   "status": "upload 2027-01-06T08:04Z by a scheduled message (owner asked 2026-12-29), live Wed Jan 6 12 PM New York",
+   "date": "2027-01-06",
+   "publish_at": "2027-01-06T17:00:00Z",
+   "video_id": null,
+   "url": null,
+   "project": "long/20",
+   "length_s": 62.7
   }
  ]
 }
