@@ -22,3 +22,5 @@ Laptop repair by brand: Lenovo laptop won't turn on / power drain / reset hole /
 Blue Screen of Death full guide, Windows 10/11: stop code, unplug, drivers, uninstall update, Safe Mode, DISM/SFC, chkdsk, memory test, recovery (long/18 + Short, 2026-12-27).
 
 Learn IT skills without a laptop / on a phone: JSLinux grep, SQLBolt, freeCodeCamp, Packet Tracer fails, Cisco free courses, buying a used laptop, ChromeOS Flex, Codespaces (long/19 + Short, 2026-12-29).
+
+Troubleshoot a slow computer REMOTELY (Quick Assist, hungry app, full disk, startup apps): long/21 + Short, 2026-12-31.

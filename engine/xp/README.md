@@ -12,3 +12,8 @@ Toolbox in stage.js: maps (flat, globe), flags, 3D objects (assets/em), browser 
 ## Voice and real screens (Dec 27 2026)
 - VOICE: use `engine/tm_render/tts_cb.py` (Chatterbox Turbo, reference = the same TM voice), not tts.py: livelier pitch, every line transcribed and redone if wrong, cached in cb_cache. Setup in the Higgsfield sandbox: venv with chatterbox-tts, HF_HOME on /home/user, ref.wav = 13 s of the existing narration. ~12 s per line on CPU: split long scripts over several 15-min background runs (cached). If it can't be installed, fall back to tts.py and say so.
 - REAL WINDOWS SCREENS: Settings/apps/commands = GitHub Actions windows runner capture; crash screens, recovery menus, Safe Mode list, memory test = `.github/workflows/vmcap.yml` (Windows evaluation ISO in QEMU, steps in vmcap/). Show them with `scr()` (camera pan/zoom, cursor, highlight) and `typeReveal()` for typed commands. Never fake a result: if a screen can't be captured, draw it clearly as a drawing.
+
+## Slow-PC reference (long/21, Dec 31 2026)
+- `monW()` in common.js = a computer screen lying in the desk world (real 1280x720 captures, cursor, highlight). Projects slowpc / slowpc_short; shots.py builds the captures folder and hides the capture PC's version text.
+- Staging a real slow PC on the GitHub runner: start the CPU hog with Win32_Process.Create (own row in Task Manager) AND give it the same priority as the script (runner scripts are BelowNormal, otherwise your timed job starves). Quick Assist installs there with winget (9P7BP5VNWKX5).
+- windows-11-arm runner = stuck on a privacy screen, don't use.
