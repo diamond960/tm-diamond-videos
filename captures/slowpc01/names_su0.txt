@@ -1,0 +1,77 @@
+﻿ControlType.Button | Open Navigation | 4,50,40,36
+ControlType.ListItem | Processes | 4,90,40,36
+ControlType.ListItem | Performance | 4,130,40,36
+ControlType.ListItem | App history | 4,170,40,36
+ControlType.ListItem | Startup apps | 4,210,40,36
+ControlType.ListItem | Users | 4,250,40,36
+ControlType.ListItem | Details | 4,290,40,36
+ControlType.ListItem | Services | 4,330,40,36
+ControlType.ListItem | Settings | 4,630,40,36
+ControlType.Pane | Filter Control Glass Window | 408,-4,432,52
+ControlType.Pane | Glass Window | 840,-4,254,52
+ControlType.Pane | Glass Window | 44,-4,364,52
+ControlType.Text | Task Manager | 56,14,99,16
+ControlType.Group | Search box | 409,6,432,32
+ControlType.Edit | Search box | 409,6,432,32
+ControlType.Text | Startup apps | 65,60,81,19
+ControlType.Button | Run new task | 830,45,120,48
+ControlType.Button | Enable | 955,45,85,48
+ControlType.Button | Disable | 1040,45,88,48
+ControlType.Button | Properties | 1128,45,104,48
+ControlType.Button | More app bar | 1232,45,48,48
+ControlType.Pane | TaskManagerMain | 50,96,1230,576
+ControlType.Text | Last BIOS time:  | 1113,112,86,15
+ControlType.Text | 0.8 seconds | 1199,112,65,15
+ControlType.Header | Column header | 50,143,1230,32
+ControlType.HeaderItem | Name Sorted (ascending). Press Enter to change sorting. | 50,143,215,32
+ControlType.HeaderItem | Publisher. Press Enter to change sorting. | 265,143,150,32
+ControlType.HeaderItem | Status. Press Enter to change sorting. | 415,143,100,32
+ControlType.HeaderItem | Startup impact. Press Enter to change sorting. | 515,143,100,32
+ControlType.DataGrid | Startup | 50,176,1230,496
+ControlType.TreeItem | 7-Zip File Manager | 50,176,1230,28
+ControlType.Text | Name | 102,176,111,28
+ControlType.Text | Igor Pavlov | 265,176,149,28
+ControlType.Text | Enabled | 415,176,99,28
+ControlType.Text | Not measured | 515,176,99,28
+ControlType.TreeItem | AzureArcSysTray | 50,204,1230,28
+ControlType.Text | Name | 102,204,99,28
+ControlType.Text | Enabled | 415,204,99,28
+ControlType.Text | Not measured | 515,204,99,28
+ControlType.TreeItem | chrome | 50,232,1230,28
+ControlType.Text | Name | 102,232,53,28
+ControlType.Text | Enabled | 415,232,99,28
+ControlType.Text | Not measured | 515,232,99,28
+ControlType.TreeItem | Firefox | 50,260,1230,28
+ControlType.Text | Name | 102,260,47,28
+ControlType.Text | Mozilla Corporation | 265,260,149,28
+ControlType.Text | Enabled | 415,260,99,28
+ControlType.Text | Not measured | 515,260,99,28
+ControlType.TreeItem | Microsoft Edge | 50,288,1230,28
+ControlType.Text | Name | 102,288,92,28
+ControlType.Text | Microsoft Corporation | 265,288,149,28
+ControlType.Text | Enabled | 415,288,99,28
+ControlType.Text | Not measured | 515,288,99,28
+ControlType.TreeItem | mspaint | 50,316,1230,28
+ControlType.Text | Name | 102,316,55,28
+ControlType.Text | Enabled | 415,316,99,28
+ControlType.Text | Not measured | 515,316,99,28
+ControlType.TreeItem | ServiceFabricLocalClusterManager | 50,344,1230,28
+ControlType.Text | Name | 102,344,155,28
+ControlType.Text | Enabled | 415,344,99,28
+ControlType.Text | Not measured | 515,344,99,28
+ControlType.TreeItem | Terminal | 50,372,1230,28
+ControlType.Text | Name | 102,372,58,28
+ControlType.Text | Microsoft Corporation | 265,372,149,28
+ControlType.Text | Disabled | 415,372,99,28
+ControlType.Text | None | 515,372,99,28
+ControlType.TreeItem | Windows Security notification icon | 50,400,1230,28
+ControlType.Text | Name | 102,400,162,28
+ControlType.Text | Microsoft Corporation | 265,400,149,28
+ControlType.Text | Enabled | 415,400,99,28
+ControlType.Text | Not measured | 515,400,99,28
+ControlType.TitleBar | Task Manager | 0,0,1280,23
+ControlType.MenuBar | System Menu Bar | 0,0,22,22
+ControlType.MenuItem | System | 0,0,22,22
+ControlType.Button | Minimize | 1139,0,47,29
+ControlType.Button | Restore | 1186,0,46,29
+ControlType.Button | Close | 1232,0,48,29

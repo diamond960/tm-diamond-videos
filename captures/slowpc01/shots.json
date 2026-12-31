@@ -1,0 +1,1285 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "desk",
+        "file":  "001_desk.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  2,
+        "rects":  {
+                      "tm":  null
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "winx",
+        "file":  "002_winx.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_small",
+        "file":  "003_tm_small.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm0",
+        "file":  "004_tm0.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_proc",
+        "file":  "005_tm_proc.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  6,
+        "rects":  {
+                      "cpu":  null
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_hdr",
+        "file":  "006_tm_hdr.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_cpu0",
+        "file":  "007_tm_cpu0.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_cpu1",
+        "file":  "008_tm_cpu1.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_cpu2",
+        "file":  "009_tm_cpu2.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  10,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_cpu3",
+        "file":  "010_tm_cpu3.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_cpu4",
+        "file":  "011_tm_cpu4.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_cpu5",
+        "file":  "012_tm_cpu5.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  13,
+        "rects":  {
+                      "endt":  null,
+                      "row":  null
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_sel",
+        "file":  "013_tm_sel.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "perf_busy",
+        "file":  "014_perf_busy.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  15,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_end0",
+        "file":  "015_tm_end0.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  16,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_after0",
+        "file":  "016_tm_after0.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_after1",
+        "file":  "017_tm_after1.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  18,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_after2",
+        "file":  "018_tm_after2.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  19,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_after3",
+        "file":  "019_tm_after3.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  20,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_after4",
+        "file":  "020_tm_after4.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  21,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm_calm",
+        "file":  "021_tm_calm.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  22,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "perf_calm0",
+        "file":  "022_perf_calm0.png"
+    },
+    {
+        "fg":  {
+                   "y":  672,
+                   "w":  1280,
+                   "h":  48,
+                   "title":  "",
+                   "x":  0
+               },
+        "i":  23,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "perf_calm",
+        "file":  "023_perf_calm.png"
+    },
+    {
+        "fg":  {
+                   "y":  40,
+                   "w":  1080,
+                   "h":  600,
+                   "title":  "This PC - File Explorer",
+                   "x":  100
+               },
+        "i":  24,
+        "rects":  {
+                      "c":  {
+                                "y":  210,
+                                "w":  250,
+                                "h":  52,
+                                "name":  "Windows (C:)",
+                                "x":  282
+                            }
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "pc_red",
+        "file":  "024_pc_red.png"
+    },
+    {
+        "fg":  {
+                   "y":  20,
+                   "w":  1160,
+                   "h":  640,
+                   "title":  "Settings",
+                   "x":  60
+               },
+        "i":  25,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "sto1",
+        "file":  "025_sto1.png"
+    },
+    {
+        "fg":  {
+                   "y":  20,
+                   "w":  1160,
+                   "h":  640,
+                   "title":  "Settings",
+                   "x":  60
+               },
+        "i":  26,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "sto2",
+        "file":  "026_sto2.png"
+    },
+    {
+        "fg":  {
+                   "y":  20,
+                   "w":  1160,
+                   "h":  640,
+                   "title":  "Settings",
+                   "x":  60
+               },
+        "i":  27,
+        "rects":  {
+                      "tmp":  {
+                                  "y":  231,
+                                  "w":  794,
+                                  "h":  69,
+                                  "name":  "Temporary files, 637 MB out of 148 GB. used",
+                                  "x":  394
+                              }
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "sto3",
+        "file":  "027_sto3.png"
+    },
+    {
+        "fg":  {
+                   "y":  20,
+                   "w":  1160,
+                   "h":  640,
+                   "title":  "Settings",
+                   "x":  60
+               },
+        "i":  28,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       791,
+                       266
+                   ],
+        "note":  "",
+        "label":  "tmpf",
+        "file":  "028_tmpf.png"
+    },
+    {
+        "fg":  {
+                   "y":  40,
+                   "w":  1080,
+                   "h":  600,
+                   "title":  "Downloads - File Explorer",
+                   "x":  100
+               },
+        "i":  29,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       791,
+                       266
+                   ],
+        "note":  "",
+        "label":  "dl0",
+        "file":  "029_dl0.png"
+    },
+    {
+        "fg":  {
+                   "y":  40,
+                   "w":  1080,
+                   "h":  600,
+                   "title":  "Downloads - File Explorer",
+                   "x":  100
+               },
+        "i":  30,
+        "rects":  {
+                      "hdr":  {
+                                  "y":  176,
+                                  "w":  80,
+                                  "h":  25,
+                                  "name":  "Size",
+                                  "x":  804
+                              }
+                  },
+        "cursor":  [
+                       844,
+                       188
+                   ],
+        "note":  "",
+        "label":  "dl_size",
+        "file":  "030_dl_size.png"
+    },
+    {
+        "fg":  {
+                   "y":  40,
+                   "w":  1080,
+                   "h":  600,
+                   "title":  "Downloads - File Explorer",
+                   "x":  100
+               },
+        "i":  31,
+        "rects":  {
+                      "f":  {
+                                "y":  235,
+                                "w":  598,
+                                "h":  24,
+                                "name":  "phone-backup-2023",
+                                "x":  282
+                            }
+                  },
+        "cursor":  [
+                       342,
+                       247
+                   ],
+        "note":  "",
+        "label":  "dl_sel",
+        "file":  "031_dl_sel.png"
+    },
+    {
+        "fg":  {
+                   "y":  62,
+                   "w":  463,
+                   "h":  260,
+                   "title":  "Delete File",
+                   "x":  160
+               },
+        "i":  32,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       342,
+                       247
+                   ],
+        "note":  "",
+        "label":  "dl_ask",
+        "file":  "032_dl_ask.png"
+    },
+    {
+        "fg":  {
+                   "y":  62,
+                   "w":  463,
+                   "h":  260,
+                   "title":  "Delete File",
+                   "x":  160
+               },
+        "i":  33,
+        "rects":  {
+                      "yes":  {
+                                  "y":  229,
+                                  "w":  93,
+                                  "h":  26,
+                                  "name":  "Yes",
+                                  "x":  393
+                              }
+                  },
+        "cursor":  [
+                       342,
+                       247
+                   ],
+        "note":  "",
+        "label":  "dl_ask2",
+        "file":  "033_dl_ask2.png"
+    },
+    {
+        "fg":  {
+                   "y":  40,
+                   "w":  1080,
+                   "h":  600,
+                   "title":  "Downloads - File Explorer",
+                   "x":  100
+               },
+        "i":  34,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       242
+                   ],
+        "note":  "",
+        "label":  "dl_done",
+        "file":  "034_dl_done.png"
+    },
+    {
+        "fg":  {
+                   "y":  40,
+                   "w":  1080,
+                   "h":  600,
+                   "title":  "This PC - File Explorer",
+                   "x":  100
+               },
+        "i":  35,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       242
+                   ],
+        "note":  "",
+        "label":  "pc_ok",
+        "file":  "035_pc_ok.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  36,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       24,
+                       228
+                   ],
+        "note":  "",
+        "label":  "su0",
+        "file":  "036_su0.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  37,
+        "rects":  {
+                      "dis":  {
+                                  "y":  45,
+                                  "w":  88,
+                                  "h":  48,
+                                  "name":  "Disable",
+                                  "x":  1040
+                              },
+                      "row":  {
+                                  "y":  260,
+                                  "w":  1230,
+                                  "h":  28,
+                                  "name":  "Firefox",
+                                  "x":  50
+                              }
+                  },
+        "cursor":  [
+                       110,
+                       274
+                   ],
+        "note":  "",
+        "label":  "su_sel0",
+        "file":  "037_su_sel0.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  38,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1084,
+                       69
+                   ],
+        "note":  "",
+        "label":  "su_off0",
+        "file":  "038_su_off0.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  39,
+        "rects":  {
+                      "dis":  {
+                                  "y":  45,
+                                  "w":  88,
+                                  "h":  48,
+                                  "name":  "Disable",
+                                  "x":  1040
+                              },
+                      "row":  {
+                                  "y":  232,
+                                  "w":  1230,
+                                  "h":  28,
+                                  "name":  "chrome",
+                                  "x":  50
+                              }
+                  },
+        "cursor":  [
+                       110,
+                       246
+                   ],
+        "note":  "",
+        "label":  "su_sel1",
+        "file":  "039_su_sel1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  40,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1084,
+                       69
+                   ],
+        "note":  "",
+        "label":  "su_off1",
+        "file":  "040_su_off1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  41,
+        "rects":  {
+                      "dis":  {
+                                  "y":  45,
+                                  "w":  88,
+                                  "h":  48,
+                                  "name":  "Disable",
+                                  "x":  1040
+                              },
+                      "row":  {
+                                  "y":  318,
+                                  "w":  1230,
+                                  "h":  28,
+                                  "name":  "mspaint",
+                                  "x":  50
+                              }
+                  },
+        "cursor":  [
+                       110,
+                       332
+                   ],
+        "note":  "",
+        "label":  "su_sel2",
+        "file":  "041_su_sel2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  42,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1084,
+                       69
+                   ],
+        "note":  "",
+        "label":  "su_off2",
+        "file":  "042_su_off2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  43,
+        "rects":  {
+                      "dis":  {
+                                  "y":  45,
+                                  "w":  88,
+                                  "h":  48,
+                                  "name":  "Disable",
+                                  "x":  1040
+                              },
+                      "row":  {
+                                  "y":  176,
+                                  "w":  1230,
+                                  "h":  28,
+                                  "name":  "7-Zip File Manager",
+                                  "x":  50
+                              }
+                  },
+        "cursor":  [
+                       110,
+                       190
+                   ],
+        "note":  "",
+        "label":  "su_sel3",
+        "file":  "043_su_sel3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  44,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1084,
+                       69
+                   ],
+        "note":  "",
+        "label":  "su_off3",
+        "file":  "044_su_off3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  45,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1084,
+                       69
+                   ],
+        "note":  "",
+        "label":  "su_done",
+        "file":  "045_su_done.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  46,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       24,
+                       148
+                   ],
+        "note":  "",
+        "label":  "uptime",
+        "file":  "046_uptime.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  47,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       155,
+                       193
+                   ],
+        "note":  "",
+        "label":  "mem",
+        "file":  "047_mem.png"
+    },
+    {
+        "fg":  {
+                   "y":  34,
+                   "w":  800,
+                   "h":  638,
+                   "title":  "Search",
+                   "x":  240
+               },
+        "i":  48,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       155,
+                       193
+                   ],
+        "note":  "",
+        "label":  "qa_search",
+        "file":  "048_qa_search.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  478,
+                   "h":  672,
+                   "title":  "Quick Assist",
+                   "x":  0
+               },
+        "i":  49,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       155,
+                       193
+                   ],
+        "note":  "",
+        "label":  "qa1",
+        "file":  "049_qa1.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  478,
+                   "h":  672,
+                   "title":  "Quick Assist",
+                   "x":  0
+               },
+        "i":  50,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       155,
+                       193
+                   ],
+        "note":  "",
+        "label":  "qa2",
+        "file":  "050_qa2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Solve PC problems remotely with Remote Assistance | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  51,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       155,
+                       193
+                   ],
+        "note":  "",
+        "label":  "qs_100",
+        "file":  "051_qs_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Solve PC problems remotely with Remote Assistance | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  52,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       155,
+                       193
+                   ],
+        "note":  "",
+        "label":  "qs_pg1",
+        "file":  "052_qs_pg1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Solve PC problems remotely with Remote Assistance | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  53,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       155,
+                       193
+                   ],
+        "note":  "",
+        "label":  "qs_pg2",
+        "file":  "053_qs_pg2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Solve PC problems remotely with Remote Assistance | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  54,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       155,
+                       193
+                   ],
+        "note":  "",
+        "label":  "qs_pg3",
+        "file":  "054_qs_pg3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Solve PC problems remotely with Remote Assistance | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  55,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       155,
+                       193
+                   ],
+        "note":  "",
+        "label":  "qs_pg4",
+        "file":  "055_qs_pg4.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  56,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       155,
+                       193
+                   ],
+        "note":  "find:6-digit",
+        "label":  "qs_code",
+        "file":  "056_qs_code.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Solve PC problems remotely with Remote Assistance | Microsoft Support - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  57,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       155,
+                       193
+                   ],
+        "note":  "",
+        "label":  "qs_code_clean",
+        "file":  "057_qs_code_clean.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Use Quick Assist to help users | Microsoft Learn - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  58,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       155,
+                       193
+                   ],
+        "note":  "",
+        "label":  "ql_100",
+        "file":  "058_ql_100.png"
+    },
+    {
+        "fg":  {
+                   "y":  75,
+                   "w":  316,
+                   "h":  50,
+                   "title":  "",
+                   "x":  778
+               },
+        "i":  59,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       155,
+                       193
+                   ],
+        "note":  "find:Only allow a Helper",
+        "label":  "ql_warn",
+        "file":  "059_ql_warn.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Use Quick Assist to help users | Microsoft Learn - Profile 1 - Microsoft​ Edge",
+                   "x":  -8
+               },
+        "i":  60,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       155,
+                       193
+                   ],
+        "note":  "",
+        "label":  "ql_warn_clean",
+        "file":  "060_ql_warn_clean.png"
+    }
+]

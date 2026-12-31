@@ -1,0 +1,40 @@
+﻿ControlType.Window | Settings | 1024,21,188,32
+ControlType.Button | Minimize Settings | 1074,21,46,32
+ControlType.Button | Maximize Settings | 1120,21,46,32
+ControlType.Button | Close Settings | 1166,21,46,32
+ControlType.Window | Settings | 68,21,1144,631
+ControlType.Text | Settings | 118,37,906,16
+ControlType.Edit | Search box, Find a setting | 382,29,516,32
+ControlType.Button | Back | 72,27,40,36
+ControlType.Button | runneradmin Local Account | 73,70,290,75
+ControlType.Image | User profile picture | 84,78,60,60
+ControlType.Text | runneradmin | 156,91,83,19
+ControlType.Text | Local Account | 156,110,83,16
+ControlType.ListItem | System | 84,164,280,36
+ControlType.ListItem | Bluetooth & devices | 84,204,280,36
+ControlType.ListItem | Network & internet | 84,244,280,36
+ControlType.ListItem | Personalization | 84,284,280,36
+ControlType.ListItem | Apps | 84,324,280,36
+ControlType.ListItem | Accounts | 84,364,280,36
+ControlType.ListItem | Time & language | 84,404,280,36
+ControlType.ListItem | Accessibility | 84,444,280,36
+ControlType.ListItem | Privacy & security | 84,484,280,36
+ControlType.ListItem | Windows Update | 84,524,280,36
+ControlType.Button | System | 392,72,134,44
+ControlType.Text | System | 393,75,92,38
+ControlType.Button | Storage | 526,72,141,44
+ControlType.Text | Storage | 527,75,99,38
+ControlType.Button | Temporary files | 668,75,195,38
+ControlType.Text | Temporary files | 668,75,195,38
+ControlType.Text | Some temporary files are needed by apps. Below is a list of files you can remove now. | 394,141,448,38
+ControlType.Button | Remove files. Total selected: 458 MB | 394,206,102,32
+ControlType.Hyperlink | Refresh | 506,212,69,21
+ControlType.Text | Last scanned at 12/31/2026 12:44 PM | 394,253,448,19
+ControlType.ListItem | Downloads Warning: These are files in your personal Downloads folder. Select this if you'd like to delete everything. This does not respect your Storage Sense configuration. 22.9 GB | 394,277,448,95
+ControlType.ListItem | Temporary files Apps can store temporary information in specific folders. These can be cleaned up manually if the app does not do it automatically. 442 MB | 394,372,448,95
+ControlType.ListItem | Microsoft Defender Antivirus Non critical files used by Microsoft Defender Antivirus 12.2 MB | 394,467,448,58
+ControlType.ListItem | Thumbnails Windows keeps a copy of all of your picture, video, and document thumbnails so they can be displayed quickly when you open a folder. If you delete these thumbnails, they will be automatically recreated as needed. 4.01 MB | 394,525,448,114
+ControlType.ListItem | Delivery Optimization Files Delivery Optimization is used to download updates from Microsoft. These files are stored in a dedicated cache to be uploaded to other devices on your local network (if your settings allow such use). You may safely delete these files if you need the space. 80.0 KB | 394,639,448,13
+ControlType.TitleBar | Settings | 68,28,1144,23
+ControlType.MenuBar | System Menu Bar | 68,28,22,22
+ControlType.MenuItem | System | 68,28,22,22

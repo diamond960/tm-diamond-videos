@@ -1,0 +1,57 @@
+﻿ControlType.Window | Settings | 1024,21,188,32
+ControlType.Button | Minimize Settings | 1074,21,46,32
+ControlType.Button | Maximize Settings | 1120,21,46,32
+ControlType.Button | Close Settings | 1166,21,46,32
+ControlType.Window | Settings | 68,21,1144,631
+ControlType.Text | Settings | 118,37,906,16
+ControlType.Edit | Search box, Find a setting | 382,29,516,32
+ControlType.Button | Back | 72,27,40,36
+ControlType.Button | runneradmin Local Account | 73,70,290,75
+ControlType.Image | User profile picture | 84,78,60,60
+ControlType.Text | runneradmin | 156,91,83,19
+ControlType.Text | Local Account | 156,110,83,16
+ControlType.ListItem | System | 84,164,280,36
+ControlType.ListItem | Bluetooth & devices | 84,204,280,36
+ControlType.ListItem | Network & internet | 84,244,280,36
+ControlType.ListItem | Personalization | 84,284,280,36
+ControlType.ListItem | Apps | 84,324,280,36
+ControlType.ListItem | Accounts | 84,364,280,36
+ControlType.ListItem | Time & language | 84,404,280,36
+ControlType.ListItem | Accessibility | 84,444,280,36
+ControlType.ListItem | Privacy & security | 84,484,280,36
+ControlType.ListItem | Windows Update | 84,524,280,36
+ControlType.Button | System | 392,72,134,44
+ControlType.Text | System | 393,75,92,38
+ControlType.Button | Storage | 527,75,99,38
+ControlType.Text | Storage | 527,75,99,38
+ControlType.Text | ‎Windows (C:) - 149 GB | 394,132,794,38
+ControlType.ProgressBar | 99.0714 percent of disk space used | 394,175,794,12
+ControlType.Text | 148 GB used | 394,191,730,16
+ControlType.Text | 1.39 GB free | 1124,191,64,16
+ControlType.Group | Temporary files, 595 MB out of 148 GB. used | 394,231,794,69
+ControlType.ProgressBar | Busy  | 567,248,20,20
+ControlType.Text | 595 MB/148 GB used | 1031,248,112,24
+ControlType.ProgressBar | Temporary files | 453,272,690,12
+ControlType.Button | Temporary files, 595 MB out of 148 GB. used | 1147,250,32,32
+ControlType.Hyperlink | Show more categories | 394,309,123,18
+ControlType.Group | Storage management | 394,359,794,241
+ControlType.Text | Storage management | 394,359,794,19
+ControlType.Group | Storage Sense | 394,386,794,70
+ControlType.Text | Storage Sense | 453,404,88,19
+ControlType.Text | Automatically free up space, delete temporary files, and manage locally available cloud content | 453,423,515,16
+ControlType.Button | Storage Sense | 1071,401,72,40
+ControlType.Button | Storage Sense | 1147,405,32,32
+ControlType.Group | Cleanup recommendations | 394,459,794,69
+ControlType.Text | Cleanup recommendations | 453,474,167,19
+ControlType.Text | Over 5.00 GB of storage available. | 453,495,690,16
+ControlType.Button | Cleanup recommendations | 1147,478,32,32
+ControlType.Group | Advanced storage settings | 394,531,794,69
+ControlType.Text | Advanced storage settings | 453,548,164,19
+ControlType.Text | Backup options, Storage Spaces, other disks and volumes | 453,567,310,16
+ControlType.Button | Show more settings | 1147,550,32,32
+ControlType.Group | Give feedback | 394,632,121,20
+ControlType.Hyperlink | Give feedback | 426,632,89,20
+ControlType.Text | Give feedback | 427,633,87,19
+ControlType.TitleBar | Settings | 68,28,1144,23
+ControlType.MenuBar | System Menu Bar | 68,28,22,22
+ControlType.MenuItem | System | 68,28,22,22

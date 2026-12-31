@@ -1,0 +1,99 @@
+﻿ControlType.Pane | Downloads | 108,176,1064,456
+ControlType.StatusBar | Status bar | 108,608,1064,24
+ControlType.Group | Property Field | 115,608,52,24
+ControlType.Text | 4 items | 120,608,42,24
+ControlType.Group | View Modes | 1120,608,48,24
+ControlType.RadioButton | Details | 1120,608,24,24
+ControlType.RadioButton | Large Icons | 1144,608,24,24
+ControlType.Pane | Control Host | 110,176,154,432
+ControlType.Tree | Namespace Tree Control | 110,176,154,432
+ControlType.ScrollBar | Vertical Scroll Bar | 247,176,17,432
+ControlType.Button | Back by small amount | 247,176,17,17
+ControlType.Thumb | Thumb | 247,193,17,341
+ControlType.Button | Forward by large amount | 247,534,17,57
+ControlType.Button | Forward by small amount | 247,591,17,17
+ControlType.TreeItem | Home | 161,182,37,32
+ControlType.TreeItem | Gallery | 161,214,40,32
+ControlType.TreeItem | Desktop | 161,278,47,32
+ControlType.TreeItem | Downloads | 161,310,63,32
+ControlType.TreeItem | Documents | 161,342,65,32
+ControlType.TreeItem | Pictures | 161,374,46,32
+ControlType.TreeItem | Music | 161,406,36,32
+ControlType.TreeItem | Videos | 161,438,39,32
+ControlType.TreeItem | This PC | 161,502,44,32
+ControlType.TreeItem | Temp (D:) | 161,534,56,32
+ControlType.TreeItem | Network | 161,566,49,32
+ControlType.TreeItem | Linux | 161,598,32,32
+ControlType.Pane | Shell Folder View | 268,176,904,432
+ControlType.List | Items View | 268,176,904,432
+ControlType.Header | Header | 268,176,904,25
+ControlType.SplitButton | Name | 268,176,272,25
+ControlType.Button | Filter dropdown | 524,176,15,25
+ControlType.SplitButton | Date modified | 540,176,144,25
+ControlType.Button | Filter dropdown | 668,176,15,25
+ControlType.SplitButton | Type | 684,176,120,25
+ControlType.Button | Filter dropdown | 788,176,15,25
+ControlType.SplitButton | Size | 804,176,80,25
+ControlType.Button | Filter dropdown | 868,176,15,25
+ControlType.Group | Today | 268,207,904,139
+ControlType.Group | Today | 268,207,904,27
+ControlType.Button | Collapse Group | 272,209,15,21
+ControlType.Edit | Name | 287,209,44,21
+ControlType.ListItem | phone-backup-2023 | 282,235,598,24
+ControlType.Edit | Name | 304,238,236,19
+ControlType.Edit | Date modified | 540,238,144,19
+ControlType.Edit | Type | 684,238,120,19
+ControlType.Edit | Size | 804,238,80,19
+ControlType.ListItem | invoice-march | 282,263,598,24
+ControlType.Edit | Name | 304,266,236,19
+ControlType.Edit | Date modified | 540,266,144,19
+ControlType.Edit | Type | 684,266,120,19
+ControlType.Edit | Size | 804,266,80,19
+ControlType.ListItem | family-photo | 282,291,598,24
+ControlType.Edit | Name | 304,294,236,19
+ControlType.Edit | Date modified | 540,294,144,19
+ControlType.Edit | Type | 684,294,120,19
+ControlType.Edit | Size | 804,294,80,19
+ControlType.ListItem | class-notes.docx | 282,319,598,24
+ControlType.Edit | Name | 304,322,236,19
+ControlType.Edit | Date modified | 540,322,144,19
+ControlType.Edit | Type | 684,322,120,19
+ControlType.Edit | Size | 804,322,80,19
+ControlType.TabItem | Downloads | 112,48,248,32
+ControlType.Text | Downloads | 151,56,61,15
+ControlType.Button | Close Tab | 319,52,32,24
+ControlType.Button | Add New Tab | 363,53,32,24
+ControlType.Button | Back | 119,88,32,32
+ControlType.Button | Forward | 167,88,32,32
+ControlType.Button | Up to "runneradmin" (Alt + Up Arrow) | 215,88,32,32
+ControlType.Button | Refresh "Downloads" (F5) | 263,88,32,32
+ControlType.Edit | Address Bar | 309,88,602,32
+ControlType.SplitButton | This PC | 322,92,51,24
+ControlType.SplitButton | More | 373,92,31,24
+ControlType.SplitButton | Windows (C:) | 404,92,122,24
+ControlType.Text | Windows (C:) | 413,94,81,19
+ControlType.SplitButton | Users | 526,92,75,24
+ControlType.Text | Users | 535,94,34,19
+ControlType.SplitButton | runneradmin | 601,92,121,24
+ControlType.Text | runneradmin | 610,94,80,19
+ControlType.SplitButton | Downloads | 722,92,111,24
+ControlType.Text | Downloads | 731,94,69,19
+ControlType.Edit |  Search Downloads | 919,88,242,32
+ControlType.Text |  Search Downloads | 930,94,118,19
+ControlType.Button | New | 114,129,86,46
+ControlType.Button | Cut | 211,129,40,46
+ControlType.Button | Copy | 259,129,40,46
+ControlType.Button | Paste | 307,129,40,46
+ControlType.Button | Rename | 355,129,40,46
+ControlType.Button | Share | 403,129,40,46
+ControlType.Button | Delete | 451,129,40,46
+ControlType.Button | Sort | 502,129,84,46
+ControlType.Button | View | 590,129,87,46
+ControlType.Button | More options | 684,129,48,46
+ControlType.Button | Details | 1077,129,85,46
+ControlType.TitleBar | Downloads - File Explorer | 108,48,1064,23
+ControlType.MenuBar | System Menu Bar | 108,48,22,22
+ControlType.MenuItem | System | 108,48,22,22
+ControlType.Button | Minimize | 1033,41,47,30
+ControlType.Button | Maximize | 1080,41,46,30
+ControlType.Button | Close | 1126,41,47,30

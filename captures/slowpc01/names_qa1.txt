@@ -1,0 +1,8 @@
+﻿ControlType.Pane | Microsoft Quick Assist | 8,31,462,633
+ControlType.Pane | Microsoft Quick Assist - Web content | 8,31,462,633
+ControlType.TitleBar | Quick Assist | 8,8,462,23
+ControlType.MenuBar | System Menu Bar | 8,8,22,22
+ControlType.MenuItem | System | 8,8,22,22
+ControlType.Button | Minimize | 331,1,47,30
+ControlType.Button | Maximize | 378,1,46,30
+ControlType.Button | Close | 424,1,47,30

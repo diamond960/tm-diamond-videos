@@ -1,0 +1,18 @@
+﻿ControlType.Button | Start | 418,672,45,48
+ControlType.Button | Search | 465,680,220,32
+ControlType.Text | Search | 502,686,42,19
+ControlType.Button | Task View | 687,672,44,48
+ControlType.Button | File Explorer pinned | 731,672,44,48
+ControlType.Button | Microsoft Edge pinned | 775,672,44,48
+ControlType.Button | Task Manager - 1 running window | 819,672,44,48
+ControlType.Button | Show Hidden Icons | 1078,672,32,48
+ControlType.Button | Network Network
+Internet access
+
+Ethernet 4
+No internet access | 1110,672,28,48
+ControlType.Button | Volume No audio device is installed | 1138,672,28,48
+ControlType.Button | Clock 12:42 PM
+‎12/‎31/‎2026 | 1166,672,74,48
+ControlType.Button | Notifications No new notifications (Do not disturb on) | 1240,672,28,48
+ControlType.Button | Show Desktop | 1268,672,12,48

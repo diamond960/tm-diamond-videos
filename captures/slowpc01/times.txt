@@ -1,0 +1,12 @@
+os: Microsoft Windows Server 2025 Datacenter cores: 4
+healthy: 10.66 s
+healthy: 10.83 s
+healthy: 10.66 s
+cpu hog running: 11.01 s
+cpu hog running: 10.90 s
+cpu hog running: 10.70 s
+after end task: 10.92 s
+after end task: 11.06 s
+after end task: 10.60 s
+free before file: 24.3 GB, big file 22.9 GB, free now 1.39 GB
+free after: 24.3 GB

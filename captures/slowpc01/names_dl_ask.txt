@@ -1,0 +1,17 @@
+﻿ControlType.CheckBox | More details | 194,282,94,21
+ControlType.Group | Recycling 1 item from Downloads - Interrupted - 0% complete | 168,93,447,177
+ControlType.Text | This file is too big to recycle
+
+Do you want to permanently delete it? | 194,105,395,45
+ControlType.Text | phone-backup-2023 | 263,157,107,15
+ControlType.Text | Type: Compressed (zipped) Folder
+Size: 22.9 GB
+Date modified: ‎12/‎31/‎2026 ‏‎12:44 PM | 263,172,190,45
+ControlType.Button | Yes | 393,229,93,26
+ControlType.Button | No | 496,229,93,26
+ControlType.TitleBar | Delete File | 168,70,447,23
+ControlType.MenuBar | System Menu Bar | 168,70,22,22
+ControlType.MenuItem | System | 168,70,22,22
+ControlType.Button | Minimize | 476,63,47,30
+ControlType.Button | Maximize | 523,63,46,30
+ControlType.Button | Close | 569,63,47,30

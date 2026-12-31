@@ -1,0 +1,71 @@
+﻿ControlType.Pane | This PC | 108,176,1064,456
+ControlType.StatusBar | Status bar | 108,608,1064,24
+ControlType.Group | Property Field | 115,608,52,24
+ControlType.Text | 2 items | 120,608,42,24
+ControlType.Group | View Modes | 1120,608,48,24
+ControlType.RadioButton | Details | 1120,608,24,24
+ControlType.RadioButton | Large Icons | 1144,608,24,24
+ControlType.Pane | Control Host | 110,176,154,432
+ControlType.Tree | Namespace Tree Control | 110,176,154,432
+ControlType.ScrollBar | Vertical Scroll Bar | 247,176,17,432
+ControlType.Button | Back by small amount | 247,176,17,17
+ControlType.Thumb | Thumb | 247,193,17,341
+ControlType.Button | Forward by large amount | 247,534,17,57
+ControlType.Button | Forward by small amount | 247,591,17,17
+ControlType.TreeItem | Home | 161,182,37,32
+ControlType.TreeItem | Gallery | 161,214,40,32
+ControlType.TreeItem | Desktop | 161,278,47,32
+ControlType.TreeItem | Downloads | 161,310,63,32
+ControlType.TreeItem | Documents | 161,342,65,32
+ControlType.TreeItem | Pictures | 161,374,46,32
+ControlType.TreeItem | Music | 161,406,36,32
+ControlType.TreeItem | Videos | 161,438,39,32
+ControlType.TreeItem | This PC | 161,502,44,32
+ControlType.TreeItem | Temp (D:) | 161,534,56,32
+ControlType.TreeItem | Network | 161,566,49,32
+ControlType.TreeItem | Linux | 161,598,32,32
+ControlType.Pane | Shell Folder View | 268,176,904,432
+ControlType.List | Items View | 268,176,904,432
+ControlType.Group | Devices and drives | 268,182,904,83
+ControlType.Group | Devices and drives | 268,182,904,27
+ControlType.Button | Collapse Group | 272,184,15,21
+ControlType.Edit | Name | 287,184,127,21
+ControlType.ListItem | Windows (C:) | 282,210,250,52
+ControlType.Edit | Name | 337,212,191,16
+ControlType.Edit | Space used | 337,228,191,15
+ControlType.Edit | Available space | 337,243,191,16
+ControlType.ListItem | Temp (D:) | 536,210,250,52
+ControlType.Edit | Name | 591,212,191,16
+ControlType.Edit | Space used | 591,228,191,15
+ControlType.Edit | Available space | 591,243,191,16
+ControlType.TabItem | This PC | 112,48,248,32
+ControlType.Text | This PC | 151,56,40,15
+ControlType.Button | Close Tab | 319,52,32,24
+ControlType.Button | Add New Tab | 363,53,32,24
+ControlType.Button | Back | 119,88,32,32
+ControlType.Button | Forward | 167,88,32,32
+ControlType.Button | Up to "Desktop" (Alt + Up Arrow) | 215,88,32,32
+ControlType.Button | Refresh "This PC" (F5) | 263,88,32,32
+ControlType.Edit | Address Bar | 309,88,602,32
+ControlType.SplitButton | This PC | 322,92,51,24
+ControlType.SplitButton | This PC | 373,92,87,24
+ControlType.Text | This PC | 382,94,45,19
+ControlType.Edit |  Search This PC | 919,88,242,32
+ControlType.Text |  Search This PC | 930,94,94,19
+ControlType.Button | New | 114,129,86,46
+ControlType.Button | Cut | 211,129,40,46
+ControlType.Button | Copy | 259,129,40,46
+ControlType.Button | Paste | 307,129,40,46
+ControlType.Button | Rename | 355,129,40,46
+ControlType.Button | Share | 403,129,40,46
+ControlType.Button | Delete | 451,129,40,46
+ControlType.Button | Sort | 502,129,84,46
+ControlType.Button | View | 590,129,87,46
+ControlType.Button | More options | 684,129,48,46
+ControlType.Button | Details | 1077,129,85,46
+ControlType.TitleBar | This PC - File Explorer | 108,48,1064,23
+ControlType.MenuBar | System Menu Bar | 108,48,22,22
+ControlType.MenuItem | System | 108,48,22,22
+ControlType.Button | Minimize | 1033,41,47,30
+ControlType.Button | Maximize | 1080,41,46,30
+ControlType.Button | Close | 1126,41,47,30
