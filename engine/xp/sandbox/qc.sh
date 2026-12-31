@@ -1,0 +1,2 @@
+# qc.sh FILE N COLS WIDTH -> length, loudness, sheet /home/user/q.jpg
+D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 $1); echo dur $D; ffmpeg -hide_banner -i $1 -af ebur128=peak=true -f null - 2>&1 | tail -12 | grep -E "I:|Peak:" ; mkdir -p /home/user/q; rm -f /home/user/q/*; for i in $(seq 0 $(($2-1))); do ffmpeg -v error -y -ss $(python3 -c "print($D*($i+.5)/$2)") -i $1 -frames:v 1 -vf scale=$4:-1 /home/user/q/$(printf %03d $i).jpg; done; montage /home/user/q/*.jpg -tile ${3}x -geometry +3+3 -quality 72 /home/user/q.jpg; ls -la /home/user/q.jpg $1
