@@ -1,4 +1,4 @@
-// long/21: one desk, one slow computer, three hidden reasons. Hard facts = real captures of a practice PC (capture/slowpc01 + slowpc05); Quick Assist is the real app window.
+// long/21: one desk, one slow computer, three hidden reasons. Hard facts = real captures of a practice PC (capture/slowpc01 + slowpc06); Quick Assist is the real app window.
 const EMO = ["worker","workerf","house","warn","check","cross","chat","thief","scream","phone","phonecall","globe","desktop","trash","folder","pkg","shield","eyes","wind","disk","handup","mouse","relief","sun","lock","glass","headset","bars","watch","speech","key"];
 const FLG = [], SHOTS = Object.fromEntries("desk winx red dl0 dls dlk ask done ok su0 s0 o0 s1 o1 s2 o2 s3 o3 up mem qa ql t0 th tc c0 c1 c2 c3 c4 c5 sel a0 a1 a2 a3 a4 a5 calm pb pd".split(" ").map(k => [k, k + ".png"]));
 const CAM = [[-9, ...MW(330, 150), 3.2]], cam = (t, x, y, z, d) => CAM.push([t, x, y, z, d]), mcam = (t, px, py, z, d) => cam(t, ...MW(px, py), z, d);

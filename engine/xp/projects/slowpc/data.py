@@ -1,6 +1,6 @@
 # long/21 "How to troubleshoot a user's slow computer remotely" (owner topic 2026-12-31). ONE test: a practice PC slowed on purpose in 3 ways; can we find all 3 without touching it?
 # Weakest opening = "in this video"; strongest moment = Task Manager at 9x% (opening). Loop: "the one problem nobody can fix from far away" -> closes in f7.
-# All screens are real captures of a practice PC made 2026-12-31 (capture/slowpc01, slowpc05). Quick Assist facts: Microsoft Support + Microsoft Learn.
+# All screens are real captures of a practice PC made 2026-12-31 (capture/slowpc01, slowpc06). Quick Assist facts: Microsoft Support + Microsoft Learn.
 SEGS = []
 def seg(id, L, **kw): SEGS.append(dict(seg=id, s=[(k, t, [], g) for k, t, g in L], b1="", name="", **kw))
 seg("hook", [

@@ -1,4 +1,4 @@
-param([string]$CapName = 'slowpc05')
+param([string]$CapName = 'slowpc06')
 . "$PSScriptRoot/../engine/wincap.ps1"
 # Remote slow-PC video: a practice PC slowed on purpose in 3 ways (CPU hog, full disk, startup apps). Real before/after.
 Add-Type @"
@@ -30,10 +30,11 @@ robocopy C:\Windows\System32 C:\Old-Photos *.dll *.exe /S /R:0 /W:0 /NFL /NDL /N
 robocopy C:\Old-Photos C:\Old-Photos2 /S /R:0 /W:0 /NFL /NDL /NJH /NP /MT:8 | Out-Null
 Write-Host ("folder GB: " + ((Get-ChildItem C:\Old-Photos -Recurse -File | Measure-Object Length -Sum).Sum/1GB))
 function Hog { Remove-Item C:\old-backup.7z* -Force -ErrorAction SilentlyContinue; $q = 'cmd /c exit'; $cl = '"' + $z + '" a -mx7 -md=32m -mmt=16 C:\old-backup.7z C:\Old-Photos C:\Old-Photos2'; $su = ([wmiclass]'Win32_ProcessStartup').CreateInstance(); $su.ShowWindow = 0; (([wmiclass]'Win32_Process').Create($cl, 'C:\', $su) | Select-Object ReturnValue, ProcessId | Out-Host)
-  Start-Sleep 12; if (-not (Get-Process 7z -ErrorAction SilentlyContinue)) { Get-Content C:\hog.txt, C:\hogerr.txt | Out-Host; Write-Host 'HOG FALLBACK'; Start-Process $z -ArgumentList 'b','500','-mmt16','-md26' -WindowStyle Hidden; Start-Sleep 8 } }
+  Start-Sleep 2; $me = (Get-Process -Id $PID).PriorityClass; Get-Process 7z | ForEach-Object { $_.PriorityClass = $me }; Add-Content $logf "priority: $me"; Start-Sleep 10; if (-not (Get-Process 7z -ErrorAction SilentlyContinue)) { Get-Content C:\hog.txt, C:\hogerr.txt | Out-Host; Write-Host 'HOG FALLBACK'; Start-Process $z -ArgumentList 'b','500','-mmt16','-md26' -WindowStyle Hidden; Start-Sleep 8 } }
 Hog
 (Get-Counter '\Processor(_Total)\% Processor Time' -SampleInterval 2 -MaxSamples 3).CounterSamples.CookedValue | Out-Host
 Time-Job 'cpu hog running'
+Add-Content $logf ('7z alive before Task Manager: ' + [bool](Get-Process 7z -ErrorAction SilentlyContinue))
 Tm-Front; Shot 'tm0'
 Btn '^Processes$' 'ListItem' | Out-Null; Start-Sleep 2; Shot 'tm_proc'; Dump-Names 'tm_proc'
 $h = $null; foreach ($ty in 'HeaderItem','Button','Text','') { if (-not $h) { $h = Find-RectLike '^CPU|CPU$' $ty } }
