@@ -35,7 +35,7 @@ seg("f5", [
  ("x", "Pick the ones they don't need, and press Disable. That doesn't delete anything. They still open when you click them. Just leave the security one alone.", 1.0),
 ], n=5)
 seg("f6", [
- ("x", "Three out of three. So, did it work? I gave this computer the same small job, before and after. Before, [53|fifty three] seconds. After, [12|twelve].", 0.4),
+ ("x", "Three out of three. So, did it work? I gave this computer the same small job, before and after. Before, it took [53|fifty three] seconds. Now it takes [12.|twelve.]", 0.4),
  ("x", "A restart helps too. But it cuts your connection. So get their phone number first.", 0.3),
  ("x", "And don't tell them it's fixed. Ask them to open the thing that was slow. When they smile, press Leave.", 0.4),
 ], n=6)
