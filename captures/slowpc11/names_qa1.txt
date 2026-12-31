@@ -1,0 +1,17 @@
+﻿ControlType.Pane | Microsoft Quick Assist | 8,31,462,661
+ControlType.Pane | Microsoft Quick Assist - Web content | 8,31,462,661
+ControlType.Document | Microsoft Quick Assist | 8,31,462,661
+ControlType.Text | Get help | 139,101,252,36
+ControlType.Text | Let someone you trust view your screen or take control of your PC. | 139,152,246,39
+ControlType.Text | Security code from assistant | 139,212,175,19
+ControlType.Edit | Get help Security code from assistant  | 139,240,202,28
+ControlType.Button | Submit | 139,283,121,34
+ControlType.Text | Help someone | 139,421,252,36
+ControlType.Text | Ask someone you know to share their screen.​ | 139,472,233,39
+ControlType.Button | Help someone Help someone | 139,527,121,34
+ControlType.TitleBar | Quick Assist | 8,8,462,23
+ControlType.MenuBar | System Menu Bar | 8,8,22,22
+ControlType.MenuItem | System | 8,8,22,22
+ControlType.Button | Minimize | 331,1,47,30
+ControlType.Button | Maximize | 378,1,46,30
+ControlType.Button | Close | 424,1,47,30

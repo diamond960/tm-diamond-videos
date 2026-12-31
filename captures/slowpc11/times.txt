@@ -1,0 +1,12 @@
+os: Microsoft Windows 11 Enterprise cores: 4
+healthy: 13.99 s
+healthy: 14.07 s
+healthy: 13.94 s
+cpu hog running: 15.23 s
+cpu hog running: 14.31 s
+cpu hog running: 15.21 s
+after end task: 13.96 s
+after end task: 14.10 s
+after end task: 13.99 s
+free before file: 121.2 GB, big file 119.8 GB, free now 1.39 GB
+free after: 120.9 GB
