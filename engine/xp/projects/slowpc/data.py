@@ -22,20 +22,20 @@ seg("f3", [
  ("x", "Okay, we're in. Right click their Start button, and choose Task Manager.", 0.3),
  ("x", "Now click the word [CPU.|C P U.] The hungriest app jumps to the top. And there it is. [7-Zip,|Seven Zip,] eating almost the whole computer.", 0.3),
  ("x", "It's packing a giant backup that nobody remembered. But wait. Don't close it yet. Ask them. Do you need this?", 0.3),
- ("x", "They say no. So press End task. And watch that number fall.", 0.4),
+ ("x", "They say no. So press End task. And watch that number fall.", 1.5),
 ], n=3)
 seg("f4", [
  ("x", "One down. Now open This [PC.|P C.] See the red bar? About one gig left. Windows has no room to breathe.", 0.3),
  ("x", "Open Downloads, and click Size. The biggest file comes to the top. An old phone backup. Almost [23|twenty three] gigs.", 0.3),
  ("x", "Never delete it because you think it's junk. Ask. And read this message. Too big to recycle. So once you press Yes, it's gone for good.", 0.3),
- ("x", "They already have a copy. So, yes. And look. The red is gone.", 0.4),
+ ("x", "They already have a copy. So, yes. And look. The red is gone.", 1.0),
 ], n=4)
 seg("f5", [
  ("x", "Two down. The last one hides in the morning. Go back to Task Manager, and open Startup apps. All of these wake up the second the computer does.", 0.3),
- ("x", "Pick the ones they don't need, and press Disable. That doesn't delete anything. They still open when you click them. Just leave the security one alone.", 0.4),
+ ("x", "Pick the ones they don't need, and press Disable. That doesn't delete anything. They still open when you click them. Just leave the security one alone.", 1.0),
 ], n=5)
 seg("f6", [
- ("x", "Three out of three. So, did it work? I gave this computer the same small job, before and after. Before, [30|thirty] seconds. After, [11|eleven].", 0.4),
+ ("x", "Three out of three. So, did it work? I gave this computer the same small job, before and after. Before, [53|fifty three] seconds. After, [12|twelve].", 0.4),
  ("x", "A restart helps too. But it cuts your connection. So get their phone number first.", 0.3),
  ("x", "And don't tell them it's fixed. Ask them to open the thing that was slow. When they smile, press Leave.", 0.4),
 ], n=6)
