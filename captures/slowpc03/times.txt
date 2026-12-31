@@ -1,0 +1,13 @@
+os: Microsoft Windows Server 2025 Datacenter cores: 4
+healthy: 12.41 s
+healthy: 12.26 s
+healthy: 12.22 s
+cpu hog running: 38.89 s
+cpu hog running: 50.30 s
+cpu hog running: 46.72 s
+after end task: 13.85 s
+after end task: 12.28 s
+after end task: 12.38 s
+hog again: 31.83 s
+hog again: 57.84 s
+hog again: 48.00 s
