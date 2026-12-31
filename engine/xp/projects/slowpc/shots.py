@@ -11,8 +11,9 @@ for d, m in ((sys.argv[3] if len(sys.argv) > 3 else 'slowpc01', A), (sys.argv[4]
         im = Image.open(g[0]).convert('RGB')
         if k in WM:
             x0, y0, x1, y1 = 1084, 620, 1280, 668; p = im.load()
+            av = lambda x, y: [sum(p[min(1279, max(0, x + d)), y - e][i] for d in range(-14, 15) for e in (0, 1, 2)) / 87 for i in range(3)]
             for x in range(x0, x1):
-                for y in range(y0, y1):
-                    a, b = p[x, y0 - 3], p[x, y1 + 2]; f = (y - y0) / (y1 - y0); p[x, y] = tuple(int(a[i] * (1 - f) + b[i] * f) for i in range(3))
+                a, b = av(x, y0 - 3), av(x, y1 + 2)
+                for y in range(y0, y1): f = (y - y0) / (y1 - y0); p[x, y] = tuple(int(a[i] * (1 - f) + b[i] * f) for i in range(3))
         im.save(f'{O}/{k}.png')
 print('SHOTS', len(os.listdir(O)))
