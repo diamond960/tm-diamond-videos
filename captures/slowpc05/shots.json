@@ -1,0 +1,508 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       640,
+                       360
+                   ],
+        "note":  "",
+        "label":  "tm0",
+        "file":  "001_tm0.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       24,
+                       108
+                   ],
+        "note":  "",
+        "label":  "tm_proc",
+        "file":  "002_tm_proc.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  3,
+        "rects":  {
+                      "cpu":  {
+                                  "y":  96,
+                                  "w":  73,
+                                  "h":  48,
+                                  "name":  "CPU 19%. Press Enter to change sorting.",
+                                  "x":  404
+                              }
+                  },
+        "cursor":  [
+                       24,
+                       108
+                   ],
+        "note":  "",
+        "label":  "tm_hdr",
+        "file":  "003_tm_hdr.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       120
+                   ],
+        "note":  "",
+        "label":  "tm_click1",
+        "file":  "004_tm_click1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       120
+                   ],
+        "note":  "",
+        "label":  "tm_cpu0",
+        "file":  "005_tm_cpu0.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  6,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       120
+                   ],
+        "note":  "",
+        "label":  "tm_cpu1",
+        "file":  "006_tm_cpu1.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  7,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       120
+                   ],
+        "note":  "",
+        "label":  "tm_cpu2",
+        "file":  "007_tm_cpu2.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  8,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       120
+                   ],
+        "note":  "",
+        "label":  "tm_cpu3",
+        "file":  "008_tm_cpu3.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  9,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       120
+                   ],
+        "note":  "",
+        "label":  "tm_cpu4",
+        "file":  "009_tm_cpu4.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  10,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       440,
+                       120
+                   ],
+        "note":  "",
+        "label":  "tm_cpu5",
+        "file":  "010_tm_cpu5.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  11,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       150,
+                       158
+                   ],
+        "note":  "",
+        "label":  "tm_sel",
+        "file":  "011_tm_sel.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  12,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       150,
+                       158
+                   ],
+        "note":  "",
+        "label":  "tm_selb",
+        "file":  "012_tm_selb.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  13,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       24,
+                       148
+                   ],
+        "note":  "",
+        "label":  "perf_busy",
+        "file":  "013_perf_busy.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  14,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       150,
+                       158
+                   ],
+        "note":  "",
+        "label":  "tm_sel2",
+        "file":  "014_tm_sel2.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  15,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1050,
+                       69
+                   ],
+        "note":  "",
+        "label":  "tm_end0",
+        "file":  "015_tm_end0.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  16,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1050,
+                       69
+                   ],
+        "note":  "",
+        "label":  "tm_after0",
+        "file":  "016_tm_after0.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  17,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1050,
+                       69
+                   ],
+        "note":  "",
+        "label":  "tm_after1",
+        "file":  "017_tm_after1.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  18,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1050,
+                       69
+                   ],
+        "note":  "",
+        "label":  "tm_after2",
+        "file":  "018_tm_after2.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  19,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1050,
+                       69
+                   ],
+        "note":  "",
+        "label":  "tm_after3",
+        "file":  "019_tm_after3.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  20,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1050,
+                       69
+                   ],
+        "note":  "",
+        "label":  "tm_after4",
+        "file":  "020_tm_after4.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  21,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1050,
+                       69
+                   ],
+        "note":  "",
+        "label":  "tm_after5",
+        "file":  "021_tm_after5.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  22,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1050,
+                       69
+                   ],
+        "note":  "",
+        "label":  "tm_calm",
+        "file":  "022_tm_calm.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  23,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1050,
+                       69
+                   ],
+        "note":  "",
+        "label":  "perf_drop",
+        "file":  "023_perf_drop.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  24,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1050,
+                       69
+                   ],
+        "note":  "",
+        "label":  "perf_drop2",
+        "file":  "024_perf_drop2.png"
+    },
+    {
+        "fg":  {
+                   "y":  0,
+                   "w":  1280,
+                   "h":  720,
+                   "title":  "Program Manager",
+                   "x":  0
+               },
+        "i":  25,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1050,
+                       69
+                   ],
+        "note":  "",
+        "label":  "perf_calm",
+        "file":  "025_perf_calm.png"
+    }
+]
