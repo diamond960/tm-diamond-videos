@@ -1,0 +1,9 @@
+﻿[0.6 s]
+cmd : INFO: Could not find files for the given pattern(s).
+At D:\a\tm-diamond-videos\tm-diamond-videos\capture\inv22_01.ps1:7 char:21
++ Save 'wmic_where' { cmd /c "where wmic" }
++                     ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (INFO: Could not...ven pattern(s).:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+

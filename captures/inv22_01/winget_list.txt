@@ -1,0 +1,81 @@
+﻿[1.3 s]
+
+   - 
+                                                                                                                        
+The `msstore` source requires that you view the following agreements before using.
+Terms of Transaction: https://aka.ms/microsoft-store-terms-of-transaction
+The source requires the current machine's 2-letter geographic region to be sent to the backend service to function properly (ex. "US").
+
+
+   - 
+                                                                                                                        
+Name                                     Id                                       Version         Available      Source
+-----------------------------------------------------------------------------------------------------------------------
+7-Zip 26.06 (x64)                        7zip.7zip                                26.06           26.07          winget
+Git                                      Git.Git                                  2.56.1.2                       winget
+ImageMagick 7.1.2-25 Q16-HDRI (64-bit) … ImageMagick.ImageMagick                  7.1.2.25        7.1.2.38       winget
+Miniconda3 py314_26.10.0-0 (Python 3.14… Anaconda.Miniconda3                      py314_26.10.0-0                winget
+Mozilla Firefox (x64 en-US)              ARP\Machine\X64\Mozilla Firefox          162.0                          
+Mozilla Maintenance Service              ARP\Machine\X64\MozillaMaintenanceServi… 162.0                          
+OpenSSL 3.6.5 (64-bit)                   ShiningLight.OpenSSL.Dev                 3.6.5           4.1.1          winget
+PostgreSQL 17                            PostgreSQL.PostgreSQL.17                 17.12-4                        winget
+R for Windows 4.6.2                      RProject.R                               4.6.2                          winget
+Rtools 4.5 (6768-6492)                   RProject.Rtools                          4.5.6768                       winget
+AWS Command Line Interface v2            Amazon.AWSCLI                            2.43.7.0        2.44.8         winget
+Microsoft ODBC Driver 17 for SQL Server  Microsoft.msodbcsql.17                   17.10.6.1       17.11.1.1      winget
+Strawberry Perl (64-bit)                 StrawberryPerl.StrawberryPerl            5.42.1          5.42.3.2       winget
+MongoDB 7.0.50 2008R2Plus SSL (64 bit)   MongoDB.Server                           7.0.50          9.0.9          winget
+Microsoft Windows Application Compatibi… ARP\Machine\X64\{22221111-1111-1111-111… Unknown                        
+Microsoft Azure CLI (64-bit)             Microsoft.AzureCLI                       2.94.1                         winget
+MySQL Server 8.4                         Oracle.MySQL                             8.4.13                         winget
+CMake                                    Kitware.CMake                            4.5.0           4.5.2          winget
+Microsoft SQL Server Data-Tier Applicat… Microsoft.SqlPackage.NETFramework        170.6.60.2                     winget
+PowerShell 7-x64                         ARP\Machine\X64\{4459916E-F97B-437A-B80… 7.6.11.0                       
+Microsoft Azure Service Fabric SDK       Microsoft.ServiceFabricSDK               8.7.157.1                      winget
+Microsoft Web Platform Installer 5.1     Microsoft.webpicmd                       5.1.51515.0                    winget
+Microsoft .NET SDK 11.0.101 (x64) from … ARP\Machine\X64\{4EF8D620-3C15-4073-BE9… 44.11.52492                    
+Azure Cosmos DB Emulator                 Microsoft.Azure.CosmosEmulator           2.14.29                        winget
+Microsoft System CLR Types for SQL Serv… Microsoft.CLRTypesSQLServer.2019         15.0.2000.5                    winget
+Microsoft Visual Studio Installer        ARP\Machine\X64\{6F320B93-EE3C-4826-85E… 4.13.39.59135                  
+Google Chrome                            Google.Chrome                            159.0.8154.59   159.0.8154.113 winget
+MongoDB Shell                            MongoDB.Shell                            2.14.4                         winget
+Node.js                                  OpenJS.NodeJS.22                         22.24.0                        winget
+Microsoft System CLR Types for SQL Serv… ARP\Machine\X64\{A5B947FD-875D-448C-AB7… 13.2.5026.0                    
+Microsoft OLE DB Driver 19 for SQL Serv… Microsoft.SQLServer.OLEDBDriver.19       19.4.1.0        19.4.3.0       winget
+GitHub CLI                               GitHub.cli                               2.107.0         2.108.0        winget
+IIS 10.0 Express                         ARP\Machine\X64\{C21221FC-C5DD-488F-AA8… 10.0.11304                     
+PowerShell Extensions for SQL Server 20… ARP\Machine\X64\{D113B5D0-D291-4FCD-860… 13.2.5026.0                    
+Microsoft Web Deploy 4.0                 Microsoft.WebDeploy                      10.0.9419                      winget
+Microsoft SQL Server 2016 Management Ob… ARP\Machine\X64\{E3806E56-5AF2-4467-A6B… 13.2.5026.0                    
+Microsoft SQL Server 2025 LocalDB        ARP\Machine\X64\{E9279A3D-A613-4CA7-8B0… 17.0.4025.3                    
+AWS SAM Command Line Interface           Amazon.SAM-CLI                           1.175.0         1.176.0        winget
+Visual Studio Enterprise 2026            Microsoft.VisualStudio.Enterprise        18.13.0         18.13.2        winget
+Inno Setup version 6.7.1                 JRSoftware.InnoSetup                     6.7.1           6.7.3          winget
+LLVM                                     LLVM.LLVM                                20.1.8          23.1.7         winget
+Microsoft Edge WebView2 Runtime          Microsoft.EdgeWebView2Runtime            158.0.4370.61   159.0.4402.72  winget
+Windows Application Driver               Microsoft.WindowsApplicationDriver       1.2.1.0                        winget
+vs_CoreEditorFonts                       ARP\Machine\X86\{1851460E-0E63-4117-B5B… 17.7.40001                     
+Windows SDK AddOn                        ARP\Machine\X86\{25857977-2CF7-4941-8C7… 10.1.0.0                       
+Microsoft Edge                           Microsoft.Edge                           159.0.4402.55   159.0.4402.70  winget
+Windows Software Development Kit - Wind… ARP\Machine\X86\{45e335f3-c807-43b8-9ed… 10.1.26100.9457                
+Microsoft SQL Server Integration Servic… Microsoft.DataTools.IntegrationServices  17.0.1016.0                    winget
+WiX Toolset v3.14.1.8722                 WiXToolset.WiXToolset                    3.14.1.8722                    winget
+Microsoft Visual Studio Tools for Appli… ARP\Machine\X86\{C0A2B576-1630-4449-93B… 17.1.37110                     
+sbt 1.12.12                              sbt.sbt                                  1.12.12         2.1.4          winget
+Python Launcher                          Python.Launcher                          3.15.3                         winget
+Microsoft Visual C++ v14 Redistributabl… Microsoft.VCRedist.2015+.x86             14.52.37029.0                  winget
+Microsoft Visual C++ v14 Redistributabl… Microsoft.VCRedist.2015+.x64             14.52.37029.0                  winget
+Windows Software Development Kit - Wind… Microsoft.WindowsSDK.10.0.26100          10.0.26100.7705                winget
+Session Manager Plugin                   Amazon.SessionManagerPlugin              1.2.896.0                      winget
+Microsoft Visual C++ 2013 Redistributab… Microsoft.VCRedist.2013.x64              12.0.40660.0    12.0.40664.0   winget
+App Installer                            Microsoft.AppInstaller                   1.26.510.0      1.30.320       winget
+Microsoft Edge                           MSIX\Microsoft.MicrosoftEdge.Stable_159… 159.0.4402.55                  
+Windows Security                         MSIX\Microsoft.SecHealthUI_1000.29700.1… 1000.29700.100…                
+Microsoft.UI.Xaml.2.8                    Microsoft.UI.Xaml.2.8                    8.2511.26001.0                 winget
+Microsoft Visual C++ 2015 UWP Desktop R… Microsoft.VCLibs.Desktop.14              14.0.33728.0                   winget
+Microsoft Visual C++ 2015 UWP Runtime P… Microsoft.VCLibs.14                      14.0.33519.0                   winget
+Feedback Hub                             MSIX\Microsoft.WindowsFeedbackHub_1.251… 1.2512.16303.0                 
+Windows Terminal                         Microsoft.WindowsTerminal                1.23.20211.0    1.25.3551.0    winget
+Windows Package Manager Source (winget)… MSIX\Microsoft.Winget.Source_2027.101.2… 2027.101.241.20                
+Windows Subsystem for Linux              Microsoft.WSL                            3.0.5.0                        winget
+

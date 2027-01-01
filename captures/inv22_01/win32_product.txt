@@ -1,0 +1,23 @@
+﻿[109.8 s]
+COUNT 411
+
+Name                                                           Version        
+----                                                           -------        
+Microsoft.MacCatalyst.Ref.net11.0_27.2 (x64)                   27.2.11039.0   
+WinRT Intellisense UAP - Other Languages                       10.1.26100.9457
+icecap_collection_neutral                                      18.13.12501    
+Microsoft.NET.Workload.Emscripten.net6.Manifest-11.0.100 (x64) 89.148.63224   
+Microsoft .NET Framework 4.8.1 Targeting Pack                  4.8.09037      
+Microsoft.NETCore.App.Runtime.Mono.android-x64 (x64)           10.0.16.0      
+Universal CRT Tools x86                                        10.1.26100.9457
+Microsoft .NET Toolset 11.0.101 (x64)                          44.11.52492    
+Microsoft .NET SDK 11.0.101 (x64) from Visual Studio           44.11.52492    
+ClickOnce Bootstrapper Package for Microsoft .NET Framework    4.8.09256      
+Windows SDK Signing Tools                                      10.1.26100.9457
+Microsoft.NET.Workload.Emscripten.net9.Manifest-11.0.100 (x64) 89.148.63224   
+Microsoft Azure CLI (64-bit)                                   2.94.1         
+vs_FileTracker_Singleton                                       18.12.12403    
+Python 3.12.10 Development Libraries (64-bit)                  3.12.10150.0   
+
+
+

@@ -1,0 +1,9 @@
+﻿[2.6 s]
+
+FriendlyName      MediaType   HealthStatus         Size
+------------      ---------   ------------         ----
+Msft Virtual Disk Unspecified Healthy      161061273600
+Msft Virtual Disk Unspecified Healthy      161061273600
+
+
+

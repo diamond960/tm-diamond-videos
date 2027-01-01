@@ -1,0 +1,30 @@
+﻿[2.3 s]
+
+   - 
+                                                                                                                        
+
+  ██████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  1024 KB / 4.43 MB
+  █████████████▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  2.00 MB / 4.43 MB
+  ████████████████████▒▒▒▒▒▒▒▒▒▒  3.00 MB / 4.43 MB
+  ███████████████████████████▒▒▒  4.00 MB / 4.43 MB
+  ██████████████████████████████  4.43 MB / 4.43 MB
+                                                                                                                        
+
+  ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  0%
+  ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  0%
+  ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒  1%
+  ████████████████████▒▒▒▒▒▒▒▒▒▒  68%
+  ███████████████████████▒▒▒▒▒▒▒  78%
+  █████████████████████████▒▒▒▒▒  86%
+  ███████████████████████████▒▒▒  93%
+  ███████████████████████████▒▒▒  93%
+  ██████████████████████████████  100%
+                                                                                                                        
+The `msstore` source requires that you view the following agreements before using.
+Terms of Transaction: https://aka.ms/microsoft-store-terms-of-transaction
+The source requires the current machine's 2-letter geographic region to be sent to the backend service to function properly (ex. "US").
+
+Do you agree to all the source agreements terms?
+[Y] Yes  [N] No: An unexpected error occurred while executing the command: 
+0x8a150042 : Error reading input in prompt
+

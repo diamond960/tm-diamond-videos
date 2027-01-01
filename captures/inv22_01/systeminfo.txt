@@ -1,0 +1,62 @@
+﻿[3.1 s]
+
+Host Name:                     runnervm8z2it
+OS Name:                       Microsoft Windows Server 2025 Datacenter
+OS Version:                    10.0.26100 N/A Build 26100
+OS Manufacturer:               Microsoft Corporation
+OS Configuration:              Standalone Server
+OS Build Type:                 Multiprocessor Free
+Registered Owner:              N/A
+Registered Organization:       N/A
+Product ID:                    00491-50000-00001-AA888
+Original Install Date:         12/14/2026, 2:29:25 AM
+System Boot Time:              1/1/2027, 11:18:45 AM
+System Manufacturer:           Microsoft Corporation
+System Model:                  Virtual Machine
+System Type:                   x64-based PC
+Processor(s):                  1 Processor(s) Installed.
+                               [01]: AMD64 Family 25 Model 1 Stepping 1 AuthenticAMD ~2445 Mhz
+BIOS Version:                  Microsoft Corporation Hyper-V UEFI Release v4.1, 1/8/2026
+Windows Directory:             C:\Windows
+System Directory:              C:\Windows\system32
+Boot Device:                   \Device\HarddiskVolume2
+System Locale:                 en-us;English (United States)
+Input Locale:                  en-us;English (United States)
+Time Zone:                     (UTC) Coordinated Universal Time
+Total Physical Memory:         16,379 MB
+Available Physical Memory:     12,858 MB
+Virtual Memory: Max Size:      19,323 MB
+Virtual Memory: Available:     16,741 MB
+Virtual Memory: In Use:        2,582 MB
+Page File Location(s):         D:\pagefile.sys
+Domain:                        WORKGROUP
+Logon Server:                  \\runnervm8z2it
+Hotfix(s):                     3 Hotfix(s) Installed.
+                               [01]: KB5137282
+                               [02]: KB5143580
+                               [03]: KB5134634
+Network Card(s):               2 NIC(s) Installed.
+                               [01]: Mellanox ConnectX-4 Lx Virtual Ethernet Adapter
+                                     Connection Name: Ethernet 4
+                                     DHCP Enabled:    No
+                                     IP address(es)
+                               [02]: Microsoft Hyper-V Network Adapter
+                                     Connection Name: Ethernet 3
+                                     DHCP Enabled:    Yes
+                                     DHCP Server:     168.63.129.16
+                                     IP address(es)
+                                     [01]: 10.1.0.67
+                                     [02]: fe80::337:7633:93d0:a340
+Virtualization-based security: Status: Running
+                               Required Security Properties:
+                               Available Security Properties:
+                                     Base Virtualization Support
+                                     UEFI Code Readonly
+                                     Mode Based Execution Control
+                               Services Configured:
+                               Services Running:
+                               App Control for Business policy: Enforced
+                               App Control for Business user mode policy: Off
+                               Security Features Enabled:
+Hyper-V Requirements:          A hypervisor has been detected. Features required for Hyper-V will not be displayed.
+

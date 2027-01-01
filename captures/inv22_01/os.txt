@@ -1,0 +1,8 @@
+﻿[2.3 s]
+
+OsName                                   OsVersion  CsModel         CsManufacturer       
+------                                   ---------  -------         --------------       
+Microsoft Windows Server 2025 Datacenter 10.0.26100 Virtual Machine Microsoft Corporation
+
+
+

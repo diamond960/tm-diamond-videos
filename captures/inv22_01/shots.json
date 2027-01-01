@@ -1,0 +1,102 @@
+﻿[
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "System Information",
+                   "x":  -8
+               },
+        "i":  1,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1270,
+                       700
+                   ],
+        "note":  "",
+        "label":  "msinfo",
+        "file":  "001_msinfo.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Settings",
+                   "x":  -8
+               },
+        "i":  2,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1270,
+                       700
+                   ],
+        "note":  "",
+        "label":  "about",
+        "file":  "002_about.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Settings",
+                   "x":  -8
+               },
+        "i":  3,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1270,
+                       700
+                   ],
+        "note":  "",
+        "label":  "apps",
+        "file":  "003_apps.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "Task Manager",
+                   "x":  -8
+               },
+        "i":  4,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1270,
+                       700
+                   ],
+        "note":  "",
+        "label":  "taskmgr",
+        "file":  "004_taskmgr.png"
+    },
+    {
+        "fg":  {
+                   "y":  -8,
+                   "w":  1296,
+                   "h":  688,
+                   "title":  "hw.txt - Notepad",
+                   "x":  -8
+               },
+        "i":  5,
+        "rects":  {
+
+                  },
+        "cursor":  [
+                       1270,
+                       700
+                   ],
+        "note":  "",
+        "label":  "hwtxt",
+        "file":  "005_hwtxt.png"
+    }
+]

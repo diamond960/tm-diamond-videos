@@ -1,0 +1,10 @@
+﻿[0 s]
+cmd : 'wmic' is not recognized as an internal or external command,
+At D:\a\tm-diamond-videos\tm-diamond-videos\capture\inv22_01.ps1:8 char:22
++ Save 'wmic_serial' { cmd /c "wmic bios get serialnumber" }
++                      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ('wmic' is not r...ternal command,:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+operable program or batch file.
+

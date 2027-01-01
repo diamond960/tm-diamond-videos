@@ -1,0 +1,10 @@
+﻿[0.1 s]
+
+DriveLetter FriendlyName      FileSystemType DriveType HealthStatus OperationalStatus SizeRemaining      Size
+----------- ------------      -------------- --------- ------------ ----------------- -------------      ----
+                              FAT32          Fixed     Healthy      OK                     60.67 MB     95 MB
+C           Windows           NTFS           Fixed     Healthy      OK                     27.78 GB 149.89 GB
+D           Temporary Storage NTFS           Fixed     Healthy      OK                    144.74 GB    150 GB
+
+
+
