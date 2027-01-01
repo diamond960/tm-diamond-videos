@@ -1,0 +1,28 @@
+{
+ "lines": [
+  [
+   "WHAT'S",
+   "yellow",
+   215
+  ],
+  [
+   "INSIDE THIS",
+   "red",
+   168
+  ],
+  [
+   "PC?",
+   "yellow",
+   250
+  ]
+ ],
+ "checks": [
+  "FREE",
+  "NO APP",
+  "FAST"
+ ],
+ "strip": "<span class=\"R\">2</span>&nbsp;<span class=\"G\">COMMANDS</span>",
+ "corner": "WMIC IS<br>GONE!",
+ "corner_fs": 46,
+ "screen": "<div style=\"height:100%;background:#0c0c0c;color:#fff;box-sizing:border-box;padding:66px 18px 0\"><div style=\"margin-top:24px;border-radius:18px;border:6px solid #EE0A0A;background:#3a0c0c;padding:12px 9px;text-align:center\"><div style=\"font:700 34px/51px DejaVu Sans Mono;text-decoration:line-through;\">wmic</div><div style=\"font:45px/57px Kb;color:#ff6a6a\">GONE!</div></div><div style=\"margin-top:24px;border-radius:18px;border:6px solid #13c21b;background:#0d3314;padding:12px 9px;text-align:center\"><div style=\"font:700 34px/51px DejaVu Sans Mono;\">winget list</div><div style=\"font:45px/57px Kb;color:#4dff6a\">WORKS</div></div><div style=\"margin-top:24px;border-radius:18px;border:6px solid #13c21b;background:#0d3314;padding:12px 9px;text-align:center\"><div style=\"font:700 34px/51px DejaVu Sans Mono;\">systeminfo</div><div style=\"font:45px/57px Kb;color:#4dff6a\">WORKS</div></div></div>"
+}

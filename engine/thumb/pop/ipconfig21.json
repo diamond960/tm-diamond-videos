@@ -1,0 +1,35 @@
+{
+ "lines": [
+  [
+   "NO INTERNET?",
+   "yellow",
+   88
+  ],
+  [
+   "JUST TYPE",
+   "red",
+   112
+  ],
+  [
+   "IPCONFIG",
+   "yellow",
+   120
+  ]
+ ],
+ "strip": "<span class=\"R\">4 LINES</span>&nbsp;<span class=\"G\">TELL YOU</span>",
+ "strip_fs": 48,
+ "corner": "REAL<br>RESULT!",
+ "corner_fs": 36,
+ "checks": [
+  "Free",
+  "No App",
+  "Any Windows"
+ ],
+ "badge": "FOR<br>BEGINNERS",
+ "badge_fs": 36,
+ "arrow": [
+  816,
+  410
+ ],
+ "screen": "<div style=\"height:100%;background:#0c0c0c;text-align:left;color:#fff;box-sizing:border-box;padding:30px 12px 0;font-family:DejaVu Sans Mono\"><div style=\"font-size:21px;font-weight:700\">C:\\&gt; ipconfig</div><div style=\"font-size:19px;margin-top:26px;color:#bbb\">IPv4 Address</div><div style=\"margin:6px -4px 0;background:#fff;color:#EE0A0A;border:5px solid #FFD60A;border-radius:12px;text-align:center;font:50px/54px Kb;padding:6px 0\">169.254</div><div style=\"font-size:19px;margin-top:22px;color:#bbb\">Default Gateway</div><div style=\"margin:6px -4px 0;border:4px dashed #EE0A0A;border-radius:12px;text-align:center;color:#ff5d5d;font:40px/46px Kb;padding:4px 0\">BLANK</div><div style=\"margin:22px 6px 0;border-radius:28px;background:#EE0A0A;color:#fff;font:34px/52px Ke;text-align:center\">DEAD</div></div>"
+}

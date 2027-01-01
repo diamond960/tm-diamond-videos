@@ -1,0 +1,35 @@
+{
+ "lines": [
+  [
+   "WHAT'S IN",
+   "yellow",
+   120
+  ],
+  [
+   "THIS PC?",
+   "red",
+   132
+  ],
+  [
+   "2 COMMANDS",
+   "yellow",
+   82
+  ]
+ ],
+ "checks": [
+  "Free",
+  "No App",
+  "Windows 11"
+ ],
+ "strip": "<span class=\"R\">CHECK IT</span>&nbsp;<span class=\"G\">FAST</span>",
+ "strip_fs": 52,
+ "corner": "WMIC IS<br>GONE!",
+ "corner_fs": 36,
+ "badge": "FOR<br>BEGINNERS",
+ "badge_fs": 36,
+ "arrow": [
+  816,
+  410
+ ],
+ "screen": "<div style=\"height:100%;background:#0c0c0c;color:#fff;box-sizing:border-box;padding:44px 12px 0\"><div style=\"margin-top:16px;border-radius:12px;border:4px solid #EE0A0A;background:#3a0c0c;padding:8px 6px;text-align:center\"><div style=\"font:700 23px/34px DejaVu Sans Mono;text-decoration:line-through;\">wmic</div><div style=\"font:30px/38px Kb;color:#ff6a6a\">GONE!</div></div><div style=\"margin-top:16px;border-radius:12px;border:4px solid #13c21b;background:#0d3314;padding:8px 6px;text-align:center\"><div style=\"font:700 23px/34px DejaVu Sans Mono;\">winget list</div><div style=\"font:30px/38px Kb;color:#4dff6a\">WORKS</div></div><div style=\"margin-top:16px;border-radius:12px;border:4px solid #13c21b;background:#0d3314;padding:8px 6px;text-align:center\"><div style=\"font:700 23px/34px DejaVu Sans Mono;\">systeminfo</div><div style=\"font:30px/38px Kb;color:#4dff6a\">WORKS</div></div></div>"
+}

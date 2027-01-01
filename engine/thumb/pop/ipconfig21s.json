@@ -1,0 +1,28 @@
+{
+ "lines": [
+  [
+   "NO",
+   "yellow",
+   225
+  ],
+  [
+   "INTERNET?",
+   "red",
+   195
+  ],
+  [
+   "TYPE THIS",
+   "yellow",
+   190
+  ]
+ ],
+ "strip": "<span class=\"R\">1 WORD</span>&nbsp;<span class=\"G\">FREE</span>",
+ "corner": "REAL<br>RESULT!",
+ "corner_fs": 48,
+ "checks": [
+  "1 WORD",
+  "FREE",
+  "NO APP"
+ ],
+ "screen": "<div style=\"height:100%;background:#0c0c0c;text-align:left;color:#fff;box-sizing:border-box;padding:45px 18px 0;font-family:DejaVu Sans Mono\"><div style=\"font-size:32px;font-weight:700\">C:\\&gt; ipconfig</div><div style=\"font-size:28px;margin-top:39px;color:#bbb\">IPv4 Address</div><div style=\"margin:9px -4px 0;background:#fff;color:#EE0A0A;border:8px solid #FFD60A;border-radius:18px;text-align:center;font:75px/81px Kb;padding:9px 0\">169.254</div><div style=\"font-size:28px;margin-top:33px;color:#bbb\">Default Gateway</div><div style=\"margin:9px -4px 0;border:6px dashed #EE0A0A;border-radius:18px;text-align:center;color:#ff5d5d;font:60px/69px Kb;padding:6px 0\">BLANK</div><div style=\"margin:33px 6px 0;border-radius:42px;background:#EE0A0A;color:#fff;font:51px/78px Ke;text-align:center\">DEAD</div></div>"
+}
