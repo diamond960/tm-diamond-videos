@@ -41,3 +41,4 @@ Every topic = one LONG video for YouTube AND one SHORT 9:16 video for Instagram,
 
 ## YouTube uploads (2027-01-02)
 Zapier youtube_upload_video works (channel TM_Diamond checked; publish_at and thumbnail work; no Zapier tasks used) but throttles after about 5 uploads in a row. Windsor = 1 upload a week. Record posted.json at once; a plan marked UPLOADED must never be uploaded again.
+Long 16-20 are uploaded and scheduled (Jan 2-6). Everything else waiting (long/15, long/21, Shorts 31-38) is claimed by the Zapier setup chat; the main chat will NOT upload them.
