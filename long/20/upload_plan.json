@@ -1,13 +1,12 @@
 {
  "title": "IT Support Help Desk: STOP Fixing Computers Before You Ask THIS",
  "publish_at": "2027-01-05T16:00:00Z",
- "status": "ready; owner asked to schedule it 2026-12-29; upload 2027-01-05T08:04Z by a scheduled message from the chat that made it",
+ "status": "UPLOADED 2027-01-02 through Zapier, scheduled. DO NOT UPLOAD AGAIN.",
  "channel": "UCo-u6dnY0JZ6yHOxxhmsSOw",
  "windsor_account": "128108",
  "category_id": "28",
  "made_for_kids": false,
  "length_s": 525.3,
- "video_url": "https://raw.githubusercontent.com/diamond960/tm-diamond-videos/8c526b23437289047843b37a8028331e5955514a/m20/long20.mp4",
  "thumbnail_url": "https://raw.githubusercontent.com/diamond960/tm-diamond-videos/8c526b23437289047843b37a8028331e5955514a/m20/thumb.jpg",
  "description": "IT support and help desk beginners: stop fixing computers before you ask these 7 questions. \"My internet is broken\" cost this IT guy 2 hours, and the internet was never broken.\n\nIn this tech support tutorial you will learn how to troubleshoot computer problems step by step, what to ask a user first, and how to find the real cause faster. Then you solve a real-style help desk ticket before I show you the answer.\n\nWHAT YOU WILL LEARN\n✅ How to troubleshoot a computer problem without guessing\n✅ 7 help desk questions to ask every user, in order\n✅ How to fix \"This site can't be reached\" on the wrong Wi-Fi\n✅ Printer not printing? The Microsoft Print to PDF mistake\n✅ How to set a default printer in Windows 11\n✅ How to take a screenshot with Windows + Shift + S\n✅ How to use Quick Assist safely and avoid the scam\n\nCHAPTERS\n0:00 The 2-hour IT support mistake\n0:27 Why users report guesses, not problems\n1:10 Question 1: What were you trying to do?\n1:30 Question 2: What exactly do you see?\n2:19 Question 3: When did it last work?\n2:47 Question 4: What changed?\n3:36 Question 5: Is it just you?\n4:32 Question 6: Can you show me?\n5:25 Question 7: What have you tried?\n5:40 When the user says \"my laptop is slow\"\n6:03 Say it back before you touch anything\n6:25 Solve this help desk ticket\n7:31 Three phrases to stop saying\n8:03 The one message to send by text\n8:27 All 7 troubleshooting questions\n\nPerfect for IT support, help desk, desktop support, service desk, information technology students and CompTIA A+ learners.\n\nThe people, companies and Windows screens shown are recreated examples.\n\n#ITSupport #HelpDesk #TechSupport",
  "tags": [
@@ -32,5 +31,8 @@
   "printer not printing",
   "microsoft print to pdf",
   "this site can't be reached"
- ]
+ ],
+ "video_id": "ENFrcHVIOO8",
+ "url": "https://youtu.be/ENFrcHVIOO8",
+ "video_url_already_uploaded": "https://raw.githubusercontent.com/diamond960/tm-diamond-videos/8c526b23437289047843b37a8028331e5955514a/m20/long20.mp4"
 }

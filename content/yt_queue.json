@@ -647,7 +647,7 @@
    "n": 31,
    "title": "Intel vs AMD: Which Processor Should You Buy? #shorts",
    "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/1d4a87dc-2a84-4939-bc24-f79d1a1426da.mp4",
-   "status": "upload_pending (YouTube rate limit 2026-12-04 00:05Z - retry)",
+   "status": "ready; upload through Zapier from the main chat (throttled 2027-01-02 after 5 uploads)",
    "date": "2027-01-01",
    "video_id": null,
    "url": null,
@@ -718,13 +718,13 @@
     "laptop processor guide"
    ],
    "category_id": "28",
-   "publish_at": "2027-01-01T17:00:00Z"
+   "publish_at": "2027-01-04T17:00:00Z"
   },
   {
    "n": 32,
    "title": "How to Create a New Partition in Windows (No Software) #shorts",
    "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/0081efff-50c4-4ae3-986d-96f4870eb4f2.mp4",
-   "status": "upload_pending (YouTube rate limit 2026-12-04 01:14Z - retry)",
+   "status": "ready; upload through Zapier from the main chat (throttled 2027-01-02 after 5 uploads)",
    "date": "2027-01-02",
    "video_id": null,
    "url": null,
@@ -793,7 +793,7 @@
    "title": "ASUS TUF A15 Wi-Fi Disappeared? 4 Fixes to Try First #shorts",
    "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/07327915-f360-4c4b-b499-448c8be065d6.mp4",
    "thumbnail_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/d6980f8b-eea9-4ec3-8964-caf4c47d7114.jpg",
-   "status": "upload_pending (Windsor 1 upload a day; long videos first)",
+   "status": "ready; upload through Zapier from the main chat (throttled 2027-01-02 after 5 uploads)",
    "date": "2027-01-03",
    "video_id": null,
    "url": null,
@@ -815,14 +815,15 @@
     "myasus wifi",
     "wifi missing windows 11",
     "asus wifi driver"
-   ]
+   ],
+   "publish_at": "2027-01-05T17:00:00Z"
   },
   {
    "n": 34,
    "title": "How to Scan Documents to PDF on iPhone (No App) #shorts",
    "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/8d375856-1dc8-43a0-a116-4be53beb6c21.mp4",
    "thumbnail_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/06ce5d22-f5c3-4e06-bef7-7547d43616e8.jpg",
-   "status": "upload_pending (Windsor 1 upload a day; long videos first)",
+   "status": "ready; upload through Zapier from the main chat (throttled 2027-01-02 after 5 uploads)",
    "date": "2027-01-04",
    "video_id": null,
    "url": null,
@@ -844,14 +845,15 @@
     "preview app iphone",
     "iphone tips",
     "iphone hidden features"
-   ]
+   ],
+   "publish_at": "2027-01-07T17:00:00Z"
   },
   {
    "n": 35,
    "title": "5 Excel & Word Shortcuts That Save You Hours at Work #shorts",
    "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/216dc696-3680-4c55-a3d4-f6a57e7fef71.mp4",
    "thumbnail_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/d365cace-7b52-48d8-94ab-5609b0033d8d.jpg",
-   "status": "upload_pending (Windsor 1 upload a day; long videos first)",
+   "status": "ready; upload through Zapier from the main chat (throttled 2027-01-02 after 5 uploads)",
    "date": "2027-01-05",
    "video_id": null,
    "url": null,
@@ -874,14 +876,15 @@
     "shift f3 word",
     "office productivity"
    ],
-   "version": "v2 retention 2026-12-26 (replaces the 84 s cut)"
+   "version": "v2 retention 2026-12-26 (replaces the 84 s cut)",
+   "publish_at": "2027-01-08T17:00:00Z"
   },
   {
    "n": 36,
    "title": "How to Install VMware on Windows 11 Free (Workstation Pro) #shorts",
    "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/59402180-272f-481e-8c2b-279c3f7239ee.mp4",
    "thumbnail_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/5171032f-8fce-4d9c-891c-e0d785a6580c.jpg",
-   "status": "waiting: upload refused 2027-01-01T08:05Z (Windsor 1 upload a week, resets Mon Jan 4 00:00 Pacific; Zapier YouTube not connected). Not on YouTube. Needs a new date.",
+   "status": "ready; upload through Zapier from the main chat (throttled 2027-01-02 after 5 uploads)",
    "date": "2026-12-30",
    "video_id": null,
    "url": null,
@@ -905,14 +908,14 @@
     "virtual machine"
    ],
    "version": "v2 retention 2026-12-26 (replaces the 114 s cut)",
-   "publish_at": "2027-01-02T00:00:00Z"
+   "publish_at": "2027-01-03T17:00:00Z"
   },
   {
    "n": 37,
    "title": "Make Your PC Clean Itself Every Day (Task Scheduler) #shorts",
    "video_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/ba335966-a197-4463-9688-6407ebae4292.mp4",
    "thumbnail_url": "https://d2ol7oe51mr4n9.cloudfront.net/user_3Jb3J2QQJTEPQKPjGfP7C3Bv1mR/1b7b0fd0-4440-4f89-8da4-b8124bab5226.jpg",
-   "status": "upload_pending (Windsor 1 upload a day; long videos first)",
+   "status": "ready; upload through Zapier from the main chat (throttled 2027-01-02 after 5 uploads)",
    "date": null,
    "video_id": null,
    "url": null,
@@ -937,7 +940,8 @@
     "windows 11 tips",
     "command prompt"
    ],
-   "version": "v1 2026-12-27"
+   "version": "v1 2026-12-27",
+   "publish_at": "2027-01-09T17:00:00Z"
   },
   {
    "n": 38,

@@ -38,3 +38,6 @@ One long video a day, live 11:00 AM New York (16:00:00Z), about 12 minutes (11:0
 Every topic = one LONG video for YouTube AND one SHORT 9:16 video for Instagram, TikTok and Facebook. The Short is its own complete video (not a cut of the long one), gives real help, and near the end asks people to go to his YouTube (TM Diamond) and watch the long video. Deliver both files with captions; say the Short should be posted after the long one is live.
 
 > FIRST read the "MASTER INSTRUCTIONS" block at the end of engine/RETENTION.md and "Voice and real screens" at the end of engine/VISUAL_SOUND_RULES.md. They override older style notes.
+
+## YouTube uploads (2027-01-02)
+Zapier youtube_upload_video works (channel TM_Diamond checked; publish_at and thumbnail work; no Zapier tasks used) but throttles after about 5 uploads in a row. Windsor = 1 upload a week. Record posted.json at once; a plan marked UPLOADED must never be uploaded again.
